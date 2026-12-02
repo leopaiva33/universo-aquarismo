@@ -478,6 +478,12 @@ def main() -> None:
     # 7. Deploy no Vercel via CLI
     vercel_ok = vercel_deploy()
 
+    # Informa ao workflow qual URL foi publicada (para indexar só ela)
+    gh_output = os.environ.get("GITHUB_OUTPUT")
+    if gh_output:
+        with open(gh_output, "a", encoding="utf-8") as f:
+            f.write(f"url=https://universoaquarista.com/blog/{slug}\n")
+
     log("=" * 60)
     log(f"✅ Pipeline concluído para '{keyword}'")
     log(f"   URL: https://universoaquarista.com/blog/{slug}/")

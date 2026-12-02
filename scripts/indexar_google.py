@@ -14,7 +14,8 @@ Pré-requisitos (configuração única):
 
 Uso local:
   pip install google-auth requests
-  python scripts/indexar_google.py
+  python scripts/indexar_google.py              # todas as URLs do sitemap
+  python scripts/indexar_google.py URL [URL...]  # só as URLs informadas
 
 Uso via GitHub Actions:
   Defina o secret GOOGLE_SERVICE_ACCOUNT_JSON com o conteúdo do JSON.
@@ -124,6 +125,19 @@ def buscar_urls_do_sitemap() -> list[str]:
     return urls
 
 
+def aguardar_url_no_ar(url: str, tentativas: int = 20, intervalo: int = 30) -> bool:
+    """Espera a URL responder 200 (o deploy da Vercel leva alguns minutos)."""
+    for i in range(1, tentativas + 1):
+        try:
+            if requests.get(url, timeout=15).status_code == 200:
+                return True
+        except requests.RequestException:
+            pass
+        log(f"   ⏳ {url} ainda não está no ar ({i}/{tentativas})...")
+        time.sleep(intervalo)
+    return False
+
+
 # ─── Indexing API ─────────────────────────────────────────────────────────────
 
 def solicitar_indexacao(url: str, token: str) -> tuple[int, str]:
@@ -155,11 +169,19 @@ def main() -> None:
 
     creds = carregar_credenciais()
 
-    try:
-        urls = buscar_urls_do_sitemap()
-    except Exception as exc:
-        log(f"❌ Erro ao ler sitemap: {exc}")
-        sys.exit(1)
+    urls = [u for u in sys.argv[1:] if u.strip()]
+    if urls:
+        # Modo "artigo novo": só as URLs passadas, depois que estiverem no ar
+        for u in urls:
+            if not aguardar_url_no_ar(u):
+                log(f"❌ {u} não ficou no ar a tempo — indexação não enviada.")
+                sys.exit(1)
+    else:
+        try:
+            urls = buscar_urls_do_sitemap()
+        except Exception as exc:
+            log(f"❌ Erro ao ler sitemap: {exc}")
+            sys.exit(1)
 
     if not urls:
         log("ℹ️  Nenhuma URL encontrada no sitemap.")
@@ -191,6 +213,10 @@ def main() -> None:
     log("\n" + "=" * 60)
     log(f"✅ Concluído: {ok} sucesso(s), {erros} erro(s) de {len(urls)} URL(s)")
     log("=" * 60)
+
+    if erros:
+        # Falha visível no GitHub Actions em vez de "sucesso" silencioso
+        sys.exit(1)
 
 
 if __name__ == "__main__":
