@@ -36,7 +36,6 @@ jobs:
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
 
       - name: Gerar artigo, imagem e publicar
-        id: gerar
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -49,8 +48,7 @@ jobs:
           VERCEL_PROJECT_ID: prj_VM8rT5bm2DFYI3Wk0qNKm0viZw2O
         run: python scripts/gerar_artigo.py
 
-      - name: Solicitar indexação do artigo novo no Google
-        if: steps.gerar.outputs.url != ''
+      - name: Solicitar indexação no Google
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-        run: python scripts/indexar_google.py "${{ steps.gerar.outputs.url }}"
+        run: python scripts/indexar_google.py
