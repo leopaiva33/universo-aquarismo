@@ -127,6 +127,29 @@ def buscar_keyword() -> dict | None:
     return rows[0] if rows else None
 
 
+def contar_pendentes() -> int:
+    """Quantas keywords ainda não foram publicadas."""
+    resp = httpx.get(
+        f"{SUPABASE_URL}/rest/v1/palavras_chave_aquario",
+        headers={**SUPABASE_HEADERS, "Prefer": "count=exact"},
+        params={"status": "neq.publicado", "select": "id", "limit": "1"},
+        timeout=15,
+    )
+    resp.raise_for_status()
+    return int(resp.headers.get("content-range", "*/0").split("/")[-1])
+
+
+def gh_aviso(nivel: str, msg: str) -> None:
+    """Anotação do GitHub Actions (aparece no resumo da execução)."""
+    log(msg)
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::{nivel}::{msg}", flush=True)
+
+
+# Abaixo desse número de keywords pendentes, o workflow emite um aviso
+LIMITE_FILA_BAIXA = 5
+
+
 def marcar_publicado(row_id: int) -> None:
     """Atualiza status → 'publicado' e define publicado_em com a data atual."""
     resp = httpx.patch(
@@ -438,8 +461,11 @@ def main() -> None:
     # 1. Buscar keyword
     row = buscar_keyword()
     if not row:
-        log("ℹ️  Nenhuma palavra-chave pendente. Nada a fazer.")
-        sys.exit(0)
+        # Falha de propósito: com a fila vazia o site para de publicar,
+        # e um "sucesso" silencioso escondeu isso por meses.
+        gh_aviso("error", "Fila vazia: nenhuma palavra-chave pendente em "
+                 "palavras_chave_aquario. Adicione novas keywords no Supabase.")
+        sys.exit(1)
 
     keyword  = row["keyword"]
     intencao = row.get("intencao", "Informacional")
@@ -468,12 +494,33 @@ def main() -> None:
         log("   Status no Supabase NÃO foi atualizado.")
         sys.exit(1)
 
+    if not publicado:
+        gh_aviso("error", f"Nada foi commitado para '{slug}' — a keyword "
+                 f"id={row_id} continua pendente e seria repetida amanhã.")
+        sys.exit(1)
+
     # 6. Atualizar Supabase (só após push bem-sucedido)
-    if publicado:
-        try:
-            marcar_publicado(row_id)
-        except Exception as exc:
-            log(f"⚠️  Artigo publicado no git, mas falha ao atualizar Supabase: {exc}")
+    falhou = False
+    try:
+        marcar_publicado(row_id)
+    except Exception as exc:
+        gh_aviso("error", f"Artigo publicado, mas falhou ao marcar id={row_id} "
+                 f"como publicado no Supabase ({exc}). Marque manualmente, senão "
+                 "o mesmo artigo será gerado de novo.")
+        falhou = True
+
+    try:
+        restantes = contar_pendentes()
+        if restantes == 0:
+            gh_aviso("warning", "Esta foi a última palavra-chave da fila. "
+                     "Adicione novas antes da próxima execução.")
+        elif restantes <= LIMITE_FILA_BAIXA:
+            gh_aviso("warning", f"Fila quase vazia: restam {restantes} "
+                     "palavra(s)-chave pendente(s).")
+        else:
+            log(f"📋 Restam {restantes} palavras-chave na fila.")
+    except Exception as exc:
+        log(f"⚠️  Não foi possível contar a fila: {exc}")
 
     # 7. Deploy no Vercel via CLI
     vercel_ok = vercel_deploy()
@@ -482,8 +529,11 @@ def main() -> None:
     log(f"✅ Pipeline concluído para '{keyword}'")
     log(f"   URL: https://universoaquarista.com/blog/{slug}/")
     if not vercel_ok:
-        log("   ⚠️  Deploy Vercel não confirmado — verifique vercel.com")
+        log("   ℹ️  Deploy via CLI não feito — a Vercel publica pelo push no main.")
     log("=" * 60)
+
+    if falhou:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
