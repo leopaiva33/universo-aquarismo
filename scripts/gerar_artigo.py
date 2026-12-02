@@ -174,7 +174,7 @@ O arquivo deve começar com frontmatter YAML exatamente neste formato:
 title: "[Título atrativo com a keyword, máximo 60 caracteres]"
 description: "[Meta description com keyword, 120-155 caracteres]"
 pubDate: {hoje}
-category: "[uma destas, exatamente como escrito: Iluminação LED | Plantas Aquáticas | Aquário Marinho | Peixes | Equipamentos]"
+category: "[uma destas, exatamente como escrito: Iluminação LED | Plantas Aquáticas | Aquário Marinho | Peixes]"
 tags: [lista de 5-7 tags relevantes em kebab-case]
 readTime: [número estimado de minutos de leitura]
 featured: false
@@ -197,10 +197,13 @@ def gerar_artigo(keyword: str, intencao: str) -> str:
     client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
     message = client.messages.create(
         model="claude-sonnet-4-5",
-        max_tokens=4096,
+        max_tokens=16000,
         system=_PROMPT_SISTEMA,
         messages=[{"role": "user", "content": _montar_prompt(keyword, intencao)}],
     )
+    if message.stop_reason == "max_tokens":
+        # Não publica artigo cortado no meio (foi o que gerou os posts truncados)
+        raise RuntimeError("Artigo truncado: a resposta atingiu o limite de max_tokens.")
     conteudo = message.content[0].text
     log(f"✍️  Artigo gerado ({len(conteudo.split())} palavras aprox.)")
     return conteudo
