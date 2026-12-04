@@ -218,16 +218,29 @@ Tamanho: 1.500 a 2.500 palavras.
 def gerar_artigo(keyword: str, intencao: str) -> str:
     log(f"🤖 Gerando artigo via Claude para: '{keyword}'...")
     client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
-    message = client.messages.create(
-        model="claude-sonnet-4-5",
-        max_tokens=16000,
+    # Streaming: com o pensamento adaptativo, o raciocínio também conta em
+    # max_tokens, e respostas longas sem streaming estouram o timeout HTTP.
+    # fallbacks="default": se o modelo recusar o pedido, a API refaz no modelo
+    # de reserva dentro da mesma chamada.
+    with client.beta.messages.stream(
+        model="claude-sonnet-5-5",
+        max_tokens=64000,
         system=_PROMPT_SISTEMA,
         messages=[{"role": "user", "content": _montar_prompt(keyword, intencao)}],
-    )
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+    ) as stream:
+        message = stream.get_final_message()
+
     if message.stop_reason == "max_tokens":
         # Não publica artigo cortado no meio (foi o que gerou os posts truncados)
         raise RuntimeError("Artigo truncado: a resposta atingiu o limite de max_tokens.")
-    conteudo = message.content[0].text
+    if message.stop_reason == "refusal":
+        raise RuntimeError(f"O modelo recusou gerar o artigo: {message.stop_details}")
+    # A resposta pode começar com um bloco de pensamento: junta só os blocos de texto
+    conteudo = "".join(b.text for b in message.content if b.type == "text").strip()
+    if not conteudo:
+        raise RuntimeError("Resposta sem texto — artigo não gerado.")
     log(f"✍️  Artigo gerado ({len(conteudo.split())} palavras aprox.)")
     return conteudo
 
