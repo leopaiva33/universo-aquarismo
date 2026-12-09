@@ -20,6 +20,9 @@
     { "source": "/blog/como-escolher-iluminacao-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
     { "source": "/blog/led-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
     { "source": "/blog/lampada-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
+    { "source": "/blog/led-vs-fluorescente-aquario", "destination": "/blog/diferenca-entre-led-e-fluorescente-para-aquario", "permanent": true },
+    { "source": "/blog/quantos-watts-precisa-para-iluminar-aquario", "destination": "/blog/como-calcular-iluminacao-para-aquario", "permanent": true },
+    { "source": "/blog/comprar-led-para-aquario", "destination": "/blog/led-para-aquario-custo-beneficio", "permanent": true },
     { "source": "/categoria/equipamentos", "destination": "/categoria/iluminacao-led", "permanent": true }
   ]
 }

@@ -1,6 +1,6 @@
 ---
-title: "Diferença entre LED e Fluorescente para Aquário"
-description: "Descubra as diferenças entre LED e fluorescente para aquário. Compare eficiência, custo, espectro e impacto nas plantas e peixes."
+title: "LED ou Fluorescente para Aquário: Diferenças e Qual Escolher"
+description: "LED ou fluorescente para aquário: compare consumo, vida útil, espectro, calor e custo, e veja quando ainda vale manter a fluorescente que você já tem."
 pubDate: 2026-07-20
 category: "Iluminação LED"
 tags: [iluminacao-aquario, led-aquario, lampada-fluorescente, equipamentos-aquario, iluminacao-plantas, aquarismo-iniciante, tecnologia-aquario]
@@ -106,7 +106,7 @@ Para fotografia e vídeos do aquário, LEDs oferecem vantagens claras. Não há 
 
 ## Qual Escolher para Seu Aquário
 
-Para aquários comunitários simples sem plantas exigentes, fluorescentes T8 atendem perfeitamente. São econômicos inicialmente e funcionam bem para Anubias, Microsorum e plantas de baixa luz.
+Para quem vai comprar agora, o LED é a escolha padrão em qualquer tipo de aquário: fluorescentes T5 e T8 estão saindo do mercado, e as lâmpadas de reposição ficam cada vez mais difíceis de achar.
 
 Aquários plantados com carpete denso, plantas vermelhas ou CO2 injetado pedem LEDs. A intensidade e controle de espectro fazem diferença mensurável no crescimento.
 
@@ -114,7 +114,17 @@ Nano aquários (menos de 40 litros) beneficiam-se especialmente de LEDs. O baixo
 
 Aquários marinhos atualmente exigem LEDs para resultados sérios. A tecnologia fluorescente ficou obsoleta para corais exigentes. Apenas aquários FOWLR (Fish Only With Live Rock) ainda podem usar fluorescentes com bons resultados.
 
-Para quem está montando múltiplos aquários, o investimento em LEDs se paga rapidamente. A economia energética e eliminação de manutenções compensam em 18-24 meses.
+Para quem está montando múltiplos aquários, o investimento em LEDs se paga mais rápido, somando a economia de energia e o fim das trocas anuais de lâmpada.
+
+### Quando a fluorescente ainda faz sentido
+
+- **Você já tem um conjunto fluorescente em bom estado:** use até as lâmpadas precisarem de troca e migre para LED nesse momento.
+- **O orçamento só permite um LED genérico sem ficha técnica:** uma T5 de qualidade que você já tem costuma ser melhor que um LED barato que não informa espectro nem PAR.
+- **Aquário comunitário simples com plantas de luz baixa:** uma T8 que já está instalada atende bem anúbias e samambaias até a hora da troca.
+
+### Cuidado com o LED barato
+
+LEDs genéricos de baixo custo costumam ter três problemas: luz que parece forte ao olho mas entrega pouco PAR às plantas, perda de intensidade em poucos meses e falta de dados técnicos (o fabricante informa só watts e lúmens). Prefira marcas que publiquem o PAR na profundidade do aquário; veja opções em [LED para aquário custo-benefício](/blog/led-para-aquario-custo-beneficio).
 
 ## Mitos Comuns Sobre Iluminação de Aquário
 
@@ -129,7 +139,7 @@ Para quem está montando múltiplos aquários, o investimento em LEDs se paga ra
 ## Perguntas Frequentes
 
 **LED ou fluorescente consome mais energia no aquário?**  
-Fluorescentes consomem 2 a 2,5 vezes mais energia que LEDs para a mesma quantidade de luz útil. Um sistema fluorescente T5 de 54W equivale a cerca de 24W em LED de qualidade. Considerando 10 horas diárias, a diferença na conta de luz chega a R$ 8-12 mensais por aquário.
+Fluorescentes consomem de 1,5 a 2 vezes mais energia que LEDs para a mesma quantidade de luz útil. Uma lâmpada T5 de 54W equivale a cerca de 30W em LED de qualidade. Considerando 10 horas diárias, a diferença na conta de luz fica em torno de R$ 6 por mês por aquário (com tarifa de R$ 0,85/kWh).
 
 **Posso usar LED comum de lâmpada residencial no aquário?**  
 Tecnicamente funciona, mas não é recomendado. LEDs residenciais não possuem espectro adequado para fotossíntese de plantas aquáticas e geralmente não são à prova d'água. LEDs específicos para aquarismo têm proteção contra umidade e espectro otimizado para plantas e peixes.
