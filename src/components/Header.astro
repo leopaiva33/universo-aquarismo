@@ -4,6 +4,8 @@ const navLinks = [
   { href: '/blog', label: 'Artigos' },
   { href: '/categoria/iluminacao-led', label: 'Iluminação' },
   { href: '/categoria/plantas-aquaticas', label: 'Plantas' },
+  { href: '/categoria/aquario-marinho', label: 'Marinho' },
+  { href: '/categoria/peixes', label: 'Peixes' },
 ];
 
 const currentPath = Astro.url.pathname;
@@ -163,7 +165,7 @@ const currentPath = Astro.url.pathname;
 
 .mobile-nav-link:last-child { border-bottom: none; }
 
-@media (max-width: 700px) {
+@media (max-width: 860px) {
   .nav { display: none; }
   .mobile-menu-btn { display: flex; }
 }
