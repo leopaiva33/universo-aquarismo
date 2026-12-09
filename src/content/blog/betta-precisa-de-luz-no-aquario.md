@@ -2,7 +2,7 @@
 title: "Betta precisa de luz no aquário? Guia completo"
 description: "Betta precisa de luz no aquário? Entenda quanto tempo deixar acesa, que tipo de iluminação usar e os sinais de erro no fotoperíodo."
 pubDate: 2026-12-04
-category: "Iluminação LED"
+category: "Peixes"
 tags: [betta, iluminacao-aquario, fotoperiodo, led-para-aquario, cuidados-com-betta, aquario-pequeno, plantas-aquaticas]
 readTime: 9
 featured: false
@@ -158,4 +158,4 @@ O betta precisa de luz, mas em quantidade e horário adequados. Uma iluminação
 
 Observe seu betta. O comportamento dele mostra se a rotina está certa: nado tranquilo, apetite normal, cores vivas e descanso à noite são bons sinais. Se algo estiver fora do padrão, ajuste a luz aos poucos e acompanhe o resultado.
 
-Quer aprofundar o cuidado com seu peixe? Continue explorando o Universo Aquarismo e veja nossos outros guias sobre iluminação, plantas aquáticas e manejo de aquários pequenos. Se tiver dúvidas sobre o seu caso, deixe nos comentários e conte como é o seu aquário.
+Quer aprofundar o cuidado com seu peixe? Continue explorando o Universo Aquarismo e veja nossos outros guias sobre iluminação, plantas aquáticas e manejo de aquários pequenos. Se tiver dúvidas sobre o seu caso, fale com a gente pela [página de contato](/contato).

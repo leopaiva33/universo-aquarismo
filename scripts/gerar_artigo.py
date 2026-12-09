@@ -177,13 +177,20 @@ Regras obrigatórias:
 - Varie o ritmo: alterne frases curtas e longas
 - Parágrafos com no máximo 4 linhas
 - Use tabelas para comparações sempre que relevante
+- O site não tem seção de comentários: nunca peça para o leitor comentar,
+  deixar dúvidas ou compartilhar experiências "nos comentários". Para dúvidas,
+  indique a página de contato (/contato)
 
 Retorne SOMENTE o conteúdo do arquivo Markdown, começando com o frontmatter YAML (---).
 Não inclua nenhum texto antes ou depois do arquivo .md.
 """.strip()
 
 
-def _montar_prompt(keyword: str, intencao: str) -> str:
+# Categorias aceitas no site (src/utils/categories.ts)
+CATEGORIAS_VALIDAS = ("Iluminação LED", "Plantas Aquáticas", "Aquário Marinho", "Peixes")
+
+
+def _montar_prompt(keyword: str, intencao: str, categoria: str | None) -> str:
     hoje = date.today().isoformat()
     return f"""
 Crie um artigo SEO completo para o blog Universo Aquarismo.
@@ -197,7 +204,7 @@ O arquivo deve começar com frontmatter YAML exatamente neste formato:
 title: "[Título atrativo com a keyword, máximo 60 caracteres]"
 description: "[Meta description com keyword, 120-155 caracteres]"
 pubDate: {hoje}
-category: "[uma destas, exatamente como escrito: Iluminação LED | Plantas Aquáticas | Aquário Marinho | Peixes]"
+category: "{categoria or '[uma destas, exatamente como escrito: ' + ' | '.join(CATEGORIAS_VALIDAS) + ']'}"
 tags: [lista de 5-7 tags relevantes em kebab-case]
 readTime: [número estimado de minutos de leitura]
 featured: false
@@ -215,7 +222,7 @@ Tamanho: 1.500 a 2.500 palavras.
 """.strip()
 
 
-def gerar_artigo(keyword: str, intencao: str) -> str:
+def gerar_artigo(keyword: str, intencao: str, categoria: str | None) -> str:
     log(f"🤖 Gerando artigo via Claude para: '{keyword}'...")
     client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
     # Streaming: com o pensamento adaptativo, o raciocínio também conta em
@@ -226,7 +233,7 @@ def gerar_artigo(keyword: str, intencao: str) -> str:
         model="claude-sonnet-5-5",
         max_tokens=64000,
         system=_PROMPT_SISTEMA,
-        messages=[{"role": "user", "content": _montar_prompt(keyword, intencao)}],
+        messages=[{"role": "user", "content": _montar_prompt(keyword, intencao, categoria)}],
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
     ) as stream:
@@ -241,6 +248,10 @@ def gerar_artigo(keyword: str, intencao: str) -> str:
     conteudo = "".join(b.text for b in message.content if b.type == "text").strip()
     if not conteudo:
         raise RuntimeError("Resposta sem texto — artigo não gerado.")
+    if categoria:
+        # Garante a categoria da fila mesmo que o modelo escolha outra
+        conteudo = re.sub(r'^category:.*$', f'category: "{categoria}"', conteudo,
+                          count=1, flags=re.MULTILINE)
     log(f"✍️  Artigo gerado ({len(conteudo.split())} palavras aprox.)")
     return conteudo
 
@@ -482,6 +493,9 @@ def main() -> None:
 
     keyword  = row["keyword"]
     intencao = row.get("intencao", "Informacional")
+    categoria = row.get("categoria")
+    if categoria not in CATEGORIAS_VALIDAS:
+        categoria = None  # categoria fora da lista: o modelo escolhe
     row_id   = row["id"]
     log(f"🔑 Keyword: '{keyword}'  (id={row_id}, intenção={intencao})")
 
@@ -489,7 +503,7 @@ def main() -> None:
     log(f"🔗 Slug: {slug}")
 
     # 2. Gerar artigo
-    conteudo = gerar_artigo(keyword, intencao)
+    conteudo = gerar_artigo(keyword, intencao, categoria)
 
     # 3. Buscar imagem (sempre retorna um caminho — usa fallback se necessário)
     hero_path = buscar_imagem_unsplash(keyword, slug)

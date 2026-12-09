@@ -185,4 +185,4 @@ O fotoperíodo ideal para um aquário marinho é aquele que equilibra as necessi
 
 Comece pelos valores de referência, registre cada mudança e ajuste uma variável por vez. Em poucas semanas, o próprio aquário mostra o caminho: cor dos corais, comportamento dos peixes e avanço (ou recuo) das algas.
 
-Se você já tem um cronograma que funciona, compartilhe sua experiência nos comentários e conte quais ajustes fizeram diferença. E, se ainda está montando o sistema, continue explorando os guias do Universo Aquarismo sobre iluminação LED, parâmetros de água e manutenção de aquários marinhos para construir uma base sólida desde o início.
+Se ainda está montando o sistema, continue explorando os guias do Universo Aquarismo sobre iluminação LED, parâmetros de água e manutenção de aquários marinhos para construir uma base sólida desde o início.

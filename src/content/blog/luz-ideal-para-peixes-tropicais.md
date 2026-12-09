@@ -143,4 +143,4 @@ A relação entre luz e algas é direta: luz em excesso alimenta algas. Veja com
 
 A iluminação certa transforma completamente o aquário: peixes mais coloridos, comportamento mais natural e um ambiente mais saudável para todos os habitantes. Invista em uma boa luminária LED, configure o timer e observe a diferença nos primeiros dias.
 
-Se você está montando um aquário tropical ou reformulando a iluminação do seu setup atual, agora você tem todas as informações para fazer a escolha certa. Qualquer dúvida, deixe nos comentários!
+Se você está montando um aquário tropical ou reformulando a iluminação do seu setup atual, agora você tem todas as informações para fazer a escolha certa. Ficou alguma dúvida? Fale com a gente pela [página de contato](/contato).
