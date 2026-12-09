@@ -5,6 +5,7 @@ pubDate: 2026-12-04
 category: "Plantas Aquáticas"
 tags: [plantas-aquaticas, aquario-plantado, baixa-luminosidade, anubias, samambaia-de-java, criptocorine, aquario-iniciante]
 readTime: 9
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/plantas-que-nao-precisam-de-muita-luz-aquario.jpg"
@@ -18,7 +19,7 @@ Existem dezenas de espécies que crescem bem com pouca luz. Algumas são quase i
 
 Não existe um número único que defina baixa luminosidade. Mas há referências úteis.
 
-Em termos de PAR (radiação fotossinteticamente ativa, medida no nível das plantas), um aquário de baixa luz costuma ficar na faixa de 10 a 30 µmol/m²/s no substrato. Acima de 50 já se entra no território de luz média. Poucos aquaristas têm um medidor de PAR, então a regra prática é observar o conjunto: luminária, profundidade e fotoperíodo.
+Em termos de PAR (radiação fotossinteticamente ativa, medida no nível das plantas), um aquário de baixa luz costuma ficar na faixa de 15 a 30 µmol/m²/s no substrato. De 30 a 50 já se entra no território de luz média, e acima disso, de luz alta. Poucos aquaristas têm um medidor de PAR, então a regra prática é observar o conjunto: luminária, profundidade e fotoperíodo.
 
 Alguns fatores mudam bastante o resultado:
 
@@ -180,4 +181,4 @@ Sim. Muitos aquários bonitos usam apenas plantas de baixa exigência, substrato
 
 Plantas que não precisam de muita luz permitem montar um aquário vivo e equilibrado sem investimento alto nem rotina complicada. Anúbias, samambaias, criptocorines, vallisnérias e musgos formam uma base confiável para começar. O ponto central é ajustar expectativas: o crescimento é calmo, e o sucesso depende mais de constância do que de equipamentos.
 
-Comece com duas ou três espécies, observe como elas reagem ao seu tanque e vá expandindo aos poucos. Se quiser aprofundar, explore os outros guias do Universo Aquarismo sobre iluminação, fertilização e escolha de peixes compatíveis com aquários plantados.
+Comece com duas ou três espécies, observe como elas reagem ao seu tanque e vá expandindo aos poucos. Se quiser aprofundar, o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado) explica como escolher a luminária e quantas horas deixar a luz acesa.

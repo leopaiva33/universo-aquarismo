@@ -5,6 +5,7 @@ pubDate: 2026-05-29
 category: "Iluminação LED"
 tags: [iluminacao-aquario, aquario-high-tech, plantas-aquaticas, led-aquario, aquapaisagismo, parametros-agua, fotossintese]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-para-aquario-high-tech.jpg"
@@ -14,7 +15,7 @@ heroImage: "../../assets/blog/iluminacao-para-aquario-high-tech.jpg"
 
 A iluminação representa o coração de qualquer aquário plantado high tech. Diferente de montagens básicas, sistemas avançados demandam luz intensa e controlada para sustentar plantas carpetes, espécies de crescimento rápido e colorações vibrantes.
 
-Plantas como *Hemianthus callitrichoides* (HC Cuba), *Rotala macrandra* e *Ludwigia sp. Super Red* necessitam intensidades luminosas que alcançam 80 a 120 µmol/s/m² (PAR) na superfície do substrato. Sem iluminação adequada, essas espécies perdem coloração, apresentam crescimento alongado (estiolamento) e eventualmente morrem.
+Plantas como *Hemianthus callitrichoides* (HC Cuba), *Rotala macrandra* e *Ludwigia sp. Super Red* necessitam intensidades luminosas que alcançam 80 a 120 µmol/s/m² (PAR) na superfície do substrato. Sem iluminação adequada, essas espécies perdem coloração, apresentam crescimento alongado (estiolamento) e eventualmente morrem. Para comparar com os outros níveis de luz, veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 A escolha correta vai além da potência. Espectro luminoso, distribuição uniforme, capacidade de dimmerização e durabilidade definem o sucesso ou fracasso do aquário plantado.
 
@@ -24,7 +25,7 @@ Este investimento inicial determina os resultados a longo prazo. Sistemas inadeq
 
 ### Intensidade Luminosa (PAR)
 
-PAR (Photosynthetically Active Radiation) mede a quantidade de luz utilizável pelas plantas, expressa em µmol/s/m². Enquanto aquários de baixa tecnologia operam entre 30-50 PAR, sistemas high tech exigem:
+PAR (Photosynthetically Active Radiation) mede a quantidade de luz utilizável pelas plantas, expressa em µmol/s/m². Enquanto aquários de baixa tecnologia operam entre 15 e 50 PAR no substrato, sistemas high tech exigem:
 
 - **60-80 PAR**: plantas médio-exigentes
 - **80-100 PAR**: maioria das espécies avançadas

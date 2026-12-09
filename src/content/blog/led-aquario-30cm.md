@@ -5,6 +5,7 @@ pubDate: 2026-07-13
 category: "Iluminação LED"
 tags: [led-aquario, iluminacao-aquario, aquario-30cm, equipamentos-aquario, planted-tank, iluminacao-led, nano-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-aquario-30cm.jpg"
@@ -98,11 +99,11 @@ A duração da iluminação diária impacta diretamente o equilíbrio do sistema
 
 Para aquários novos (primeiros 3 meses), comece com 6 horas diárias. Sistemas em maturação são vulneráveis a explosões de algas. A luz reduzida dá vantagem às plantas em crescimento inicial.
 
-Aquários estabelecidos com plantas de baixa demanda funcionam bem com 8 horas de luz. Esse fotoperíodo equilibra crescimento vegetal e minimiza algas.
+Aquários estabelecidos com plantas de baixa demanda funcionam bem com 7 a 8 horas de luz. Esse fotoperíodo equilibra crescimento vegetal e minimiza algas.
 
-Planted tanks high-tech toleram 10 a 12 horas de iluminação intensa, desde que haja injeção de CO2 e fertilização adequada. Sem esses suplementos, luz excessiva alimenta apenas as algas.
+Aquários plantados high-tech usam luz intensa por 6 a 8 horas, com injeção de CO2 e fertilização adequada. Mais horas raramente ajudam as plantas, e sem esses suplementos a luz extra alimenta apenas as algas. Veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
-O siesta (pausa no meio do dia) pode ajudar no controle de algas. Programe 4 horas de luz pela manhã, 2 horas de pausa e mais 4 horas à tarde. Essa técnica interrompe processos metabólicos das algas sem afetar as plantas superiores.
+O siesta (pausa no meio do dia) pode ajudar no controle de algas. Programe 3 a 4 horas de luz pela manhã, 2 horas de pausa e mais 3 a 4 horas à tarde. É opcional, e os resultados variam de aquário para aquário.
 
 ## Manutenção e Prolongamento da Vida Útil
 

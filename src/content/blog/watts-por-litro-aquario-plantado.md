@@ -5,6 +5,7 @@ pubDate: 2026-05-27
 category: "Plantas Aquáticas"
 tags: [iluminacao-aquario, aquario-plantado, watts-por-litro, luz-para-plantas, led-aquario, aquapaisagismo, calculo-iluminacao]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/watts-por-litro-aquario-plantado.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/watts-por-litro-aquario-plantado.jpg"
 
 A iluminação adequada é o coração de qualquer aquário plantado bem-sucedido. Durante anos, aquaristas do mundo todo utilizaram a regra dos watts por litro como referência absoluta para escolher a luz ideal. Mas será que essa métrica ainda faz sentido na era das lâmpadas LED?
 
-A resposta pode surpreender você. E entender isso vai economizar dinheiro e garantir plantas mais saudáveis.
+A resposta pode surpreender você. E entender isso vai economizar dinheiro e garantir plantas mais saudáveis. Para a medida que realmente importa, o PAR no substrato, veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 A relação entre watts e litros nasceu na época das lâmpadas fluorescentes T8 e T5, quando a potência elétrica tinha correlação direta com a quantidade de luz produzida. Naquele contexto, a regra funcionava razoavelmente bem como ponto de partida.
 

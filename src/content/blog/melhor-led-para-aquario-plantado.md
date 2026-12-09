@@ -5,6 +5,7 @@ pubDate: 2026-06-30
 category: "Plantas Aquáticas"
 tags: [iluminacao-aquario, aquario-plantado, led-para-plantas, equipamentos-aquarismo, iluminacao-led, plantas-aquaticas, aquapaisagismo]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/melhor-led-para-aquario-plantado.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada determina o sucesso ou fracasso de um aquário plantado.
 
 Escolher o melhor LED para aquário plantado exige entender três fatores fundamentais: intensidade luminosa, espectro de cor e qualidade de construção. Um erro nessa escolha pode custar meses de trabalho e investimento significativo em reposição de plantas.
 
-Este guia reúne testes práticos, medições precisas e comparações diretas entre os principais modelos disponíveis no mercado brasileiro. Você encontrará informações técnicas traduzidas em aplicações reais, sem jargões desnecessários.
+Este guia compara os tipos de luminária disponíveis no mercado brasileiro pelo que importa na prática: PAR, espectro, controle e construção. Para a visão geral de níveis de luz e horas, veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 ## O Que Torna um LED Ideal para Plantas Aquáticas
 
@@ -71,7 +72,7 @@ A profundidade multiplica essa necessidade. Aquários com altura superior a 50 c
 
 A distribuição das plantas também importa. Tapetes de primeiro plano (carpetes) exigem iluminação intensa e uniforme. Plantas de fundo, especialmente espécies altas, criam sombras que beneficiam espécies de baixa luz.
 
-Considere o PAR (Photosynthetically Active Radiation). Plantas de baixa demanda prosperam com 30-50 PAR. Médio crescimento necessita 50-100 PAR. Espécies exigentes requerem 100-200 PAR ou mais.
+Considere o PAR (Photosynthetically Active Radiation). No substrato, plantas de baixa demanda prosperam com 15 a 30 μmol/m²/s. As de médio crescimento precisam de 30 a 50. Espécies exigentes requerem 50 a 100 ou mais, com CO2 injetado.
 
 ## Espectro de Cor e Desenvolvimento das Plantas
 
@@ -105,7 +106,7 @@ A vida útil nominal (50.000 horas) representa degradação até 70% da luminosi
 
 ## Recursos Avançados Que Fazem Diferença
 
-Timers programáveis eliminam a necessidade de intervenção manual. Ciclos consistentes de 8-10 horas beneficiam o ritmo biológico das plantas. Modelos digitais permitem programação semanal diferenciada.
+Timers programáveis eliminam a necessidade de intervenção manual. Ciclos consistentes, no mesmo horário todos os dias, beneficiam o ritmo biológico das plantas. Modelos digitais permitem programação semanal diferenciada.
 
 Dimmers ajustam intensidade conforme a maturação do aquário. Nos primeiros meses, intensidade reduzida (60-70%) previne explosões de algas. Após estabilização, aumente gradualmente.
 
@@ -165,9 +166,9 @@ Biotópos de água escura (blackwater) utilizam iluminação reduzida. Valores b
 
 ## Otimizando o Período de Iluminação
 
-O fotoperiodo padrão varia entre 8-10 horas diárias. Períodos mais longos não necessariamente beneficiam plantas, mas favorecem algas. Consistência é mais importante que duração.
+O fotoperíodo padrão para plantados fica entre 6 e 8 horas diárias, começando com 6 horas em aquário novo. Períodos mais longos não necessariamente beneficiam plantas, mas favorecem algas. Consistência é mais importante que duração.
 
-A técnica de siesta (pausa no meio do dia) beneficia alguns sistemas. Duas sessões de 4-5 horas com intervalo de 2 horas reduzem algas sem prejudicar plantas. Funciona especialmente em aquários novos.
+A técnica de siesta (pausa no meio do dia) beneficia alguns sistemas. Duas sessões de 3 a 4 horas com intervalo de 2 horas são uma opção; os resultados contra algas variam de aquário para aquário.
 
 Reduzir o fotoperiodo em 1-2 horas combate surtos de algas. Mantenha a mudança por 2-3 semanas até o reequilíbrio. Retorne gradualmente ao período original após estabilização, aumentando 30 minutos por semana enquanto monitora o comportamento das plantas e das algas.
 

@@ -5,6 +5,7 @@ pubDate: 2026-07-10
 category: "Iluminação LED"
 tags: [luminaria-aquario, iluminacao-aquario, aquario-plantado, led-aquario, equipamentos-aquarismo, nano-aquario, aquario-50cm]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/luminaria-aquario-50cm.jpg"
@@ -22,7 +23,7 @@ Em aquários de 50cm, o volume geralmente varia entre 40 e 80 litros. Esse taman
 
 **Lumens versus PAR:** Fabricantes frequentemente destacam lumens nas especificações. Esse valor mede luz visível ao olho humano, não necessariamente útil para fotossíntese. O PAR (Radiação Fotossinteticamente Ativa) indica a quantidade de fótons na faixa de 400-700nm que as plantas realmente utilizam.
 
-Para aquários de 50cm com plantas de baixa demanda, busque 30-50 PAR no substrato. Plantas médias necessitam 50-80 PAR. Espécies exigentes como *Hemianthus callitrichoides* ou carpetes densos requerem 80-120 PAR.
+Para aquários de 50cm com plantas de baixa demanda, busque 15 a 30 de PAR no substrato. Plantas médias necessitam 30 a 50. Espécies exigentes como *Hemianthus callitrichoides* ou carpetes densos requerem 50 a 100 ou mais, com CO2 injetado. As faixas completas estão no guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 ## Tipos de Luminárias Disponíveis no Mercado
 
@@ -84,9 +85,9 @@ Tampas de vidro entre água e luminária protegem componentes eletrônicos mas r
 
 Plantas aquáticas não se beneficiam de iluminação contínua. Necessitam período escuro para processos metabólicos noturnos.
 
-Para aquários de 50cm novos (primeiras 4-6 semanas), inicie com 6 horas diárias. Aumente gradualmente 30 minutos por semana até atingir 8-10 horas, monitorando surgimento de algas.
+Para aquários de 50cm novos (primeiras 4-6 semanas), inicie com 6 horas diárias. Aumente gradualmente 30 minutos por semana até atingir 7 a 8 horas, monitorando surgimento de algas.
 
-**Técnica de pausa intermediária:** Alguns aquaristas dividem o fotoperíodo em dois blocos com intervalo escuro de 2-3 horas. Essa estratégia pode reduzir algas oportunistas que aproveitam nutrientes dissolvidos enquanto plantas realizam fotossíntese menos eficiente em períodos prolongados.
+**Técnica de pausa intermediária:** Alguns aquaristas dividem o fotoperíodo em dois blocos com intervalo escuro de 2-3 horas. É opcional, e os resultados contra algas variam de aquário para aquário.
 
 ### Timers Programáveis
 
@@ -166,7 +167,7 @@ Para entusiastas avançados, sensores PAR (R$ 800-1.500) conectados a controlado
 
 ### Quantos watts por litro preciso em aquário plantado de 50cm?
 
-A regra antiga de 0,5-1W/litro para luminárias fluorescentes não se aplica a LEDs devido eficiência superior. Para aquários de 50cm (40-60L) com plantas de média demanda, busque 18-25W de LED full spectrum. Espécies exigentes necessitam 28-40W. Considere PAR (30-80 μmol/m²/s) como métrica mais precisa que potência bruta.
+A regra antiga de 0,5-1W/litro para luminárias fluorescentes não se aplica a LEDs devido eficiência superior. Para aquários de 50cm (40-60L) com plantas de média demanda, busque 18-25W de LED full spectrum. Espécies exigentes necessitam 28-40W. Considere o PAR no substrato (30 a 50 μmol/m²/s para plantas médias) como métrica mais precisa que potência bruta.
 
 ### Posso usar luminária comum de LED no aquário?
 
@@ -174,7 +175,7 @@ LEDs domésticos carecem de espectro adequado para fotossíntese. Priorizam econ
 
 ### Quanto tempo devo deixar a luz acesa diariamente?
 
-Aquários novos toleram 6-7 horas inicialmente, aumentando gradualmente para 8-10 horas após estabilização (4-6 semanas). Exceder 12 horas favorece algas sem beneficiar plantas. Use timer automático para consistência. Ajuste conforme resposta do sistema: surgimento de algas indica excesso; plantas etioladas sugerem período insuficiente.
+Aquários plantados novos começam com 6 horas, aumentando gradualmente para 7 a 8 horas após a estabilização (4 a 6 semanas). Passar disso favorece algas sem beneficiar plantas; aquários só com peixes ficam bem com 8 a 10 horas. Use timer automático para consistência. Ajuste conforme resposta do sistema: surgimento de algas indica excesso; plantas etioladas sugerem período insuficiente.
 
 ### Minha luminária aquece muito a água, é normal?
 

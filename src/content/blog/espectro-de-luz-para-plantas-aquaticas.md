@@ -5,6 +5,7 @@ pubDate: 2026-05-22
 category: "Plantas Aquáticas"
 tags: [espectro-de-luz, plantas-aquaticas, iluminacao-aquario, par-aquario, fotossintese-aquatica, led-aquario, kelvin]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/espectro-de-luz-para-plantas-aquaticas.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada é o coração de um aquário plantado vibrante. Sem o e
 
 Muitos aquaristas investem em sistemas caros, mas ainda enfrentam crescimento lento ou algas invasoras. O problema raramente está na intensidade luminosa isolada. O espectro emitido pela lâmpada pode estar completamente desalinhado com as necessidades fotossintéticas das plantas aquáticas.
 
-Compreender como funciona o espectro de luz transforma resultados medianos em aquascapes dignos de competição. Este guia explora a ciência por trás da iluminação aquática, desmistifica termos técnicos e oferece orientações práticas para maximizar o potencial do seu plantado.
+Compreender como funciona o espectro de luz transforma resultados medianos em aquascapes dignos de competição. Este guia explora a ciência por trás da iluminação aquática, desmistifica termos técnicos e oferece orientações práticas para maximizar o potencial do seu plantado. Para os outros ajustes da luz (quanto PAR cada planta precisa e quantas horas deixar acesa), veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 ## O Que é Espectro de Luz e Por Que Importa
 
@@ -83,7 +84,7 @@ A seleção do espectro correto depende de múltiplos fatores: tipos de plantas,
 
 ### Aquários de Baixa Tecnologia
 
-Para tanques sem CO₂ injetado e plantas de fácil cultivo (Anubias, Java Fern, Cryptocoryne), um espectro simples 6500K com PAR moderado (30-50 μmol/m²/s no substrato) funciona perfeitamente.
+Para tanques sem CO₂ injetado e plantas de fácil cultivo (Anubias, Java Fern, Cryptocoryne), um espectro simples de 6500K com PAR baixo (15 a 30 μmol/m²/s no substrato) funciona perfeitamente.
 
 Nestes casos, evite iluminação excessiva. O espectro não precisa ser super refinado — a limitação de nutrientes e CO₂ impedirá que as plantas usem luz adicional de qualquer modo.
 
@@ -187,8 +188,9 @@ O espectro interage com a duração e intensidade da iluminação. Plantas preci
 
 ### Duração Ideal
 
-- **Baixa tecnologia**: 6-8 horas contínuas
-- **Alta tecnologia**: 8-10 horas (alguns dividem em dois períodos com pausa ao meio-dia)
+- **Baixa tecnologia**: 7 a 8 horas contínuas
+- **Alta tecnologia**: 6 a 8 horas (alguns dividem em dois períodos com pausa ao meio-dia)
+- **Aquário recém-montado**: comece com 6 horas e aumente aos poucos
 
 Mais de 10 horas raramente beneficia plantas, mas fornece energia extra para algas.
 

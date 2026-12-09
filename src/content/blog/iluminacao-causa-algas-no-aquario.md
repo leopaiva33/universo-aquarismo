@@ -5,6 +5,7 @@ pubDate: 2026-07-21
 category: "Iluminação LED"
 tags: [iluminacao-aquario, controle-de-algas, algas-no-aquario, iluminacao-led, manutencao-aquario, qualidade-agua, fotoperíodo]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-causa-algas-no-aquario.jpg"
@@ -40,14 +41,14 @@ Diferentes tipos de algas respondem de maneiras distintas às condições de luz
 
 O fotoperíodo é a duração diária que o aquário permanece iluminado. Muitos aquaristas cometem o erro de deixar a luz ligada tempo demais, pensando que mais luz sempre beneficia as plantas.
 
-Um fotoperíodo adequado para aquários plantados varia entre 6 e 10 horas diárias. Aquários com baixa densidade de plantas devem ficar no limite inferior dessa faixa.
+Um fotoperíodo adequado para aquários plantados fica entre 6 e 8 horas diárias; aquários só com peixes ficam bem com 8 a 10 horas de luz fraca. Os detalhes para plantados estão no guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 | Tipo de Aquário | Fotoperíodo Recomendado | Observações |
 |-----------------|-------------------------|-------------|
-| Sem plantas | 4-6 horas | Apenas para visualização |
-| Poucas plantas | 6-8 horas | Monitorar aparecimento de algas |
-| Plantado médio | 8-10 horas | Ajustar conforme resposta das plantas |
-| Plantado denso (high-tech) | 8-12 horas | Requer CO₂ injetado e fertilização |
+| Sem plantas | 8-10 horas, luz fraca | Reduza se aparecerem algas |
+| Aquário recém-montado | 6 horas | Aumentar aos poucos |
+| Plantado low-tech | 7-8 horas | Monitorar aparecimento de algas |
+| Plantado high-tech | 6-8 horas | Requer CO₂ injetado e fertilização |
 | Marinho (reef) | 8-10 horas | Dividir entre luz azul e branca |
 
 A consistência é crucial. Mantenha sempre os mesmos horários de iluminação. Variações confundem o ciclo biológico de plantas e peixes.
@@ -142,11 +143,11 @@ Diversos mitos circulam sobre a relação entre luz e algas. Esclarecê-los ajud
 
 As estratégias de iluminação variam conforme o tipo de aquário e os objetivos do aquarista.
 
-**Aquários comunitários sem plantas** necessitam iluminação mínima apenas para visualização. Quatro a seis horas diárias são suficientes e minimizam algas.
+**Aquários comunitários sem plantas** precisam de luz apenas para visualização e para o ritmo dos peixes. De 8 a 10 horas de luz fraca bastam; se aparecerem algas, reduza a intensidade ou as horas.
 
-**Aquários plantados low-tech** funcionam melhor com iluminação moderada (6-8 horas) e plantas de baixa demanda luminosa como *Anubias*, *Microsorum* e musgos.
+**Aquários plantados low-tech** funcionam melhor com iluminação moderada (7 a 8 horas) e plantas de baixa demanda luminosa como *Anubias*, *Microsorum* e musgos.
 
-**Aquários plantados high-tech** podem usar iluminação intensa (8-10 horas), mas exigem injeção de CO₂ e fertilização balanceada para prevenir algas.
+**Aquários plantados high-tech** podem usar iluminação intensa (6 a 8 horas), mas exigem injeção de CO₂ e fertilização balanceada para prevenir algas.
 
 **Aquários marinhos** precisam de espectros específicos para corais, com predominância de azul. O fotoperíodo geralmente divide-se entre fase lunar azul e fase diurna completa.
 
@@ -169,7 +170,7 @@ As tecnologias atuais oferecem controle sem precedentes sobre a iluminação do 
 ## Perguntas Frequentes
 
 **Quantas horas de luz devo usar no meu aquário plantado?**
-Para aquários plantados de baixa a média tecnologia, 6-8 horas diárias são ideais. Aquários high-tech com CO₂ injetado podem usar 8-10 horas. Comece com períodos menores e aumente gradualmente observando a resposta das plantas e o aparecimento (ou não) de algas.
+De 6 a 8 horas diárias, tanto em aquários low-tech quanto em high-tech com CO₂ injetado; mais do que isso raramente ajuda as plantas. Comece com períodos menores e aumente gradualmente observando a resposta das plantas e o aparecimento (ou não) de algas.
 
 **Posso usar luz do sol no meu aquário?**
 Luz solar indireta e difusa geralmente não causa problemas se outros parâmetros estiverem equilibrados. Porém, luz solar direta tende a superaquecer a água e estimular excessivamente as algas, especialmente em aquários pequenos. Evite posicionar aquários perto de janelas com incidência direta.

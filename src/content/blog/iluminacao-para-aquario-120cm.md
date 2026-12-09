@@ -5,6 +5,7 @@ pubDate: 2026-07-09
 category: "Iluminação LED"
 tags: [iluminacao-aquario, aquario-120cm, luminaria-led-aquario, equipamentos-aquarismo, iluminacao-plantado, aquario-medio]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-para-aquario-120cm.jpg"
@@ -114,9 +115,9 @@ Para aquários abertos (sem tampa), proteja a luminária contra respingos. Insta
 
 ## Programação e Fotoperíodo Ideal
 
-O fotoperíodo — tempo diário de iluminação — deve respeitar as necessidades das plantas e evitar proliferação de algas. Para a maioria das montagens, 8 a 10 horas diárias são suficientes.
+O fotoperíodo — tempo diário de iluminação — deve respeitar as necessidades das plantas e evitar proliferação de algas. Para aquários plantados, 6 a 8 horas diárias são suficientes; aquários só com peixes ficam bem com 8 a 10 horas. Veja mais no guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
-Divida o período em dois ciclos: 4-5 horas pela manhã, intervalo escuro de 2-3 horas ao meio-dia (siesta), e mais 4-5 horas à tarde. Esse método, chamado "photoperiod splitting", reduz significativamente o crescimento de algas filamentosas.
+Há quem divida o período em dois ciclos: 3 a 4 horas pela manhã, intervalo escuro de 2 a 3 horas ao meio-dia (siesta) e mais 3 a 4 horas à tarde. É opcional, e os resultados contra algas variam de aquário para aquário.
 
 Inicie com fotoperíodo curto (6 horas) e aumente gradualmente 30 minutos por semana até encontrar o equilíbrio. Aquários novos são particularmente suscetíveis a explosões algais com fotoperíodo excessivo.
 

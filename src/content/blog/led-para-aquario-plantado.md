@@ -5,6 +5,7 @@ pubDate: 2026-05-21
 category: "Plantas Aquáticas"
 tags: [led-aquario-plantado, iluminacao-aquario, plantas-aquaticas, aquapaisagismo, equipamentos-aquario, fotossintese-plantas, led-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-para-aquario-plantado.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada representa o coração de qualquer aquário plantado bem
 
 Os sistemas LED revolucionaram o aquarismo plantado nos últimos anos. Consomem menos energia, duram mais tempo e oferecem espectros personalizáveis que atendem desde carpetes delicados até plantas de baixa exigência.
 
-Escolher o LED errado pode resultar em explosão de algas, plantas amareladas ou um investimento desperdiçado. Este guia detalha tudo o que você precisa saber para tomar uma decisão informada e adequada ao seu projeto.
+Escolher o LED errado pode resultar em explosão de algas, plantas amareladas ou um investimento desperdiçado. Este guia detalha tudo o que você precisa saber para tomar uma decisão informada e adequada ao seu projeto. Se quiser primeiro a visão geral (níveis de luz, horas e espectro), comece pelo guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 ## Por Que LED é a Melhor Escolha para Aquários Plantados
 
@@ -36,11 +37,11 @@ PAR (Radiação Fotossinteticamente Ativa) mede a quantidade de luz nas faixas d
 
 Um LED pode parecer extremamente brilhante aos seus olhos e oferecer PAR insuficiente. O oposto também ocorre: sistemas com luz mais suave aos olhos humanos podem entregar PAR excelente.
 
-A medição de PAR é expressa em μmol/m²/s (micromoles por metro quadrado por segundo). Para aquários plantados, considere estas faixas:
+A medição de PAR é expressa em μmol/m²/s (micromoles por metro quadrado por segundo). Para aquários plantados, considere estas faixas, medidas no substrato:
 
-- **Baixa intensidade**: 30-50 μmol/m²/s — plantas de crescimento lento, poucas demandas
-- **Média intensidade**: 50-100 μmol/m²/s — maioria das espécies, crescimento moderado
-- **Alta intensidade**: 100-200+ μmol/m²/s — carpetes densos, plantas exigentes, injeção de CO₂
+- **Baixa intensidade**: 15 a 30 μmol/m²/s — plantas de crescimento lento, poucas demandas
+- **Média intensidade**: 30 a 50 μmol/m²/s — maioria das espécies, crescimento moderado
+- **Alta intensidade**: 50 a 100 μmol/m²/s ou mais — carpetes densos, plantas exigentes, injeção de CO₂
 
 ### Espectro Luminoso e Suas Aplicações
 
@@ -130,7 +131,7 @@ Em aquários com tampa, considere ventoinhas adicionais. O calor preso acelera d
 
 O fotoperíodo ideal equilibra crescimento de plantas e controle de algas. Não existe uma regra universal, mas 6-8 horas funciona como ponto de partida seguro.
 
-Aquários novos, ainda em ciclagem, beneficiam-se de períodos menores. Comece com 4-5 horas e aumente gradualmente conforme as plantas estabelecem.
+Aquários novos, ainda em ciclagem, beneficiam-se de períodos menores. Comece com 6 horas e aumente gradualmente conforme as plantas estabelecem.
 
 A técnica de "siesta" divide o fotoperíodo em dois blocos com intervalo escuro de 2-3 horas. Algumas evidências sugerem redução de algas filamentosas, embora resultados variem.
 

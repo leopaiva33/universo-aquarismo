@@ -5,6 +5,7 @@ pubDate: 2026-07-07
 category: "Iluminação LED"
 tags: [iluminacao-aquario, aquario-60cm, lampada-led-aquario, equipamentos-aquarismo, iluminacao-plantada, aquario-plantado, luz-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-para-aquario-60cm.jpg"
@@ -96,9 +97,9 @@ O espectro vermelho (620-700nm) e azul (400-500nm) são os mais absorvidos pelas
 
 A duração do fotoperíodo influencia diretamente o equilíbrio do aquário. Mais horas de luz não significa melhor resultado.
 
-Para aquários comunitários sem plantas ou com plantas básicas, 6-8 horas diárias são suficientes. Esse período mantém os peixes saudáveis sem estimular algas.
+Para aquários comunitários sem plantas, 8 a 10 horas diárias de luz fraca são suficientes. Esse período mantém o ritmo dos peixes sem estimular algas.
 
-Aquários plantados equilibrados funcionam bem com 8-10 horas. É possível dividir em dois períodos (siesta) quando há problemas com algas: 4 horas pela manhã, 2 horas de pausa e 4 horas à tarde.
+Aquários plantados funcionam bem com 6 a 8 horas, começando com 6 horas em aquário novo (veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado)). É possível dividir em dois períodos (siesta): 3 a 4 horas pela manhã, 2 horas de pausa e 3 a 4 horas à tarde.
 
 Nunca ultrapasse 12 horas contínuas. Plantas e peixes precisam de período de descanso. Fotoperíodos longos favorecem algas filamentosas e cianobactérias.
 

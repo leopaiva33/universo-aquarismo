@@ -5,6 +5,7 @@ pubDate: 2026-07-08
 category: "Iluminação LED"
 tags: [iluminacao-aquario, aquario-90cm, luminaria-led-aquario, iluminacao-plantado, equipamentos-aquarismo]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-para-aquario-90cm.jpg"
@@ -56,10 +57,10 @@ Para LEDs modernos, considere estas referências:
 
 | Tipo de Aquário | Watts por Litro | PAR no Substrato |
 |-----------------|-----------------|-------------------|
-| Apenas peixes | 0.15-0.25W/L | 15-30 µmol/m²/s |
-| Plantas baixa demanda | 0.25-0.40W/L | 30-50 µmol/m²/s |
-| Plantas média demanda | 0.40-0.60W/L | 50-80 µmol/m²/s |
-| Plantas alta demanda | 0.60-1.00W/L | 80-120+ µmol/m²/s |
+| Apenas peixes | 0.15-0.25W/L | não é crítico |
+| Plantas baixa demanda | 0.25-0.40W/L | 15-30 µmol/m²/s |
+| Plantas média demanda | 0.40-0.60W/L | 30-50 µmol/m²/s |
+| Plantas alta demanda | 0.60-1.00W/L | 50-100+ µmol/m²/s |
 
 PAR (Photosynthetically Active Radiation) é a métrica profissional que mede a quantidade de luz utilizável pelas plantas. Um medidor PAR custa caro, mas fabricantes sérios fornecem esses dados.
 
@@ -133,13 +134,13 @@ Novatos frequentemente cometem o erro de manter iluminação excessiva. Mais luz
 
 Para aquários estabelecidos, siga estas diretrizes:
 
-**Aquários plantados de baixa tecnologia** (sem CO₂): 6-8 horas diárias. Divida em dois períodos (4h manhã + 4h tarde) para reduzir pressão de algas.
+**Aquários plantados de baixa tecnologia** (sem CO₂): 7 a 8 horas diárias. Se quiser, divida em dois períodos com uma pausa no meio do dia; é opcional.
 
-**Aquários plantados com CO₂**: 8-10 horas contínuas, sincronizadas com injeção de carbono. CO₂ deve iniciar 1 hora antes da luz e desligar junto com ela.
+**Aquários plantados com CO₂**: 6 a 8 horas contínuas, sincronizadas com injeção de carbono. CO₂ deve iniciar 1 hora antes da luz e desligar junto com ela.
 
 **Aquários apenas com peixes**: 8-10 horas. Mantenha consistência para regular o ciclo biológico dos animais.
 
-Durante os primeiros 30 dias de um novo aquário, reduza o fotoperíodo para 4-6 horas. Isso dá vantagem às plantas sobre algas oportunistas enquanto o sistema amadurece.
+Durante os primeiros 30 dias de um novo aquário, comece com 6 horas de luz. Isso dá vantagem às plantas sobre algas oportunistas enquanto o sistema amadurece.
 
 ## Resolvendo Problemas Comuns
 

@@ -5,16 +5,15 @@ pubDate: 2026-05-28
 category: "Iluminação LED"
 tags: [iluminacao-aquario, aquario-low-tech, lampadas-aquario, plantado-low-tech, equipamentos-aquario, iluminacao-plantas, economia-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-para-aquario-low-tech.jpg"
 ---
 
-# Iluminação para Aquário Low Tech: Guia Completo
-
 A iluminação adequada transforma completamente um aquário low tech. Diferente dos sistemas high tech, que exigem equipamentos sofisticados e CO₂ injetado, os aquários de baixa manutenção dependem de um equilíbrio delicado entre luz, nutrientes e plantas resistentes.
 
-Escolher a iluminação errada pode desencadear explosões de algas ou deixar suas plantas definhando. O segredo está em compreender que menos é mais neste estilo de aquarismo. Vamos explorar como selecionar, configurar e manter o sistema de iluminação perfeito para seu projeto low tech.
+Escolher a iluminação errada pode desencadear explosões de algas ou deixar suas plantas definhando. O segredo está em compreender que menos é mais neste estilo de aquarismo. Vamos explorar como selecionar, configurar e manter o sistema de iluminação perfeito para seu projeto low tech. Para comparar com montagens de luz média e alta, veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 ## O Que Caracteriza a Iluminação Low Tech
 
@@ -80,7 +79,7 @@ A tabela revela que LEDs, apesar do investimento inicial maior, apresentam melho
 
 O tempo de iluminação diária influencia tanto quanto a intensidade. Para aquários low tech, recomenda-se 6 a 8 horas de luz contínua.
 
-Iniciantes frequentemente cometem o erro de deixar a luz acesa 10-12 horas, imitando o ciclo natural do dia. Isso funciona em sistemas high tech com CO₂, mas em low tech apenas alimenta algas.
+Iniciantes frequentemente cometem o erro de deixar a luz acesa 10-12 horas, imitando o ciclo natural do dia. Nem em sistemas high tech com CO₂ isso costuma trazer ganho; em low tech, apenas alimenta algas.
 
 Divida o fotoperíodo estrategicamente:
 - **Manhã:** 3-4 horas
