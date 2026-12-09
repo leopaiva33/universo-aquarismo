@@ -54,6 +54,8 @@ Um LED de boa qualidade costuma ser **cerca de 1,5 a 2 vezes mais eficiente** qu
 - **Plantado:** branco de 6.500 a 7.000 K com reforço de vermelho e azul, comum nos modelos RGB.
 - **Marinho com corais:** dominância de azul, entre 10.000 e 20.000 K.
 
+Outra informação útil na ficha é o **IRC** (índice de reprodução de cor), que vai de 0 a 100: quanto mais alto, mais fiéis ficam as cores dos peixes e das plantas. Para aquário de água doce, prefira IRC acima de 80.
+
 Veja como ler o kelvin na embalagem em [temperatura de cor para aquário](/blog/temperatura-de-cor-kelvin-para-aquario). Para entender os modelos de espectro completo e os coloridos, há os guias de [LED full spectrum](/blog/led-full-spectrum-aquario) e de [LED RGB para aquário](/blog/led-rgb-para-aquario).
 
 ## Que formato de luminária

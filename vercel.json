@@ -12,6 +12,14 @@
     { "source": "/blog/led-para-aquario-barato", "destination": "/blog/led-para-aquario-custo-beneficio", "permanent": true },
     { "source": "/blog/guia-completo-iluminacao-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
     { "source": "/blog/iluminacao-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
+    { "source": "/blog/luz-ideal-para-peixes-tropicais", "destination": "/blog/iluminacao-para-aquario-de-peixes", "permanent": true },
+    { "source": "/blog/iluminacao-reef", "destination": "/blog/iluminacao-para-aquario-marinho", "permanent": true },
+    { "source": "/blog/luz-para-aquario-plantado", "destination": "/blog/iluminacao-para-aquario-plantado", "permanent": true },
+    { "source": "/blog/lampada-para-aquario-plantado", "destination": "/blog/iluminacao-para-aquario-plantado", "permanent": true },
+    { "source": "/blog/luz-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
+    { "source": "/blog/como-escolher-iluminacao-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
+    { "source": "/blog/led-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
+    { "source": "/blog/lampada-para-aquario", "destination": "/blog/melhor-iluminacao-para-aquario", "permanent": true },
     { "source": "/categoria/equipamentos", "destination": "/categoria/iluminacao-led", "permanent": true }
   ]
 }
