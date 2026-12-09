@@ -51,9 +51,9 @@ Para aquários de 50cm, um tubo T5 de 24W ou dois de 14W proporcionam iluminaç�
 |----------------|----------------------|----------------------|---------------------|
 | **Potência** | 10-15W | 18-25W | 28-40W |
 | **Lumens** | 800-1.200 | 1.400-2.000 | 2.200-3.500 |
-| **PAR (substrato)** | 30-50 | 50-80 | 80-120 |
-| **Temperatura cor** | 6.500-7.500K | 6.500-8.000K | 6.500-8.500K |
-| **Fotoperíodo** | 6-8h | 8-10h | 10-12h |
+| **PAR (substrato)** | 15-30 | 30-50 | 50-100+ |
+| **Temperatura cor** | 6.500-7.000K | 6.500-7.000K | 6.500-7.000K |
+| **Fotoperíodo** | 7-8h | 7-8h | 6-8h |
 
 ### Temperatura de Cor
 

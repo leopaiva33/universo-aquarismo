@@ -5,6 +5,7 @@ pubDate: 2026-06-15
 category: "Peixes"
 tags: [luz-para-aquario, discus, iluminacao-aquario, peixes-tropicais, aquario-plantado, equipamentos-aquarismo, cuidados-discus]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/luz-para-aquario-de-discus.jpg"
@@ -22,7 +23,7 @@ Sob iluminação intensa demais, os discus tendem a apresentar sinais claros de 
 
 Por outro lado, luz insuficiente também traz problemas. As cores perdem vivacidade, e se você mantém plantas junto aos discus, elas não terão energia suficiente para fotossíntese. O equilíbrio é a palavra-chave.
 
-A iluminação também regula o ciclo circadiano dos peixes. Discus precisam de 10 a 12 horas de luz diária para manter seus ritmos biológicos saudáveis. Esse ciclo previsível reduz o estresse e promove comportamento natural.
+A iluminação também regula o ciclo circadiano dos peixes. Discus vão bem com 8 a 10 horas de luz diária, de intensidade baixa a moderada, sempre no mesmo horário. Esse ciclo previsível reduz o estresse e promove comportamento natural.
 
 ## Tipos de Lâmpadas Ideais para Aquário de Discus
 
@@ -82,7 +83,7 @@ Observar o comportamento dos discus é essencial. Se eles nadam constantemente n
 
 ## Duração da Iluminação Diária
 
-O fotoperiodo adequado para discus gira em torno de 10 a 12 horas diárias. Esse intervalo replica os dias tropicais e mantém o ciclo biológico dos peixes estável.
+O fotoperíodo adequado para discus gira em torno de 8 a 10 horas diárias. Esse intervalo, sempre no mesmo horário, mantém o ciclo biológico dos peixes estável. As regras gerais para outras espécies estão no guia de [iluminação para aquário de peixes](/blog/iluminacao-para-aquario-de-peixes).
 
 Períodos mais longos não beneficiam os discus e podem favorecer o crescimento excessivo de algas. Já menos de 8 horas podem estressar os peixes e prejudicar plantas, caso você as mantenha.
 
@@ -166,7 +167,7 @@ Criar um ambiente propício para reprodução de discus envolve muitos fatores, 
 
 Se você mantém um aquário comunitário de discus, considere reduzir a intensidade luminosa em 20 a 30% durante períodos de desova. Isso reduz o estresse e a probabilidade de os pais comerem os ovos.
 
-Alguns criadores experientes recomendam fotoperiodos ligeiramente mais curtos (9 horas) para casais em aquários de reprodução. Isso simula períodos de menos chuva na Amazônia, que naturalmente estimulam a desova.
+Em aquários de reprodução, alguns criadores preferem luz mais fraca e fotoperíodos perto do limite inferior (cerca de 8 horas), para deixar os casais mais tranquilos.
 
 Evite mudanças bruscas na iluminação durante o período reprodutivo. Consistência é fundamental para que o casal se sinta seguro e prossiga com os cuidados parentais.
 

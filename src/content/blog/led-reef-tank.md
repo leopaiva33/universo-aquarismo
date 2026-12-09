@@ -5,6 +5,7 @@ pubDate: 2026-06-09
 category: "Aquário Marinho"
 tags: [led-reef-tank, iluminacao-aquario, aquario-marinho, reef-tank, corais, iluminacao-led, equipamentos-aquarismo]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-reef-tank.jpg"
@@ -18,7 +19,7 @@ Os sistemas LED revolucionaram completamente o hobby nos últimos anos. Eles sub
 
 A migração massiva para tecnologia LED não aconteceu por acaso. Três fatores principais impulsionaram essa mudança no aquarismo marinho moderno.
 
-**Eficiência energética incomparável.** Um sistema LED de qualidade consome aproximadamente 40-60% menos energia que sistemas HQI equivalentes. Para aquários que mantêm iluminação por 8-12 horas diárias, essa economia se traduz em diferença significativa na conta de energia ao longo do ano.
+**Eficiência energética incomparável.** Um sistema LED de qualidade consome aproximadamente 40-60% menos energia que sistemas HQI equivalentes. Para aquários que mantêm iluminação por 8 a 10 horas diárias, essa economia se traduz em diferença significativa na conta de energia ao longo do ano.
 
 O controle de temperatura também mudou completamente. Lâmpadas HQI transformavam o sump em verdadeiras saunas, exigindo chillers potentes em climas tropicais. Os LEDs geram calor muito menor, concentrado principalmente nos dissipadores traseiros. Muitos aquaristas conseguiram até desligar seus sistemas de resfriamento após a troca.
 
@@ -111,7 +112,7 @@ Comece com 30-40% da intensidade máxima durante a primeira semana. Aumente 10-1
 
 **Fotoperiodo realista.** Oito a dez horas de luz intensa por dia são suficientes. Períodos excessivamente longos não melhoram crescimento e podem estimular algas indesejadas. Configure rampa de 1-2 horas no início e fim, simulando amanhecer e entardecer.
 
-Leds azuis podem ficar ativos por mais tempo—muitos aquaristas mantêm "moonlight" azul intenso até 12-14 horas para apreciar fluorescência, reduzindo brancos para 8-10 horas.
+Os azuis costumam acender um pouco antes e apagar um pouco depois dos brancos, nas rampas, sem passar das 8 a 10 horas de luz no total. Luz lunar, se usada, deve ser bem fraca, não um azul intenso. Veja a rotina completa no guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho).
 
 Monitore sinais de estresse luminoso. Corais fechados durante o dia, cores desbotadas ou branqueamento nas pontas indicam intensidade excessiva. Tecido marrom escuro, crescimento lento ou abertura apenas noturna sugerem iluminação insuficiente.
 

@@ -5,6 +5,7 @@ pubDate: 2026-12-08
 category: "Aquário Marinho"
 tags: [fotoperiodo, iluminacao-aquario-marinho, aquario-recifal, corais, algas, led-marinho, timer-aquario]
 readTime: 9
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/fotoperiodo-aquario-marinho.jpg"
@@ -14,7 +15,7 @@ Quase todo aquarista marinho já passou por isso: o coral parece pálido, então
 
 Boa parte desse vaivém tem a ver com o fotoperíodo, o tempo diário em que as luzes ficam acesas. Ele costuma receber menos atenção que o espectro ou a potência do LED, mas pesa tanto quanto eles na saúde do sistema.
 
-Este guia reúne os valores de referência, a lógica por trás deles e um método prático para ajustar o fotoperíodo ao seu aquário sem depender de achismo.
+Este guia reúne os valores de referência, a lógica por trás deles e um método prático para ajustar o fotoperíodo ao seu aquário sem depender de achismo. Para PAR, espectro e escolha da luminária, veja o guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho).
 
 ## O que é fotoperíodo e por que ele importa no marinho
 
@@ -40,12 +41,12 @@ A tabela abaixo reúne faixas usadas com frequência por aquaristas experientes.
 
 | Tipo de aquário | Fotoperíodo total sugerido | Período de pico | Observações |
 |---|---|---|---|
-| Peixes com rocha viva (FOWLR) | 6 a 8 horas | 2 a 3 horas | Luz serve ao visual e ao ritmo dos peixes; menos horas ajudam a controlar algas |
+| Peixes com rocha viva (FOWLR) | 8 a 10 horas | Sem pico forte | Luz serve ao visual e ao ritmo dos peixes; com algas, fique perto de 8 horas |
 | Aquário recém-montado (ciclagem) | 5 a 7 horas | Sem pico forte | Reduz a explosão de diatomáceas nas primeiras semanas |
-| Corais moles e zoantídeos | 8 a 9 horas | 3 a 4 horas | Toleram bem luz moderada |
-| Corais LPS (euphyllia, favias, acantastreas) | 8 a 10 horas | 4 horas | Sensíveis a excesso de intensidade |
+| Corais moles e zoantídeos | 8 a 9 horas | 4 horas | Toleram bem luz moderada |
+| Corais LPS (euphyllia, favias, acantastreas) | 8 a 10 horas | 4 a 5 horas | Sensíveis a excesso de intensidade |
 | Corais SPS (acropora, montipora) | 9 a 10 horas | 4 a 6 horas | Mais exigentes em luz e em estabilidade de parâmetros |
-| Nano recife | 7 a 9 horas | 3 a 4 horas | Volume pequeno amplifica erros; ajustes devem ser graduais |
+| Nano recife | 8 a 9 horas | 4 horas | Volume pequeno amplifica erros; ajustes devem ser graduais |
 
 Note que o total inclui as rampas de subida e descida. O período de pico, em que a luz atinge a intensidade máxima, é bem mais curto.
 
@@ -161,7 +162,7 @@ Evitar esses erros já resolve boa parte dos problemas atribuídos a "azar" ou "
 
 ### Quantas horas de luz um aquário marinho precisa por dia?
 
-A maioria dos aquários recifais funciona bem com 8 a 10 horas de luz total, incluindo as rampas de amanhecer e entardecer. Aquários só de peixes com rocha viva podem usar de 6 a 8 horas. O valor ideal depende da intensidade da luminária, dos corais mantidos e do nível de nutrientes.
+A maioria dos aquários recifais funciona bem com 8 a 10 horas de luz total, incluindo as rampas de amanhecer e entardecer. Aquários só de peixes com rocha viva podem usar de 8 a 10 horas de luz moderada. O valor ideal depende da intensidade da luminária, dos corais mantidos e do nível de nutrientes.
 
 ### Posso deixar a luz do aquário marinho ligada 24 horas?
 
@@ -169,7 +170,7 @@ Não é recomendável. Peixes e corais precisam de um período de escuridão par
 
 ### O fotoperíodo muda se eu tiver só peixes?
 
-Sim. Sem corais fotossintetizantes, a luz serve mais ao visual e ao ritmo natural dos peixes. Nesse caso, de 6 a 8 horas costumam bastar e ajudam a reduzir o crescimento de algas. O ciclo regular continua sendo importante para o comportamento dos animais.
+Sim. Sem corais fotossintetizantes, a luz serve mais ao visual e ao ritmo natural dos peixes. Nesse caso, de 8 a 10 horas de luz moderada costumam bastar; se aparecerem algas, fique perto de 8 horas. O ciclo regular continua sendo importante para o comportamento dos animais.
 
 ### Como saber se estou usando luz demais ou de menos?
 

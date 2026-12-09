@@ -5,6 +5,7 @@ pubDate: 2026-12-04
 category: "Peixes"
 tags: [betta, iluminacao-aquario, fotoperiodo, led-para-aquario, cuidados-com-betta, aquario-pequeno, plantas-aquaticas]
 readTime: 9
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/betta-precisa-de-luz-no-aquario.jpg"
@@ -40,13 +41,13 @@ Uma luminária própria, com timer, resolve esse problema. Ela entrega uma rotin
 
 O período de iluminação artificial é chamado de fotoperíodo. Para o betta, a faixa mais segura fica entre **8 e 10 horas de luz por dia**, seguidas de 14 a 16 horas de escuridão.
 
-Quem tem plantas exigentes às vezes estende para 10 ou 12 horas, mas isso pede mais atenção ao controle de algas. Para o peixe, mais horas de luz não significam mais bem-estar.
+Mesmo com plantas exigentes, passar de 10 horas não ajuda as plantas e só aumenta o risco de algas. Para o peixe, mais horas de luz não significam mais bem-estar.
 
 | Situação do aquário | Fotoperíodo sugerido | Intensidade |
 |---|---|---|
-| Sem plantas vivas (decoração artificial) | 6 a 8 horas | Baixa a moderada |
+| Sem plantas vivas (decoração artificial) | 8 a 10 horas | Baixa a moderada |
 | Plantas de baixa exigência (anúbias, samambaia-de-java, musgos) | 8 horas | Moderada |
-| Plantas de exigência média (criptocorines, echinodorus pequenos) | 8 a 10 horas | Moderada |
+| Plantas de exigência média (criptocorines, echinodorus pequenos) | 8 horas | Moderada |
 | Aquário recém-montado, com algas aparecendo | 6 horas, por algumas semanas | Reduzida |
 
 Esses números são pontos de partida, não regras fixas. Observe o comportamento do peixe e a aparência do aquário, e ajuste aos poucos.
@@ -150,7 +151,7 @@ O branco neutro a frio, entre 5.000 K e 6.500 K, é uma boa escolha. Ele se apro
 
 ### Aquário de betta sem plantas precisa de luz forte?
 
-Não. Sem plantas vivas, a iluminação serve apenas para o ciclo do peixe e para você enxergá-lo. Uma luz de intensidade baixa a moderada por 6 a 8 horas costuma ser suficiente. Luz forte nesse cenário só aumenta o risco de algas.
+Não. Sem plantas vivas, a iluminação serve apenas para o ciclo do peixe e para você enxergá-lo. Uma luz de intensidade baixa a moderada por 8 a 10 horas costuma ser suficiente; se aparecerem algas, fique perto de 8. Luz forte nesse cenário só aumenta o risco de algas.
 
 ## Conclusão
 
@@ -158,4 +159,4 @@ O betta precisa de luz, mas em quantidade e horário adequados. Uma iluminação
 
 Observe seu betta. O comportamento dele mostra se a rotina está certa: nado tranquilo, apetite normal, cores vivas e descanso à noite são bons sinais. Se algo estiver fora do padrão, ajuste a luz aos poucos e acompanhe o resultado.
 
-Quer aprofundar o cuidado com seu peixe? Continue explorando o Universo Aquarismo e veja nossos outros guias sobre iluminação, plantas aquáticas e manejo de aquários pequenos. Se tiver dúvidas sobre o seu caso, fale com a gente pela [página de contato](/contato).
+Quer aprofundar o cuidado com seu peixe? Continue explorando o Universo Aquarismo e veja nossos outros guias sobre iluminação, plantas aquáticas e manejo de aquários pequenos. Para comparar com outras espécies, veja o guia de [iluminação para aquário de peixes](/blog/iluminacao-para-aquario-de-peixes). Se tiver dúvidas sobre o seu caso, fale com a gente pela [página de contato](/contato).

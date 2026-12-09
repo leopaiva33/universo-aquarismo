@@ -5,6 +5,7 @@ pubDate: 2026-06-02
 category: "Aquário Marinho"
 tags: [led-para-aquario-marinho, iluminacao-aquario, aquario-marinho, iluminacao-corais, equipamentos-aquario, reef-tank, aquarismo-marinho]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-para-aquario-marinho.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/led-para-aquario-marinho.jpg"
 
 A iluminação é o coração pulsante de um aquário marinho saudável. Diferente dos sistemas de água doce, o ambiente marinho demanda não apenas luz para visibilidade, mas espectros específicos que sustentam a vida dos corais e invertebrados fotossintéticos.
 
-Os sistemas LED revolucionaram o aquarismo marinho nas últimas duas décadas. Eles combinam eficiência energética, espectro personalizável e durabilidade superior às antigas lâmpadas HQI e fluorescentes. Mas escolher o LED adequado exige compreender conceitos fundamentais que vão além do simples "mais watts é melhor".
+Os sistemas LED revolucionaram o aquarismo marinho nas últimas duas décadas. Eles combinam eficiência energética, espectro personalizável e durabilidade superior às antigas lâmpadas HQI e fluorescentes. Mas escolher o LED adequado exige compreender conceitos fundamentais que vão além do simples "mais watts é melhor". Para a visão geral de PAR por coral, espectro e horas de luz, veja o guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho).
 
 ## O Que Torna o LED Marinho Diferente
 
@@ -26,7 +27,7 @@ Os LEDs comuns de aquário de água doce enfatizam o espectro completo com balan
 
 **Espectro otimizado:** 40-70% de LEDs azuis e actínicos, contra 20-30% nos sistemas de água doce.
 
-**Intensidade superior:** Corais SPS exigem 200-400 PAR na superfície, enquanto plantas aquáticas prosperam com 50-100 PAR.
+**Intensidade superior:** Corais SPS exigem 200-400 PAR no ponto onde ficam, enquanto plantas aquáticas prosperam com 15 a 100 no substrato, conforme a espécie.
 
 **Controle de canais:** Ajuste independente de azuis, brancos, violetas e vermelhos para simular nascer e pôr do sol.
 
@@ -215,7 +216,7 @@ Busque revendedores autorizados que ofereçam garantia oficial. LEDs importados 
 ## Perguntas Frequentes
 
 **Quanto tempo devo manter o LED ligado diariamente?**
-O ciclo ideal para aquários marinhos é 8-10 horas de luz plena, com 1-2 horas de rampa no amanhecer e anoitecer. Períodos mais longos favorecem algas indesejadas sem beneficiar os corais. Alguns aquaristas incluem 1-2 horas de "modo lunar" com apenas azuis profundos para observação noturna.
+O ciclo ideal para aquários marinhos é de 8 a 10 horas de luz no total, incluindo 1 a 2 horas de rampa no amanhecer e no anoitecer e 4 a 6 horas de pico. Períodos mais longos favorecem algas indesejadas sem beneficiar os corais. Alguns aquaristas incluem 1-2 horas de "modo lunar", bem fraco, com apenas azuis profundos para observação noturna.
 
 **Posso usar LED de água doce em aquário marinho?**
 Tecnicamente funciona, mas com resultados ruins. O espectro inadequado causa crescimento lento de corais e proliferação de algas. LEDs de água doce enfatizam verde-amarelo para reproduzir cores de plantas, exatamente o oposto do azul intenso que zooxantelas e corais precisam para fotossíntese eficiente.

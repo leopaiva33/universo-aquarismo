@@ -5,6 +5,7 @@ pubDate: 2026-06-04
 category: "Aquário Marinho"
 tags: [luz-para-coral, iluminacao-aquario, corais-marinhos, aquario-marinho, equipamentos-aquario, reef-tank, led-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/luz-para-coral.jpg"
@@ -88,18 +89,19 @@ Adequados para aquaristas iniciantes ou aquários com limitações de equipament
 - Mushrooms (Discosoma, Rhodactis)
 - Zoanthus e Palythoa
 - Ricordea florida
-- Alguns corais LPS como Catalaphyllia
+- Corais moles como Sarcophyton e Sinularia
 
-### Corais de Média Luminosidade (150-300 PAR)
+### Corais de Média Luminosidade (100-200 PAR)
 
-Representam a maioria dos corais mantidos em aquários domésticos:
+A maioria dos LPS mantidos em aquários domésticos fica nesta faixa:
+- Catalaphyllia
 - Euphyllia (Hammer, Torch, Frogspawn)
 - Goniopora e Alveopora
 - Trachyphyllia
 - Acanthastrea
 - Favias e Lobophyllia
 
-### Corais de Alta Luminosidade (300-500+ PAR)
+### Corais de Alta Luminosidade (200-400 PAR)
 
 Requerem equipamento potente e experiência do aquarista:
 - Acropora (maioria das espécies)
@@ -108,7 +110,7 @@ Requerem equipamento potente e experiência do aquarista:
 - Seriatopora
 - Stylophora
 
-A profundidade do aquário influencia diretamente na intensidade necessária. Para cada 10 cm de profundidade adicional, você perde aproximadamente 20-30% da intensidade luminosa inicial.
+Essas faixas são as mesmas do guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho), que explica como posicionar cada grupo na rocha. A profundidade do aquário influencia diretamente na intensidade necessária. Para cada 10 cm de profundidade adicional, você perde aproximadamente 20-30% da intensidade luminosa inicial.
 
 ## Espectro de Cores e Temperatura Kelvin
 
@@ -143,7 +145,7 @@ Os corais necessitam de um ciclo regular de luz e escuridão, similar ao que exp
 
 ### Duração Recomendada
 
-A maioria dos corais prospera com 8-10 horas de iluminação plena diariamente. Períodos mais longos não trazem benefícios adicionais e podem estimular crescimento de algas indesejadas.
+A maioria dos corais prospera com 8 a 10 horas de luz no total, contando as rampas, com 4 a 6 horas de intensidade máxima. Períodos mais longos não trazem benefícios adicionais e podem estimular crescimento de algas indesejadas.
 
 ### Programação por Fases
 
@@ -151,7 +153,7 @@ Um sistema ideal simula o nascer e o pôr do sol:
 
 **Amanhecer (30-60 minutos)**. Aumento gradual da intensidade, começando com tons de violeta e azul em baixa intensidade.
 
-**Dia pleno (6-8 horas)**. Intensidade máxima com espectro completo.
+**Dia pleno (4-6 horas)**. Intensidade máxima com espectro completo. Entre as rampas e o pico, use transições de 1 a 2 horas para fechar 8 a 10 horas no total.
 
 **Entardecer (30-60 minutos)**. Redução gradual, voltando aos tons azuis antes do apagamento total.
 

@@ -5,6 +5,7 @@ pubDate: 2026-06-05
 category: "Aquário Marinho"
 tags: [led-aquario-marinho, iluminacao-aquario, corais, aquario-marinho, equipamentos-reef, iluminacao-corais, led-aquarismo]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/melhor-led-para-aquario-marinho.jpg"
@@ -28,7 +29,7 @@ LEDs de qualidade oferecem controle independente desses canais. Você pode ajust
 
 PAR (Photosynthetically Active Radiation) mede a quantidade de luz utilizável para fotossíntese. Medido em μmol/m²/s, esse valor determina quais corais você pode manter.
 
-Corais de luz baixa (LPS, soft corals) necessitam 50-150 PAR. Espécies de demanda média requerem 150-250 PAR. Já os corais SPS de águas rasas exigem valores acima de 250 PAR, podendo chegar a 400-500 em alguns casos.
+Corais moles e zoantídeos vão bem com 50 a 150 de PAR. LPS preferem 100 a 200. Já os corais SPS de águas rasas exigem 200 a 400. As faixas completas estão no guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho).
 
 A penetração da luz também importa. Um LED potente instalado muito alto pode não entregar PAR suficiente no substrato de aquários profundos.
 
@@ -104,7 +105,7 @@ LEDs mais acessíveis funcionam perfeitamente. O importante é oferecer ciclo di
 
 ### Para Recifes com Soft Corals e LPS
 
-Esses corais toleram intensidades moderadas (50-200 PAR). LEDs intermediários como o Boyu Reef LED II ou China boxes de qualidade atendem satisfatoriamente.
+Esses corais toleram intensidades moderadas (50 a 200 de PAR). LEDs intermediários como o Boyu Reef LED II ou China boxes de qualidade atendem satisfatoriamente.
 
 Certifique-se de que o LED oferece boa penetração azul. Muitos soft corals fluorescentes exibem cores espetaculares sob luz actínica (420-460nm).
 
@@ -162,7 +163,7 @@ Aumente 10-15% semanalmente até atingir a intensidade desejada. Corais SPS pode
 
 Oito a dez horas de luz intensa representam o padrão para a maioria dos recifes. Períodos mais longos raramente beneficiam os corais e frequentemente estimulam algas.
 
-Programe 1-2 horas de intensidade crescente (sunrise), 6-8 horas de pico e 1-2 horas de intensidade decrescente (sunset). Luz lunar (azul mínimo) pode permanecer ligada durante a noite.
+Programe 1-2 horas de intensidade crescente (sunrise), 4-6 horas de pico e 1-2 horas de intensidade decrescente (sunset), somando 8 a 10 horas de luz. Luz lunar, se usada, deve ser bem fraca e não precisa ficar a noite inteira.
 
 ### Ajustes Baseados em Observação
 

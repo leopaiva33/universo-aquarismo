@@ -5,6 +5,7 @@ pubDate: 2026-06-10
 category: "Aquário Marinho"
 tags: [par-aquario-marinho, iluminacao-aquario, corais, reef, equipamentos-aquarismo, led-aquario, parametros-agua]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/par-aquario-marinho.jpg"
@@ -32,29 +33,31 @@ A intensidade do PAR varia drasticamente dependendo da profundidade no aquário.
 
 Os corais marinhos possuem necessidades luminosas variadas que refletem seus habitats naturais. Compreender essas diferenças é essencial para o posicionamento correto no aquário.
 
-### Corais de Baixa Luz (50-150 μmol/m²/s)
+### Corais Moles e Zoantídeos (50-150 μmol/m²/s)
 
-Estes corais habitam naturalmente águas mais profundas ou áreas sombreadas dos recifes. Incluem muitos LPS (Large Polyp Stony) e corais moles.
+Estes corais habitam naturalmente águas mais profundas ou áreas sombreadas dos recifes, ou toleram bem uma ampla faixa de luz.
 
-Trachyphyllia, Lobophyllia e Fungia prosperam nesta faixa. Eles possuem zooxantelas adaptadas a capturar luz em ambientes com menor intensidade luminosa.
+Zoanthus, palythoa e corais moles como xênia, sinularia e sarcophyton prosperam nesta faixa.
 
 Cogumelos (Discosoma, Rhodactis) também se desenvolvem bem com PAR moderado. Na verdade, luz excessiva pode fazer com que se retraiam ou percam suas cores características.
 
-### Corais de Luz Moderada (150-300 μmol/m²/s)
+### Corais LPS (100-200 μmol/m²/s)
 
-A maioria dos corais de aquário marinho se encaixa nesta categoria intermediária. Aqui encontramos muitos SPS (Small Polyp Stony) de fácil manutenção e diversos LPS.
+Os LPS (Large Polyp Stony, de pólipos grandes) formam a faixa intermediária, e muitos deles ficam bem na metade de baixo da rocha.
 
-Montipora, Pocillopora e muitas espécies de Acropora menos exigentes se desenvolvem bem nesta faixa. É também ideal para zoanthus, palythoa e diversos corais moles como xênia e sinularia.
+Euphyllia, Trachyphyllia, Lobophyllia, Favia e Fungia se desenvolvem bem nesta faixa. Alguns SPS mais tolerantes, como certas Montipora, também aceitam o limite superior.
 
 Esta faixa oferece boa margem de segurança. Você pode ajustar gradualmente para cima ou para baixo conforme observa a resposta dos corais.
 
-### Corais de Alta Luz (300-500+ μmol/m²/s)
+### Corais SPS (200-400 μmol/m²/s)
 
-Corais que habitam águas rasas e recebem sol direto nos recifes naturais precisam desses valores elevados. Principalmente SPS exigentes como Acropora, Montipora digitata e Seriatopora.
+Corais que habitam águas rasas e recebem sol direto nos recifes naturais precisam desses valores elevados. Principalmente SPS (Small Polyp Stony) como Acropora, Pocillopora, Montipora digitata e Seriatopora.
 
 Estes corais desenvolveram adaptações para utilizar e até se proteger de alta intensidade luminosa. Possuem pigmentos fluorescentes que funcionam como protetor solar biológico.
 
-Tenridoras (Tridacna) também requerem PAR elevado. Suas zooxantelas precisam de muita luz para fornecer energia suficiente para esses moluscos gigantes.
+Mariscos gigantes (Tridacna) também requerem PAR elevado. Suas zooxantelas precisam de muita luz para fornecer energia suficiente a esses moluscos.
+
+Essas são as mesmas faixas do guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho).
 
 | Tipo de Coral | PAR Ideal (μmol/m²/s) | Exemplos Comuns | Posicionamento Sugerido |
 |---------------|------------------------|-----------------|-------------------------|
@@ -156,9 +159,9 @@ Recursos como controle de intensidade (dimming) e programação permitem simular
 
 ### Calculando a Necessidade do Seu Aquário
 
-Como regra geral, para aquários até 50cm de profundidade com corais mistos, procure luminárias que entreguem 200-300 μmol/m²/s no substrato quando operando a 70-80% da capacidade.
+Como regra geral, para aquários até 50cm de profundidade com corais mistos, procure luminárias que entreguem cerca de 200 a 300 μmol/m²/s no topo da rocha quando operando a 70-80% da capacidade. Assim sobra margem para os SPS no alto e a luz cai naturalmente para 50 a 150 perto do substrato, onde ficam os corais moles.
 
-Aquários mais profundos ou focados em SPS exigentes necessitam luminárias que produzam 400-500 μmol/m²/s a 40-50cm de profundidade.
+Aquários mais profundos ou focados em SPS exigentes necessitam luminárias que mantenham 200 a 400 μmol/m²/s na altura onde os SPS ficam, sem precisar trabalhar no máximo.
 
 Considere também a área de cobertura. Luminárias focalizadoras criam PAR alto no centro mas valores baixos nas laterais. Modelos com lentes mais abertas distribuem luz mais uniformemente.
 
