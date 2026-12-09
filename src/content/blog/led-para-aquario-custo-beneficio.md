@@ -23,9 +23,9 @@ Muitos aquaristas iniciantes compram luminárias baratas que duram poucos meses.
 
 ### Consumo Energético e Economia Real
 
-LEDs genuínos consomem entre 60% e 80% menos energia que fluorescentes. Uma luminária LED de 30W equivale a uma fluorescente de 90W em intensidade luminosa.
+LEDs de qualidade consomem cerca de 35 a 50% menos energia que fluorescentes para a mesma luz útil. Uma luminária LED de 30W entrega mais ou menos a mesma luz de uma fluorescente de 45 a 60W.
 
-Considerando uso diário de 8 horas, a economia anual pode ultrapassar R$ 150 por aquário. Em cinco anos, período típico de vida útil de um LED de qualidade, essa diferença paga o investimento inicial.
+Considerando uso diário de 8 horas, a economia fica na casa de dezenas de reais por ano por aquário, e cresce com o tamanho do aquário e a tarifa da sua região. Somada ao fim das trocas anuais de lâmpada, ela ajuda a pagar o investimento inicial ao longo dos anos.
 
 Verifique sempre a potência real (W) e não apenas a "equivalência". Fabricantes menos sérios inflacionam números para aparentar maior potência.
 
@@ -63,7 +63,7 @@ O melhor custo benefício concentra-se nesta faixa. Atende aquários até 150L c
 
 **Diferenciais:** dissipadores de alumínio, drivers certificados, espectro mais completo, garantias superiores a 1 ano.
 
-Aqui encontramos tanto marcas nacionais consolidadas quanto importadas de qualidade. A relação investimento versus durabilidade se torna mais favorável.
+Aqui estão as marcas com melhor equilíbrio entre preço, recursos e garantia. A relação investimento versus durabilidade se torna mais favorável.
 
 ### Categoria Premium (Acima de R$ 400)
 
@@ -73,17 +73,15 @@ Voltada para aquapaisagismo profissional e aquários plantados high-tech. Oferec
 
 O retorno do investimento justifica-se apenas para quem leva o aquarismo a sério e mantém plantas exigentes como carpetes densos.
 
-## Comparativo: Principais Modelos Custo Benefício 2026
+## O Que Esperar de Cada Faixa
 
-| Modelo | Preço Médio | Potência | Aquários Indicados | Vida Útil | Destaque |
-|--------|-------------|----------|-------------------|-----------|----------|
-| NeoLED Basic | R$ 89 | 18W | Até 40L | 2-3 anos | Melhor entrada |
-| AquaBright 30 | R$ 165 | 30W | 40-80L | 4-5 anos | Custo benefício ideal |
-| PlantGrow Pro | R$ 285 | 45W | 80-120L | 5-7 anos | Melhor para plantados |
-| HyperLux Full | R$ 450 | 60W | 120-180L | 8-10 anos | Premium acessível |
-| AquaSpec Master | R$ 720 | 90W | Acima de 200L | 10+ anos | High-tech completo |
+| Faixa | Aquários indicados | O que costuma oferecer | O que conferir antes de comprar |
+|--------|-------------------|------------------------|--------------------------------|
+| Entrada | Até 50 L, peixes ou plantas de luz baixa | Liga e desliga, espectro branco simples | Comprimento certo e proteção contra umidade |
+| Intermediária | 50 a 150 L, plantado de luz baixa a média | Dimmer, timer, branco com reforço de vermelho e azul | PAR informado na profundidade do seu aquário |
+| Premium | Plantado high-tech, aquapaisagismo, marinho | Canais independentes, aplicativo, rampas de nascer e pôr do sol | Garantia, assistência no Brasil e PAR por altura |
 
-Esta tabela reflete pesquisa de mercado realizada no primeiro semestre de 2026. Preços variam conforme região e revendedor.
+Preços e modelos mudam rápido. Em vez de procurar "o melhor modelo", use a tabela para saber em que faixa você está e compare, dentro dela, o PAR e a garantia de cada opção.
 
 ## Como Calcular a Necessidade Real do Seu Aquário
 
@@ -175,17 +173,17 @@ O custo adicional de R$ 80 a R$ 150 protege não apenas a luminária, mas todo o
 
 ## Marcas Confiáveis no Mercado Brasileiro
 
-### Fabricantes Nacionais Consolidados
+### Marcas de Entrada com Boa Distribuição
 
-Empresas como Boyu, Sunsun e Resun possuem linhas específicas para aquarismo com boa relação custo benefício. Oferecem assistência técnica no Brasil e peças de reposição acessíveis.
+Marcas como Boyu, Sunsun e Resun têm linhas para aquarismo vendidas em muitas lojas do país, o que facilita achar o produto e trocar em caso de defeito. Confira com o vendedor a garantia e a assistência antes de comprar.
 
 Privilegie marcas com garantia mínima de 1 ano e suporte técnico acessível. Evite luminárias sem informações claras sobre o fabricante.
 
 ### Importadas com Presença Nacional
 
-Nicrew e Hygger dominam o segmento intermediário com produtos de qualidade superior a preços competitivos. Disponíveis em marketplaces com entrega rápida.
+Nicrew e Hygger são opções comuns no segmento intermediário, com dimmer e timer a preços competitivos, e aparecem com frequência em marketplaces.
 
-Chihiros e Twinstar representam o topo de linha para aquapaisagismo profissional. Investimento alto, mas retorno comprovado em durabilidade e performance.
+Chihiros e Twinstar são referências no topo de linha para aquapaisagismo. O investimento é alto e faz sentido sobretudo para plantados exigentes.
 
 ### Como Identificar Falsificações
 
