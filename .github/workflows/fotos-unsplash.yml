@@ -1,0 +1,48 @@
+name: Fotos do Unsplash
+
+# Troca a imagem de destaque de artigos com fotos do Unsplash, em duas etapas:
+# 1. buscar: baixa miniaturas candidatas em candidatas/<slug>/ para escolher.
+# 2. aplicar: baixa a foto escolhida em src/assets/blog/<slug>.jpg.
+# Grava o resultado no mesmo branch em que rodou. Usa o segredo UNSPLASH_ACCESS_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'buscar ou aplicar'
+        required: true
+        type: choice
+        options: [buscar, aplicar]
+      itens:
+        description: 'buscar: slug=busca1|busca2;slug2=... — aplicar: slug=id_da_foto;slug2=id'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install httpx
+      - name: Rodar
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          MODO: ${{ inputs.modo }}
+          ITENS: ${{ inputs.itens }}
+        run: python scripts/fotos_unsplash.py "$MODO" "$ITENS"
+      - name: Gravar
+        env:
+          MODO: ${{ inputs.modo }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "chore: fotos do Unsplash ($MODO)"
+          git pull --rebase
+          git push
