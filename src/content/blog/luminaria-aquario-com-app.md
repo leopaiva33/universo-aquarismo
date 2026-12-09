@@ -5,6 +5,7 @@ pubDate: 2026-06-29
 category: "Iluminação LED"
 tags: [luminaria-aquario-app, iluminacao-aquario, automacao-aquario, led-aquario, aquario-inteligente, tecnologia-aquarismo, iluminacao-plantado]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/luminaria-aquario-com-app.jpg"
@@ -14,7 +15,7 @@ A tecnologia transformou radicalmente o aquarismo moderno. Se antes ajustar a il
 
 Quando testei minha primeira luminária conectada, a diferença foi imediata. Programei um nascer do sol gradual às 7h da manhã, intensidade plena durante o dia e um pôr do sol suave às 19h. Meus peixes ficaram visivelmente mais calmos, e as plantas carpetes responderam com crescimento vigoroso.
 
-Mas nem toda luminária com app entrega o que promete. Vamos explorar o que realmente importa na hora de escolher esse equipamento essencial.
+Mas nem toda luminária com app entrega o que promete. Vamos explorar o que realmente importa na hora de escolher esse equipamento essencial. Para a visão geral de PAR, temperatura de cor e horas de luz por tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## O Que Faz Uma Luminária com App Ser Diferente
 
@@ -70,7 +71,7 @@ Evite apps que exigem criação de conta com dados desnecessários ou que bombar
 
 A tabela reflete valores médios em junho de 2026. O PAR (Radiação Fotossinteticamente Ativa) indica a intensidade luminosa útil para plantas — quanto maior, melhor para plantados exigentes.
 
-Para aquários plantados de alta tecnologia, invista em modelos com PAR acima de 150 μmol. Aquários comunitários ou de ciclídeos funcionam bem com 80-120 μmol.
+Esses valores são medidos a 30 cm da luminária; o que importa para as plantas é o PAR no substrato: 15 a 30 μmol/m²/s para plantas de baixa luz, 30 a 50 para as médias e 50 a 100 ou mais para plantados de alta tecnologia. Aquários comunitários ou de ciclídeos sem plantas exigentes não precisam de luz forte.
 
 A quantidade de canais determina a precisão do controle de cor. Modelos com 6-7 canais permitem ajustes sutis que realçam cores naturais sem criar tons artificiais.
 
@@ -82,7 +83,7 @@ A quantidade de canais determina a precisão do controle de cor. Modelos com 6-7
 
 **Ciclídeos africanos:** Intensifique o canal azul (450nm) para realçar cores amarelas e laranjas. Reduza o vermelho para evitar tons artificiais. Fotoperíodo de 12 horas com picos de intensidade ao meio-dia estimulam comportamentos territoriais.
 
-**Aquário marinho de corais:** Use todos os canais em capacidade máxima durante 6-8 horas. Adicione picos UV (se disponível) por 2 horas diárias para fluorescência. Simule luar com 5% de intensidade azul durante a noite para observar comportamentos noturnos.
+**Aquário marinho de corais:** Mantenha o pico de intensidade por 4 a 6 horas, dentro de 8 a 10 horas de luz no total. Adicione picos UV (se disponível) por 2 horas diárias para fluorescência. Simule luar com 5% de intensidade azul durante a noite para observar comportamentos noturnos.
 
 **Aquascaping estilo Iwagumi:** Uniformidade é crucial. Configure todos os canais igualmente e evite variações bruscas. O crescimento carpete exige consistência — altere configurações apenas a cada 15 dias.
 

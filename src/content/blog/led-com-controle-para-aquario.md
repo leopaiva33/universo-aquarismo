@@ -5,6 +5,7 @@ pubDate: 2026-06-25
 category: "Iluminação LED"
 tags: [iluminacao-aquario, led-aquario, controle-remoto, automacao-aquario, iluminacao-inteligente, equipamentos-aquarismo, tecnologia-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-com-controle-para-aquario.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/led-com-controle-para-aquario.jpg"
 
 A iluminação com LED controlável revolucionou o aquarismo moderno. Aquaristas de todos os níveis buscam sistemas que ofereçam praticidade, economia e resultados visuais impressionantes. A capacidade de ajustar intensidade, cor e programar ciclos luminosos transforma completamente a experiência de manter um aquário saudável.
 
-Os sistemas de LED com controle permitem simular nascer e pôr do sol, criar efeitos de nuvens passageiras e até tempestades. Essas funções não são apenas estéticas — elas contribuem para o bem-estar dos peixes e o desenvolvimento saudável das plantas aquáticas.
+Os sistemas de LED com controle permitem simular nascer e pôr do sol, criar efeitos de nuvens passageiras e até tempestades. Essas funções não são apenas estéticas — elas contribuem para o bem-estar dos peixes e o desenvolvimento saudável das plantas aquáticas. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 ## Por Que Escolher LED com Controle Remoto
 
@@ -82,7 +83,7 @@ LEDs com controle permitem aumentar temporariamente o vermelho para acelerar cre
 
 Espécies de crescimento lento, como Anubias e microsorum, preferem intensidade moderada. Configure entre 40-60% da potência máxima. Plantas de carpete, como glossostigma e hemianthus, precisam de 80-100% para se espalharem adequadamente.
 
-O período fotoperiódico também influencia diretamente. A maioria das plantas tropicais se desenvolve melhor com 8 a 10 horas de luz intensa. Períodos maiores podem favorecer algas sem beneficiar as plantas.
+O período fotoperiódico também influencia diretamente. Em aquários plantados, 6 a 8 horas de luz por dia bastam para a maioria das plantas (veja o guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado)). Períodos maiores podem favorecer algas sem beneficiar as plantas.
 
 ## Impacto no Comportamento dos Peixes
 

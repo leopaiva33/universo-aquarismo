@@ -5,13 +5,14 @@ pubDate: 2026-05-07
 category: "Iluminação LED"
 tags: ["luminaria-aquario", "led", "chihiros", "fluval", "twinstar", "marinho", "plantado"]
 readTime: 11
+updatedDate: 2026-12-09
 featured: false
 draft: false
 ---
 
 A luminária certa transforma um aquário comum em algo memorável. A errada drena dinheiro em energia, mata plantas e alimenta algas. Antes de comprar, vale entender o que separa uma luminária realmente boa de uma que parece boa na caixa.
 
-Neste guia você encontra os modelos mais indicados para cada tipo de aquário disponíveis no Brasil em 2026 — com análise honesta de desempenho, pontos fortes, limitações e para quem cada um faz sentido.
+Neste guia você encontra os modelos mais indicados para cada tipo de aquário disponíveis no Brasil em 2026 — com análise honesta de desempenho, pontos fortes, limitações e para quem cada um faz sentido. Para comparar com as outras opções de luz e ver como escolher pelo tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## O Que Faz uma Luminária para Aquário Ser Boa?
 
@@ -203,7 +204,7 @@ A Chihiros WRGB II é a mais recomendada para custo-benefício em plantados de m
 Para aquários marinhos e plantados avançados, sim. Marcas como Kessil, AI e Radion têm desempenho superior sem equivalente nacional. Para plantados de entrada, há boas opções nacionais e com revendedores no Brasil.
 
 **Luminária de aquário pode ficar ligada 24 horas?**
-Não. O fotoperíodo é essencial para o equilíbrio do aquário. 8 a 10 horas para plantados, 6 a 8 horas para peixes. Luz contínua favorece algas e estressam os animais.
+Não. O fotoperíodo é essencial para o equilíbrio do aquário. 6 a 8 horas para plantados, 8 a 10 horas para aquários só com peixes. Luz contínua favorece algas e estressam os animais.
 
 **Qual a diferença entre luminária T5 e LED para aquário?**
 LED consome menos energia, dura mais, gera menos calor e oferece controle de espectro. T5 ainda funciona bem, mas para novos projetos o LED é superior em praticamente todos os aspectos.

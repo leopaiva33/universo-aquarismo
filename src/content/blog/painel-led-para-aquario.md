@@ -5,6 +5,7 @@ pubDate: 2026-06-23
 category: "Iluminação LED"
 tags: [painel-led-aquario, iluminacao-aquario, equipamentos-aquarismo, led-aquario, plantado, iluminacao-subaquatica, aquario-plantado]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/painel-led-para-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada transforma completamente um aquário. Um painel LED para
 
 Escolher o modelo certo pode parecer desafiador diante de tantas opções disponíveis no mercado. Potência, espectro de luz, eficiência energética e durabilidade são apenas alguns dos fatores que merecem atenção cuidadosa antes da compra.
 
-Este guia reúne informações técnicas essenciais para ajudá-lo a tomar uma decisão informada, considerando as necessidades específicas do seu aquário.
+Este guia reúne informações técnicas essenciais para ajudá-lo a tomar uma decisão informada, considerando as necessidades específicas do seu aquário. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 ## Por Que Escolher Painel LED em Vez de Outras Iluminações
 
@@ -160,7 +161,7 @@ O excesso de luz sem balanceamento de nutrientes e CO₂ dispara explosões de a
 
 Plantas tapetes exigem iluminação intensa e bem distribuída. Espécies como Hemianthus callitrichoides necessitam pelo menos 60 lumens por litro para carpete denso.
 
-O fotoperíodo ideal varia entre 6-10 horas diárias. Períodos prolongados favorecem algas sem beneficiar proporcionalmente as plantas.
+O fotoperíodo ideal é de 6 a 8 horas diárias em aquários plantados e de 8 a 10 em aquários só com peixes. Períodos prolongados favorecem algas sem beneficiar proporcionalmente as plantas.
 
 A aclimatação gradual após instalação de iluminação mais potente previne choque fotossintético. Aumente progressivamente a intensidade ao longo de semanas.
 

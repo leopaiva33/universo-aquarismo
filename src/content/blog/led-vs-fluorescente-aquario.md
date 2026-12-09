@@ -9,7 +9,7 @@ readTime: 8
 featured: false
 ---
 
-Uma das dúvidas mais comuns entre aquaristas é: **vale a pena trocar a fluorescente pelo LED?** A resposta curta é sim — mas vamos entender por quê com dados concretos.
+Uma das dúvidas mais comuns entre aquaristas é: **vale a pena trocar a fluorescente pelo LED?** A resposta curta é sim — mas vamos entender por quê com dados concretos. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 ## Resumo Rápido (Para os Apressados)
 

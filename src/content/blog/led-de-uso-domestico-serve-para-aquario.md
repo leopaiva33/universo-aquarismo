@@ -5,6 +5,7 @@ pubDate: 2026-07-24
 category: "Iluminação LED"
 tags: [led-para-aquario, iluminacao-aquario, led-domestico, equipamentos-aquario, iluminacao-peixes, plantado, espectro-luz]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-de-uso-domestico-serve-para-aquario.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/led-de-uso-domestico-serve-para-aquario.jpg"
 
 A pergunta sobre se LED de uso doméstico serve para aquário surge com frequência entre aquaristas iniciantes e até experientes buscando economia. A resposta curta é: tecnicamente sim, mas com ressalvas importantes que podem determinar o sucesso ou fracasso do seu projeto.
 
-LEDs domésticos foram projetados para iluminar ambientes residenciais, priorizando conforto visual humano e eficiência energética. Aquários, por outro lado, demandam espectros específicos que simulem condições naturais, promovam fotossíntese em plantas e realcem cores dos peixes. Compreender essas diferenças evita frustrações e gastos desnecessários.
+LEDs domésticos foram projetados para iluminar ambientes residenciais, priorizando conforto visual humano e eficiência energética. Aquários, por outro lado, demandam espectros específicos que simulem condições naturais, promovam fotossíntese em plantas e realcem cores dos peixes. Compreender essas diferenças evita frustrações e gastos desnecessários. Para a visão geral de PAR, temperatura de cor e horas de luz por tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## Diferenças Fundamentais Entre LED Doméstico e Específico
 
@@ -32,7 +33,7 @@ Projetos temporários ou hospitalares também justificam o uso. Quarentenários 
 
 ## Limitações Críticas em Aquários Plantados
 
-Aquários densamente plantados fracassam sob LED doméstico. Plantas exigentes como *Rotala rotundifolia* ou *Hemianthus callitrichoides* necessitam PAR entre 50-80 µmol/m²/s. LEDs residenciais raramente ultrapassam 20 µmol/m²/s, resultando em crescimento estiolado e clorose.
+Aquários densamente plantados fracassam sob LED doméstico. Plantas exigentes como *Rotala rotundifolia* ou *Hemianthus callitrichoides* necessitam de 50 a 100 µmol/m²/s de PAR no substrato, ou mais. LEDs residenciais raramente ultrapassam 20 µmol/m²/s, resultando em crescimento estiolado e clorose.
 
 A falta de vermelho profundo (660nm) compromete fotossíntese. Este comprimento de onda ativa clorofila-a, responsável por 70% da fotossíntese vegetal. LEDs domésticos priorizam verde-amarelo, percebido como mais brilhante pelo olho humano mas biologicamente menos efetivo.
 

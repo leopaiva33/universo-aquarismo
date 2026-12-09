@@ -5,6 +5,7 @@ pubDate: 2026-07-22
 category: "Iluminação LED"
 tags: [iluminacao-aquario, calculo-iluminacao, watts-por-litro, lumens-aquario, par-aquario, iluminacao-plantado, led-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/como-calcular-iluminacao-para-aquario.jpg"
@@ -64,9 +65,11 @@ PAR mede especificamente a luz utilizável pelas plantas para fotossíntese, na 
 
 Valores medidos em µmol/m²/s no substrato:
 
-- **Baixo PAR**: 30-50 (musgos, anúbias, cryptocorynes)
-- **Médio PAR**: 50-100 (maioria das plantas)
-- **Alto PAR**: 100-200+ (carpetes, plantas vermelhas)
+- **Baixo PAR**: 15 a 30 no substrato (musgos, anúbias, cryptocorynes)
+- **Médio PAR**: 30 a 50 (maioria das plantas)
+- **Alto PAR**: 50 a 100 ou mais (carpetes, plantas vermelhas)
+
+As faixas completas, com exemplos de plantas, estão no guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 O desafio? PAR requer medidor específico (caro) ou confiança nos dados do fabricante. Além disso, o valor diminui significativamente com a profundidade da água.
 
@@ -78,8 +81,8 @@ Plantas de crescimento lento como anúbias, microsorum e cryptocorynes prosperam
 
 - 20-30 lumens/litro
 - 0,3-0,5 watts/litro (se usar watts)
-- 30-50 PAR no substrato
-- Fotoperiodo: 6-8 horas
+- 15-30 PAR no substrato
+- Fotoperíodo: 7-8 horas
 
 **Exemplo prático**: Aquário 100 litros, 40cm de altura
 - Cálculo: 100 × 25 = 2.500 lumens
@@ -91,9 +94,9 @@ Carpetes densos (HC Cuba, glossostigma), plantas vermelhas e crescimento rápido
 
 - 50-80 lumens/litro
 - 0,8-1,2 watts/litro
-- 80-150 PAR no substrato
+- 50-100+ PAR no substrato
 - CO2 injetado obrigatório
-- Fotoperiodo: 8-10 horas
+- Fotoperíodo: 6-8 horas
 
 **Exemplo prático**: Aquário 200 litros, 50cm de altura
 - Cálculo: 200 × 65 = 13.000 lumens
@@ -103,14 +106,17 @@ Carpetes densos (HC Cuba, glossostigma), plantas vermelhas e crescimento rápido
 
 Corais têm exigências específicas de espectro e intensidade:
 
-**Corais moles e LPS** (baixa/média luz):
+**Corais moles** (baixa luz):
+- 50-150 PAR
+
+**Corais LPS** (média luz):
 - 100-200 PAR
 - Espectro: pico em 450nm (azul) e 14.000-20.000K
 
 **Corais SPS** (alta luz):
 - 200-400 PAR
 - Espectro: 450nm + UV (actínico)
-- Fotoperiodo: 10-12 horas com ramp up/down
+- Fotoperíodo: 8-10 horas no total, com 4-6 horas de pico e rampas de subida e descida
 
 ### Aquário Comunitário Sem Plantas
 
@@ -118,7 +124,7 @@ Apenas peixes necessitam luz suficiente para boa visualização:
 
 - 10-20 lumens/litro
 - 0,15-0,3 watts/litro
-- Fotoperiodo: 8-10 horas
+- Fotoperíodo: 8-10 horas
 
 Priorize espectro natural (6.500K) que realce as cores dos peixes.
 
@@ -223,7 +229,7 @@ Duração importa tanto quanto intensidade:
 **Fotoperiodo contínuo**:
 - Mais simples
 - Pode favorecer algas em sistemas desequilibrados
-- 8-10 horas para plantados
+- 6-8 horas para plantados
 
 **Fotoperiodo dividido (siesta)**:
 - 4h luz → 4h escuro → 4h luz
@@ -266,7 +272,7 @@ Watts medem consumo, não produção luminosa. LEDs provam isso diariamente.
 Azul isolado não causa algas. Desequilíbrio nutricional combinado com excesso de luz (qualquer espectro) causa.
 
 **Mito 4**: "Plantas precisam de 12h de luz"
-Maioria prospera com 8-10h. Mais tempo não compensa intensidade inadequada.
+A maioria prospera com 6 a 8 horas. Mais tempo não compensa intensidade inadequada.
 
 **Mito 5**: "Aquário pode ficar próximo à janela"
 Luz solar direta é incontrolável e favorece algas explosivamente. Sempre use iluminação artificial controlada.
@@ -274,7 +280,7 @@ Luz solar direta é incontrolável e favorece algas explosivamente. Sempre use i
 ## Perguntas Frequentes
 
 **Quanto tempo de luz meu aquário plantado precisa por dia?**
-A maioria dos aquários plantados prospera com 8-10 horas de luz diária. Menos que 6 horas geralmente é insuficiente para fotossíntese adequada, enquanto mais de 12 horas favorece crescimento excessivo de algas. Aquários de alta tecnologia com CO2 podem usar 8-9 horas de luz intensa, enquanto low-tech preferem 6-8 horas de intensidade moderada.
+A maioria dos aquários plantados prospera com 6 a 8 horas de luz diária, começando com 6 horas em aquário novo. Mais do que isso raramente ajuda as plantas e favorece algas. Aquários só com peixes ficam bem com 8 a 10 horas de luz fraca. Para escolher a luminária, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 **Posso usar lumens de lâmpadas residenciais para calcular iluminação do aquário?**
 Sim, mas com ressalvas. Lumens são lumens independente da fonte, porém lâmpadas residenciais normalmente têm espectro inadequado (3.000K) e não são à prova d'água. Verifique se o espectro está entre 6.500K e 8.000K antes de considerar qualquer lâmpada genérica — fora dessa faixa, o cálculo de lumens perde relevância prática para plantas aquáticas.

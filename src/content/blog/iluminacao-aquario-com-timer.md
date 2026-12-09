@@ -5,6 +5,7 @@ pubDate: 2026-06-26
 category: "Iluminação LED"
 tags: [iluminacao-aquario, timer-aquario, automacao-aquario, iluminacao-plantado, equipamentos-aquarismo, led-aquario, controle-fotoperiodo]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/iluminacao-aquario-com-timer.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada transforma completamente um aquário. Mas manter horári
 
 Um timer para a iluminação do aquário resolve esse problema de forma simples e eficaz. O equipamento automatiza completamente o ciclo de luz, criando rotinas estáveis que beneficiam plantas, peixes e algas indesejadas — estas últimas pela negativa, felizmente.
 
-Neste guia, você vai entender como escolher, instalar e configurar timers para aquários, além de descobrir os benefícios reais que esse investimento traz para seu ecossistema aquático.
+Neste guia, você vai entender como escolher, instalar e configurar timers para aquários, além de descobrir os benefícios reais que esse investimento traz para seu ecossistema aquático. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 ## Por Que Usar Timer na Iluminação do Aquário
 
@@ -33,7 +34,7 @@ Para aquários plantados, a situação fica ainda mais crítica. Plantas aquáti
 - Permite simular amanhecer e anoitecer (em modelos avançados)
 - Facilita manutenção durante viagens ou ausências
 
-O controle de algas merece atenção especial. Algas verdes e cianobactérias prosperam em ambientes com luz excessiva ou irregular. Um timer bem configurado mantém o fotoperiodo ideal — geralmente entre 6 e 10 horas diárias — impedindo que essas pragas dominem o aquário.
+O controle de algas merece atenção especial. Algas verdes e cianobactérias prosperam em ambientes com luz excessiva ou irregular. Um timer bem configurado mantém o fotoperiodo ideal (6 a 8 horas para plantados e 8 a 10 para aquários só com peixes) impedindo que essas pragas dominem o aquário.
 
 ## Tipos de Timer para Aquário
 
@@ -122,26 +123,28 @@ Determinar quantas horas de luz seu aquário precisa envolve considerar diversos
 
 ### Aquários Comunitários Sem Plantas
 
-Para tanques apenas com peixes ornamentais e decoração inerte, 6 a 8 horas diárias são suficientes. Esse período permite apreciar os animais sem estimular crescimento excessivo de algas.
+Para tanques apenas com peixes ornamentais e decoração inerte, 8 a 10 horas diárias de luz fraca são suficientes. Esse período permite apreciar os animais sem estimular crescimento excessivo de algas.
 
 Configure o timer para ligar a luz quando você costuma observar o aquário — geralmente no final da tarde e início da noite.
 
 ### Aquários Plantados
 
-Plantas aquáticas têm demandas específicas que variam com a intensidade luminosa:
+Plantas aquáticas têm demandas que variam com a intensidade da luz no substrato (PAR):
 
-**Baixa intensidade (20-40 lumens/litro):** 8-10 horas diárias
-**Média intensidade (40-60 lumens/litro):** 7-9 horas diárias
-**Alta intensidade (60+ lumens/litro):** 6-8 horas diárias
+**Luz baixa (15 a 30 de PAR):** 7 a 8 horas diárias
+**Luz média (30 a 50 de PAR):** 7 a 8 horas diárias
+**Luz alta (50 a 100 ou mais, com CO2):** 6 a 8 horas diárias
+
+Em aquário novo, comece com 6 horas. Mais detalhes no guia de [iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado).
 
 Parece contraditório? Não é. Quanto mais intensa a luz, menos tempo é necessário para as plantas completarem suas necessidades fotossintéticas. Períodos longos com luz intensa favorecem algas, não plantas.
 
 ### Aquários Marinhos com Corais
 
-Corais exigem fotoperiodos que respeitam seus ciclos naturais. A maioria prospera com 10 a 12 horas de luz diária, mas divididas em fases:
+Corais exigem fotoperiodos que respeitam seus ciclos naturais. A maioria vai bem com 8 a 10 horas de luz no total, divididas em fases:
 
 - **Fase azul suave:** 1-2 horas (simulando amanhecer)
-- **Espectro completo:** 8-10 horas (período principal)
+- **Pico de intensidade:** 4-6 horas (período principal)
 - **Fase azul suave:** 1-2 horas (simulando anoitecer)
 - **Luz lunar (opcional):** durante a noite
 

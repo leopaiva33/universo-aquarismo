@@ -5,6 +5,7 @@ pubDate: 2026-06-16
 category: "Iluminação LED"
 tags: [led-rgb-para-aquario, iluminacao-aquario, led-aquario, equipamentos-aquario, aquarismo-plantado, iluminacao-peixes, tecnologia-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-rgb-para-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada transforma completamente um aquário. O LED RGB surgiu c
 
 Diferente das lâmpadas fluorescentes tradicionais, os sistemas LED RGB oferecem milhões de combinações de cores através de três chips principais: vermelho (Red), verde (Green) e azul (Blue). Essa tecnologia permite simular desde o nascer do sol até tempestades, passando por luar noturno e diversas condições naturais.
 
-Para aquaristas iniciantes ou experientes que buscam modernizar seus aquários, entender as especificações técnicas e aplicações práticas do LED RGB é fundamental para fazer uma escolha inteligente e evitar desperdício de dinheiro.
+Para aquaristas iniciantes ou experientes que buscam modernizar seus aquários, entender as especificações técnicas e aplicações práticas do LED RGB é fundamental para fazer uma escolha inteligente e evitar desperdício de dinheiro. Para a visão geral de PAR, temperatura de cor e horas de luz por tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## O Que Faz um LED RGB Ser Ideal para Aquário
 
@@ -65,7 +66,7 @@ A **profundidade do aquário** afeta a intensidade necessária. Aquários com ma
 
 **Considere o ângulo de abertura do LED**. Modelos com 120° de abertura distribuem luz uniformemente em aquários comunitários. Aquários plantados tipo holandês se beneficiam de ângulos mais fechados (60-90°) que concentram luz sobre as plantas.
 
-Verifique o **PAR (Photosynthetically Active Radiation)** especificado pelo fabricante. Valores acima de 50 μmol/m²/s no substrato são suficientes para plantas de baixa luz. Entre 50-100 μmol/m²/s atendem plantas médias. Acima de 100 μmol/m²/s são necessários para espécies exigentes como Monte Carlo ou Dwarf Baby Tears.
+Verifique o **PAR (Photosynthetically Active Radiation)** especificado pelo fabricante. Valores de 15 a 30 μmol/m²/s no substrato são suficientes para plantas de baixa luz. Entre 30 e 50 μmol/m²/s atendem plantas médias. De 50 a 100 μmol/m²/s ou mais, com CO2 injetado, são necessários para espécies exigentes como Monte Carlo ou Dwarf Baby Tears.
 
 ## Principais Funções e Recursos Tecnológicos
 
@@ -129,7 +130,7 @@ O potencial do LED RGB se revela quando você domina as configurações de cores
 
 Para **observação noturna**, configure apenas os LEDs azuis em 5-10% de intensidade. Isso permite visualizar comportamentos noturnos sem interferir no ciclo natural. Coridoras, cascudos e botias se tornam ativos e exibem interações sociais interessantes.
 
-**Prevenção de algas** relaciona-se diretamente com duração e intensidade. Mesmo com o melhor espectro, períodos superiores a 10 horas diárias estimulam algas. Configure temporizadores para 8 horas inicialmente, com pausas médias (siesta) de 2 horas no meio do dia, dividindo em dois períodos de 4 horas. Essa técnica reduz o tempo total de exposição contínua sem comprometer o fotoperíodo efetivo para as plantas.
+**Prevenção de algas** relaciona-se diretamente com duração e intensidade. Mesmo com o melhor espectro, períodos superiores a 10 horas diárias estimulam algas. Configure temporizadores para 6 horas inicialmente e suba aos poucos até 6 a 8 horas. Se quiser, divida em dois períodos com uma pausa (siesta) de 2 horas no meio do dia; é opcional, e os resultados variam.
 
 ## Conclusão
 

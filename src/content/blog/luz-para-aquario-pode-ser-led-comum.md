@@ -5,6 +5,7 @@ pubDate: 2026-07-23
 category: "Iluminação LED"
 tags: [luz-para-aquario, led-comum, iluminacao-aquario, led-especifico, plantas-aquaticas, espectro-luz, aquarismo-equipamentos]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/luz-para-aquario-pode-ser-led-comum.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/luz-para-aquario-pode-ser-led-comum.jpg"
 
 A dúvida sobre usar LED comum em aquário surge constantemente entre aquaristas iniciantes e até experientes buscando economia. A resposta curta é: tecnicamente sim, mas com ressalvas importantes que podem determinar o sucesso ou fracasso do seu projeto.
 
-LEDs comuns funcionam para iluminação básica de aquários somente com peixes. Porém, apresentam limitações críticas para aquários plantados ou marinhos que exigem espectros específicos para fotossíntese e desenvolvimento saudável.
+LEDs comuns funcionam para iluminação básica de aquários somente com peixes. Porém, apresentam limitações críticas para aquários plantados ou marinhos que exigem espectros específicos para fotossíntese e desenvolvimento saudável. Para a visão geral de PAR, temperatura de cor e horas de luz por tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## Diferenças Fundamentais Entre LED Comum e LED para Aquário
 
@@ -48,7 +49,7 @@ Meu aquário na sala recebe 3-4 horas de luz natural pela manhã. Um LED residen
 
 Aquários com plantas médias/altas exigem PAR (Radiação Fotossinteticamente Ativa) específica que LEDs comuns raramente entregam.
 
-**Intensidade insuficiente:** Plantas carpete como *Hemianthus callitrichoides* ("Cuba") necessitam 50-80 PAR no substrato. LEDs residenciais produzem 10-25 PAR a 30cm de distância.
+**Intensidade insuficiente:** Plantas carpete como *Hemianthus callitrichoides* ("Cuba") necessitam de 50 a 100 de PAR no substrato, ou mais. LEDs residenciais produzem 10-25 PAR a 30cm de distância.
 
 A consequência prática: plantas não enraízam adequadamente, desenvolvem caules finos e competem mal com algas que aproveitam o espectro desbalanceado.
 

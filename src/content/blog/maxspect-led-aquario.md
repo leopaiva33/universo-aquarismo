@@ -5,6 +5,7 @@ pubDate: 2026-08-04
 category: "Iluminação LED"
 tags: [maxspect-led, iluminacao-aquario, led-aquario-plantado, iluminacao-marinho, equipamentos-premium, tecnologia-aquarismo, reef-led]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/maxspect-led-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação define o sucesso de qualquer aquário. E quando falamos em Maxspe
 
 Desenvolvida no Japão com engenharia de precisão, a Maxspect revolucionou a forma como aquaristas abordam a iluminação. Seja para aquários plantados de alta demanda ou sistemas marinhos complexos, esta marca entrega resultados consistentes.
 
-Neste guia, você vai entender exatamente o que diferencia a Maxspect, quais modelos existem e como escolher o equipamento certo para seu projeto.
+Neste guia, você vai entender exatamente o que diferencia a Maxspect, quais modelos existem e como escolher o equipamento certo para seu projeto. Para comparar com as outras opções de luz e ver como escolher pelo tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## O Que Torna a Maxspect LED Diferente
 
@@ -78,13 +79,13 @@ Combina circulação potente com iluminação auxiliar. Não substitui uma lumin
 
 A escolha correta depende de quatro fatores principais: tipo de sistema, dimensões do aquário, habitantes e orçamento.
 
-**Para aquários plantados**, considere primeiro a demanda das plantas. Espécies de baixa luz como Anubias e Microsorum funcionam bem com 100-150 PAR. A Jump ou Recurve atendem perfeitamente.
+**Para aquários plantados**, considere primeiro a demanda das plantas. Espécies de baixa luz como Anubias e Microsorum funcionam bem com 15 a 30 de PAR no substrato. A Jump ou Recurve atendem perfeitamente.
 
-Plantas tapete como Monte Carlo e HC Cuba exigem 200+ PAR. A Recurve em aquários até 60cm de altura resolve. Acima disso, considere dois painéis ou migre para a Ethereal.
+Plantas tapete como Monte Carlo e HC Cuba exigem 50 a 100 de PAR no substrato, ou mais, com CO2 injetado. A Recurve em aquários até 60cm de altura resolve. Acima disso, considere dois painéis ou migre para a Ethereal.
 
 **Para sistemas marinhos FOWLR**, qualquer modelo entrega resultado. Peixes e invertebrados móveis não dependem de iluminação intensa. Foque em criar um visual agradável com temperatura de cor entre 12.000K e 16.000K.
 
-**Para reef tanks**, a coisa muda de figura. Corais moles toleram 150-250 PAR. LPS preferem 200-350 PAR. SPS exigem 350+ PAR, chegando a 600+ para espécies mais demandantes.
+**Para reef tanks**, a coisa muda de figura. Corais moles vão bem com 50 a 150 de PAR. LPS preferem 100 a 200. SPS exigem 200 a 400. Veja os detalhes no guia de [iluminação para aquário marinho](/blog/iluminacao-para-aquario-marinho).
 
 A Ethereal foi projetada exatamente para isso. Sua capacidade de entregar PAR alto com penetração profunda justifica o investimento para reefers sérios.
 

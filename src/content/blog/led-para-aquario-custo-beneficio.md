@@ -5,6 +5,7 @@ pubDate: 2026-07-06
 category: "Iluminação LED"
 tags: [iluminacao-aquario, led-aquario, custo-beneficio, equipamentos-aquario, economia-aquarismo, iluminacao-plantas, lumens-aquario]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/led-para-aquario-custo-beneficio.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/led-para-aquario-custo-beneficio.jpg"
 
 ## O Que Torna um LED Realmente Vantajoso para Aquários
 
-A iluminação representa um dos investimentos mais importantes no aquarismo. Um LED de qualidade não apenas valoriza esteticamente o aquário, mas garante saúde para plantas e peixes por anos.
+A iluminação representa um dos investimentos mais importantes no aquarismo. Um LED de qualidade não apenas valoriza esteticamente o aquário, mas garante saúde para plantas e peixes por anos. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 O custo benefício vai muito além do preço inicial. Consumo energético, durabilidade, qualidade da luz e manutenção formam o conjunto real de custos ao longo do tempo.
 
@@ -122,7 +123,7 @@ O dimmer aumenta cerca de 15-25% o custo, mas oferece flexibilidade valiosa. Pla
 
 ### Timer Integrado ou Programável
 
-Manter fotoperíodo regular (8 a 10 horas diárias) é fundamental para saúde das plantas e controle de algas.
+Manter fotoperíodo regular (6 a 8 horas diárias em plantados, 8 a 10 em aquários só com peixes) é fundamental para saúde das plantas e controle de algas.
 
 Timers externos custam R$ 20 a R$ 40. Luminárias com timer integrado simplificam a instalação e garantem precisão. Modelos avançados simulam amanhecer e anoitecer gradual.
 

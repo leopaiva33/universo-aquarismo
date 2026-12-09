@@ -5,13 +5,14 @@ pubDate: 2026-05-18
 category: "Iluminação LED"
 tags: ["iluminacao-aquario-led", "led", "fotoperíodo", "configuracao", "plantado", "par"]
 readTime: 9
+updatedDate: 2026-12-09
 featured: false
 draft: false
 ---
 
 Comprar um bom LED para aquário é apenas metade do caminho. A outra metade — que a maioria dos aquaristas descobre tarde demais — é configurá-lo corretamente. Intensidade errada, fotoperíodo longo demais, canais mal calibrados: qualquer um desses erros transforma um equipamento excelente num gerador de algas.
 
-Se você está montando ou ajustando a iluminação LED do seu aquário, este guia vai te mostrar como acertar a configuração desde o início.
+Se você está montando ou ajustando a iluminação LED do seu aquário, este guia vai te mostrar como acertar a configuração desde o início. Para a visão geral de PAR, temperatura de cor e horas de luz por tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## Por Que a Configuração Importa Tanto Quanto o Equipamento
 
@@ -42,10 +43,11 @@ O fotoperíodo é o ciclo de luz e escuridão diário. Errar aqui é a causa nú
 
 | Tipo de aquário | Fotoperíodo ideal |
 |---|---|
-| Aquário de peixes (sem plantas) | 6–8 horas |
-| Plantado low-tech | 8–9 horas |
-| Plantado high-tech com CO₂ | 8–10 horas |
-| Marinho / reef | 10–12 horas (ciclo gradual) |
+| Aquário recém-montado (plantado) | 6 horas, subindo aos poucos |
+| Aquário de peixes (sem plantas) | 8–10 horas, luz fraca |
+| Plantado low-tech | 7–8 horas |
+| Plantado high-tech com CO₂ | 6–8 horas |
+| Marinho / reef | 8–10 horas no total, com 4–6 de pico |
 
 **Regra prática:** se aparecerem algas filamentosas verdes, reduza o fotoperíodo em 1 hora antes de qualquer outra mudança. É a intervenção mais eficaz e menos traumática para o aquário.
 
@@ -71,10 +73,12 @@ LEDs com múltiplos canais permitem ajustar a composição espectral — e aqui 
 
 O método siesta divide o fotoperíodo em dois blocos com uma pausa no meio. Exemplo:
 
-- Luz ligada das **8h às 12h** (4 horas)
-- Luz desligada das **12h às 15h** (3 horas de pausa)
-- Luz ligada das **15h às 19h** (4 horas)
-- Total: 8 horas de luz
+- Luz ligada das **10h às 13h30** (3h30)
+- Luz desligada das **13h30 às 16h** (2h30 de pausa)
+- Luz ligada das **16h às 19h30** (3h30)
+- Total: 7 horas de luz
+
+É uma técnica opcional, e os resultados contra algas variam de aquário para aquário.
 
 Por que funciona? Algas prosperam em ciclos contínuos de luz. A interrupção no meio do dia desestabiliza o metabolismo delas sem afetar as plantas, que toleram interrupções muito melhor.
 

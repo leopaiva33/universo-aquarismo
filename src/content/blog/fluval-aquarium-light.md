@@ -5,6 +5,7 @@ pubDate: 2026-07-29
 category: "Iluminação LED"
 tags: [fluval-aquarium-light, iluminacao-led-aquario, fluval-plant-spectrum, aquario-plantado, iluminacao-para-peixes]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/fluval-aquarium-light.jpg"
@@ -36,7 +37,7 @@ A linha Fluval oferece opções para diferentes necessidades e orçamentos.
 
 ### Fluval Plant Spectrum 3.0
 
-O modelo mais completo da marca atende aquários plantados de alta demanda. Com 120 LEDs de espectro completo, proporciona PAR (Radiação Fotossinteticamente Ativa) entre 900-1200 µmol em profundidades de até 60cm.
+O modelo mais completo da marca atende aquários plantados de alta demanda. Com 120 LEDs de espectro completo e canais reguláveis, é o modelo da marca indicado para plantas exigentes. Confira na ficha do fabricante o PAR na profundidade do seu aquário.
 
 O aplicativo FluvalSmart permite programação personalizada de até 5 canais de cores independentes. Você cria ciclos de 24 horas que simulam amanhecer, dia pleno, pôr do sol e luar. A intensidade ajusta-se gradualmente, evitando estresse nos peixes.
 
@@ -70,12 +71,14 @@ A intensidade máxima alcança PAR superior a 200 µmol a 60cm de profundidade, 
 
 ## Tabela Comparativa dos Modelos Fluval
 
-| Modelo | LEDs | Espectro | PAR (60cm) | Controle | Melhor Aplicação |
+| Modelo | LEDs | Espectro | Intensidade | Controle | Melhor Aplicação |
 |--------|------|----------|------------|----------|------------------|
-| Plant 3.0 | 120 | Completo (RGB+W) | 900-1200 µmol | App + Manual | Plantados High-Tech |
-| Aquasky 2.0 | 84 | 6500K + RGB | 300-500 µmol | Controle Remoto | Comunitários |
-| Marine 3.0 | 112 | 14000-20000K | 200-400 µmol | App + Manual | Recifes/Marinhos |
-| Nano LED | 42 | 6500K | 150-250 µmol | Manual | Aquários <40L |
+| Plant 3.0 | 120 | Completo (RGB+W) | Alta | App + Manual | Plantados High-Tech |
+| Aquasky 2.0 | 84 | 6500K + RGB | Média | Controle Remoto | Comunitários |
+| Marine 3.0 | 112 | 14000-20000K | Média a alta | App + Manual | Recifes/Marinhos |
+| Nano LED | 42 | 6500K | Baixa | Manual | Aquários <40L |
+
+Os valores exatos de PAR variam com o comprimento do modelo e a altura do aquário; use a ficha técnica do fabricante para comparar.
 
 ## Como Instalar Seu Fluval Aquarium Light
 
@@ -105,9 +108,9 @@ A simulação de ciclos solares beneficia significativamente a saúde do aquári
 
 **Estrutura de fotoperíodo ideal**
 
-Aquários plantados prosperam com 8-10 horas de luz intensa diariamente. Períodos mais longos favorecem algas sobre plantas. Configure rampas de 30-45 minutos para amanhecer e entardecer, evitando mudanças bruscas.
+Aquários plantados prosperam com 6 a 8 horas de luz diárias, começando com 6 em aquário novo. Períodos mais longos favorecem algas sobre plantas. Configure rampas de 30-45 minutos para amanhecer e entardecer, evitando mudanças bruscas.
 
-Em aquários marinhos, estenda para 10-12 horas. Corais fotossintéticos adaptam-se melhor com início gradual às 8h e encerramento às 20h, replicando zonas tropicais.
+Em aquários marinhos, use 8 a 10 horas no total, com 4 a 6 horas de pico. Corais fotossintéticos adaptam-se melhor com rampas graduais de subida e descida. Para comparar com outras marcas, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 **Ajustes sazonais**
 

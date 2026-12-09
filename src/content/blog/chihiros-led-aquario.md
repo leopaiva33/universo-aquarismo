@@ -5,6 +5,7 @@ pubDate: 2026-07-28
 category: "Iluminação LED"
 tags: [chihiros-led, iluminacao-aquario, led-plantado, equipamentos-aquario, aquapaisagismo, iluminacao-led, chihiros-brasil]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/chihiros-led-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação representa um dos pilares fundamentais para o sucesso de qualquer
 
 Fundada na China, a Chihiros conquistou aquaristas em todo o mundo ao oferecer produtos que combinam qualidade profissional com preços mais acessíveis que marcas tradicionais europeias. No Brasil, seus equipamentos ganharam popularidade especialmente entre praticantes de aquapaisagismo e entusiastas de aquários plantados de alta tecnologia.
 
-A linha de iluminação LED da marca oferece desde modelos básicos até sistemas completos com controle de espectro e intensidade. Compreender as diferenças entre esses produtos é essencial para fazer a escolha adequada ao seu projeto.
+A linha de iluminação LED da marca oferece desde modelos básicos até sistemas completos com controle de espectro e intensidade. Compreender as diferenças entre esses produtos é essencial para fazer a escolha adequada ao seu projeto. Para a visão geral de PAR, temperatura de cor e horas de luz por tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## Linha Completa Chihiros LED
 
@@ -73,7 +74,7 @@ A seleção adequada depende de três fatores principais: tipo de plantas, dimen
 
 Se você mantém principalmente Anubias, microsorum, musgos e cryptocoryne, a série A atende perfeitamente. Estas plantas evoluíram para prosperar em ambientes sombreados na natureza.
 
-Um PAR entre 30-50 µmol/m²/s já é suficiente. Excesso de luz apenas favorecerá algas sem beneficiar as plantas. A simplicidade da série A também elimina o risco de configurações inadequadas.
+Um PAR de 15 a 30 µmol/m²/s no substrato já é suficiente para plantas de baixa demanda. Excesso de luz apenas favorecerá algas sem beneficiar as plantas. A simplicidade da série A também elimina o risco de configurações inadequadas.
 
 ### Aquários Plantados Médio Porte
 
@@ -174,7 +175,7 @@ Extrair máximo potencial da iluminação Chihiros requer atenção a fatores co
 
 ### Suplementação de CO2
 
-Luz intensa sem CO2 adequado resulta em crescimento deficiente e algas. A partir de PAR 60-70 µmol/m²/s, considere injeção de CO2 para equilibrar fotossíntese.
+Luz intensa sem CO2 adequado resulta em crescimento deficiente e algas. Entre 30 e 50 µmol/m²/s no substrato, use carbono líquido ou CO2; acima de 50, o CO2 injetado passa a ser necessário.
 
 A proporção ideal mantém concentração entre 20-30mg/L de CO2 dissolvido durante o fotoperíodo. Drop checkers e testes de pH/KH ajudam no monitoramento.
 

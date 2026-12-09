@@ -5,6 +5,7 @@ pubDate: 2026-12-08
 category: "Iluminação LED"
 tags: [temperatura-de-cor, kelvin, iluminacao-led, aquario-plantado, aquario-marinho, espectro-de-luz, fotoperiodo]
 readTime: 9
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/temperatura-de-cor-kelvin-para-aquario.jpg"
@@ -12,7 +13,7 @@ heroImage: "../../assets/blog/temperatura-de-cor-kelvin-para-aquario.jpg"
 
 Ao comprar uma luminária para aquário, quase todo mundo se depara com um número seguido da letra K: 6500K, 10000K, 14000K. Muita gente interpreta esse valor como medida de potência ou de qualidade para as plantas. Não é nenhuma das duas coisas.
 
-A temperatura de cor em Kelvin descreve a **aparência** da luz, ou seja, se ela parece mais amarelada, branca ou azulada aos nossos olhos. Entender isso muda a forma como você escolhe a iluminação, evita compras erradas e dá ao aquário o visual que você procura sem prejudicar plantas, corais ou peixes.
+A temperatura de cor em Kelvin descreve a **aparência** da luz, ou seja, se ela parece mais amarelada, branca ou azulada aos nossos olhos. Entender isso muda a forma como você escolhe a iluminação, evita compras erradas e dá ao aquário o visual que você procura sem prejudicar plantas, corais ou peixes. Para comparar com as outras opções de luz e ver como escolher pelo tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## O que significa Kelvin na iluminação de aquários
 

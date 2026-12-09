@@ -5,6 +5,7 @@ pubDate: 2026-07-31
 category: "Iluminação LED"
 tags: [ada-led-aquario, iluminacao-aquario, aqua-design-amano, led-premium, plantas-aquaticas, aquascaping, iluminacao-plantado]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/ada-led-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação adequada transforma completamente um aquário plantado. Entre tod
 
 Desenvolvidos pela Aqua Design Amano, empresa fundada pelo lendário aquascaper Takashi Amano, esses equipamentos combinam engenharia japonesa de precisão com décadas de experiência prática. Não se trata apenas de uma luminária — é uma ferramenta profissional pensada para maximizar o crescimento das plantas e realçar cores naturais.
 
-Vou compartilhar conhecimento técnico detalhado sobre cada aspecto dessas luminárias. Você entenderá especificações, comparações reais e critérios para tomar uma decisão informada.
+Vou compartilhar conhecimento técnico detalhado sobre cada aspecto dessas luminárias. Você entenderá especificações, comparações reais e critérios para tomar uma decisão informada. Para comparar com as outras opções de luz e ver como escolher pelo tipo de aquário, veja o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario).
 
 ## O Que Torna o ADA LED Diferente
 
@@ -99,15 +100,15 @@ Nem toda planta exige ou tolera luz intensa por períodos longos. A versatilidad
 
 ### Plantas de Baixa Demanda
 
-Anubias, microsorum e cryptocorynes preferem 6-7 horas diárias a 30-40% da intensidade máxima. Luz excessiva favorece algas sobre essas espécies de crescimento lento.
+Anubias, microsorum e cryptocorynes preferem 7 a 8 horas diárias a 30-40% da intensidade máxima. Luz excessiva favorece algas sobre essas espécies de crescimento lento.
 
 ### Plantas de Média Demanda
 
-Rotala, ludwigia, hygrophila e maioria das plantas de caule respondem bem a 8-9 horas com 60-70% de intensidade. Garantem crescimento vigoroso sem stress.
+Rotala, ludwigia, hygrophila e maioria das plantas de caule respondem bem a 7 a 8 horas com 60-70% de intensidade. Garantem crescimento vigoroso sem stress.
 
 ### Carpetes e Plantas de Alta Demanda
 
-Hemianthus callitrichoides, glossostigma, Utricularia graminifolia necessitam 9-10 horas a 80-100% da potência. São as que mais aproveitam a capacidade total do Solar RGB.
+Hemianthus callitrichoides, glossostigma, Utricularia graminifolia usam 6 a 8 horas a 80-100% da potência, com CO2 injetado. São as que mais aproveitam a capacidade total do Solar RGB.
 
 O ajuste RGB permite compensações interessantes. Plantas vermelhas como Rotala macrandra intensificam coloração com leve aumento do canal vermelho. Já carpetes verdes preferem equilíbrio neutro.
 

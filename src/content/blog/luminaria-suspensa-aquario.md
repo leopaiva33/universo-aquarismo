@@ -5,6 +5,7 @@ pubDate: 2026-06-24
 category: "Iluminação LED"
 tags: [luminaria-suspensa-aquario, iluminacao-aquario, aquascaping, equipamentos-aquario, led-aquario, iluminacao-plantada, aquario-plantado]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/luminaria-suspensa-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação é um dos pilares fundamentais para manter um aquário saudável 
 
 Diferente dos modelos tradicionais que ficam apoiados diretamente sobre o vidro, as luminárias suspensas criam um visual limpo e profissional. Além disso, facilitam a manutenção e proporcionam melhor dispersão da luz.
 
-Este guia vai ajudar você a entender por que tantos aquaristas estão fazendo essa escolha e como selecionar o modelo ideal para seu projeto.
+Este guia vai ajudar você a entender por que tantos aquaristas estão fazendo essa escolha e como selecionar o modelo ideal para seu projeto. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 ## O Que é Uma Luminária Suspensa para Aquário
 

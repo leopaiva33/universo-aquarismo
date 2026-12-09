@@ -5,6 +5,7 @@ pubDate: 2026-07-03
 category: "Iluminação LED"
 tags: [iluminacao-aquario, led-aquario, equipamentos-aquario, plantas-aquaticas, aquario-plantado, manutencao-aquario, comprar-equipamentos]
 readTime: 12
+updatedDate: 2026-12-09
 featured: false
 draft: false
 heroImage: "../../assets/blog/comprar-led-para-aquario.jpg"
@@ -14,7 +15,7 @@ A iluminação LED revolucionou o aquarismo. Economiza energia, oferece espectro
 
 Comprar LED para aquário não significa apenas buscar o mais barato ou o mais potente. Cada montagem tem necessidades específicas. Um aquário plantado de alta demanda precisa de características completamente diferentes de um aquário comunitário com poucas plantas.
 
-Este guia reúne informações práticas para você investir no LED adequado. Vamos explorar especificações técnicas, marcas consolidadas, faixas de preço e critérios de escolha baseados em anos de experiência no hobby.
+Este guia reúne informações práticas para você investir no LED adequado. Vamos explorar especificações técnicas, marcas consolidadas, faixas de preço e critérios de escolha baseados em anos de experiência no hobby. Se ainda está decidindo que tipo de luz usar, o guia de [melhor iluminação para aquário](/blog/melhor-iluminacao-para-aquario) resume o que cada aquário precisa.
 
 ## Por Que Escolher LED em Vez de Fluorescente
 
@@ -48,7 +49,7 @@ O espectro completo (full spectrum) inclui comprimentos de onda que plantas util
 
 PAR (Photosynthetically Active Radiation) mede a luz utilizável pelas plantas para fotossíntese. Fabricantes sérios fornecem dados de PAR em diferentes profundidades.
 
-Valores de PAR acima de 50 μmol/m²/s no substrato atendem plantas de baixa demanda. Entre 50-100 μmol/m²/s serve plantas médias. Acima de 100 μmol/m²/s suporta plantas carpetes e espécies exigentes.
+Valores de PAR de 15 a 30 μmol/m²/s no substrato atendem plantas de baixa demanda. Entre 30 e 50 μmol/m²/s serve plantas médias. De 50 a 100 μmol/m²/s ou mais suporta plantas carpetes e espécies exigentes, com CO2 injetado.
 
 Aquários com mais de 50cm de altura precisam de LEDs potentes para manter PAR adequado no substrato. A luz perde intensidade conforme penetra na água.
 
@@ -188,7 +189,7 @@ LEDs de qualidade mantêm eficiência por 30.000 a 50.000 horas de uso. Consider
 Tecnicamente funciona, mas não é recomendável. LEDs comerciais não oferecem espectro otimizado para fotossíntese, carecem de resistência à umidade e podem conter componentes que degradam rapidamente em ambiente úmido. O investimento em LED específico compensa pelos resultados.
 
 **Qual intensidade de LED preciso para carpete de plantas?**
-Plantas carpetes como *Hemianthus callitrichoides* e *Glossostigma elatinoides* exigem iluminação intensa - acima de 80-100 μmol/m²/s PAR no substrato. Isso geralmente requer LEDs de 50W+ em aquários de 60-80 litros, combinado com CO2 pressurizado e fertilização diária para sustentar o ritmo de crescimento que essa intensidade exige.
+Plantas carpetes como *Hemianthus callitrichoides* e *Glossostigma elatinoides* exigem iluminação intensa: 50 a 100 μmol/m²/s ou mais de PAR no substrato. Isso geralmente requer LEDs de 50W+ em aquários de 60-80 litros, combinado com CO2 pressurizado e fertilização diária para sustentar o ritmo de crescimento que essa intensidade exige.
 
 ## Conclusão
 
