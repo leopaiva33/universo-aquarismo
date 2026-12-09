@@ -180,6 +180,30 @@ Regras obrigatórias:
 - O site não tem seção de comentários: nunca peça para o leitor comentar,
   deixar dúvidas ou compartilhar experiências "nos comentários". Para dúvidas,
   indique a página de contato (/contato)
+- Não use H1 (# ) no corpo: o título já vem do frontmatter. Use ## e ###
+- Não invente estatísticas, pesquisas, levantamentos, depoimentos ou
+  experiência pessoal ("em 20 anos de aquarismo..."). Não cite lojas,
+  ferramentas, aplicativos ou especificações de produtos (PAR, watts, preço)
+  que você não tenha certeza de que existem e estão corretos
+- Trate como opcionais, com resultados discutidos, técnicas sem consenso
+  (por exemplo, a "siesta" no fotoperíodo)
+
+Valores de referência do site (os artigos-pilar usam estes números; não
+contradiga, e se precisar citar um valor, use exatamente estas faixas):
+- PAR no substrato em aquário plantado: 15 a 30 µmol/m²/s (plantas de luz
+  baixa, CO2 dispensável); 30 a 50 (luz média, carbono líquido ou CO2
+  recomendado); 50 a 100 ou mais (luz alta, CO2 injetado necessário)
+- Horas de luz: plantado 6 a 8 h por dia (6 h em aquário recém-montado,
+  subindo no máximo 30 min por semana); só peixes 8 a 10 h de luz fraca a
+  moderada; marinho com corais 8 a 10 h no total, com 4 a 6 h de pico e rampas
+- PAR de corais: moles e zoantídeos 50 a 150; LPS 100 a 200; SPS 200 a 400
+- Temperatura de cor: plantado 6.500 a 7.000 K; só peixes 6.500 a 7.500 K;
+  marinho com corais 10.000 a 20.000 K
+- LED é cerca de 1,5 a 2 vezes mais eficiente que fluorescente (35 a 50% menos
+  energia para a mesma luz). Fluorescentes T5/T8 estão saindo do mercado
+- Para água doce, prefira IRC (índice de reprodução de cor) acima de 80
+- Watts e lúmens por litro são só estimativas; o que decide é o PAR na
+  profundidade do aquário
 
 Retorne SOMENTE o conteúdo do arquivo Markdown, começando com o frontmatter YAML (---).
 Não inclua nenhum texto antes ou depois do arquivo .md.
@@ -188,6 +212,65 @@ Não inclua nenhum texto antes ou depois do arquivo .md.
 
 # Categorias aceitas no site (src/utils/categories.ts)
 CATEGORIAS_VALIDAS = ("Iluminação LED", "Plantas Aquáticas", "Aquário Marinho", "Peixes")
+
+# Artigo-pilar de cada categoria: todo artigo novo deve linkar o da sua categoria
+PILARES = {
+    "Iluminação LED": "melhor-iluminacao-para-aquario",
+    "Plantas Aquáticas": "iluminacao-para-aquario-plantado",
+    "Aquário Marinho": "iluminacao-para-aquario-marinho",
+    "Peixes": "iluminacao-para-aquario-de-peixes",
+}
+BLOG_DIR = PROJETO_ROOT / "src" / "content" / "blog"
+
+
+def _artigos_existentes() -> list[tuple[str, str, str]]:
+    """(slug, título, categoria) dos artigos publicados, para os links internos."""
+    artigos = []
+    for md in sorted(BLOG_DIR.glob("*.md")):
+        texto = md.read_text(encoding="utf-8")
+        titulo = re.search(r'^title:\s*"?(.*?)"?\s*$', texto, re.MULTILINE)
+        cat = re.search(r'^category:\s*"?(.*?)"?\s*$', texto, re.MULTILINE)
+        if re.search(r'^draft:\s*true', texto, re.MULTILINE):
+            continue
+        artigos.append((md.stem, titulo.group(1) if titulo else md.stem, cat.group(1) if cat else ""))
+    return artigos
+
+
+def _bloco_links(categoria: str | None) -> str:
+    artigos = _artigos_existentes()
+    lista = "\n".join(f"- /blog/{slug} — {titulo} ({cat})" for slug, titulo, cat in artigos)
+    if categoria in PILARES:
+        pilar = f"/blog/{PILARES[categoria]}"
+        regra_pilar = f"Inclua obrigatoriamente um link para o artigo-pilar da categoria: {pilar}"
+    else:
+        regra_pilar = ("Inclua obrigatoriamente um link para o artigo-pilar da categoria escolhida: "
+                       + "; ".join(f"{c}: /blog/{s}" for c, s in PILARES.items()))
+    return f"""Links internos:
+- {regra_pilar}, de preferência na introdução ou na conclusão.
+- Inclua mais 2 a 4 links contextuais para artigos relacionados desta lista,
+  em Markdown, no formato [texto descritivo](/blog/slug), sem barra no final.
+- Use SOMENTE endereços desta lista. Não invente outros.
+
+Artigos publicados:
+{lista}"""
+
+
+def _limpar_artigo(conteudo: str) -> str:
+    """Remove H1 do corpo e links internos para artigos que não existem."""
+    partes = conteudo.split("---", 2)
+    if len(partes) == 3:
+        corpo = re.sub(r"^# .*\n+", "", partes[2], flags=re.MULTILINE)
+        conteudo = "---".join([partes[0], partes[1], corpo])
+    existentes = {slug for slug, _, _ in _artigos_existentes()}
+
+    def _link(m: re.Match) -> str:
+        slug = m.group(2).strip("/")
+        if slug in existentes:
+            return f"[{m.group(1)}](/blog/{slug})"
+        log(f"⚠️  Link para artigo inexistente removido: /blog/{slug}")
+        return m.group(1)
+
+    return re.sub(r"\[([^\]]+)\]\(/blog/([^)#\s]+)\)", _link, conteudo)
 
 
 def _montar_prompt(keyword: str, intencao: str, categoria: str | None) -> str:
@@ -219,6 +302,8 @@ Depois do frontmatter, escreva o artigo completo com:
 5. Conclusão com CTA natural
 
 Tamanho: 1.500 a 2.500 palavras.
+
+{_bloco_links(categoria)}
 """.strip()
 
 
@@ -252,6 +337,10 @@ def gerar_artigo(keyword: str, intencao: str, categoria: str | None) -> str:
         # Garante a categoria da fila mesmo que o modelo escolha outra
         conteudo = re.sub(r'^category:.*$', f'category: "{categoria}"', conteudo,
                           count=1, flags=re.MULTILINE)
+    conteudo = _limpar_artigo(conteudo)
+    pilar = PILARES.get(categoria or "")
+    if pilar and f"/blog/{pilar})" not in conteudo:
+        gh_aviso("warning", f"O artigo não tem link para o pilar /blog/{pilar}.")
     log(f"✍️  Artigo gerado ({len(conteudo.split())} palavras aprox.)")
     return conteudo
 
