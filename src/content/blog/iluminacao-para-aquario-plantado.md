@@ -1,225 +1,120 @@
 ---
-title: "Iluminação para Aquário Plantado: Guia Completo 2026"
-description: "Descubra como escolher a iluminação ideal para aquário plantado. Tipos de lâmpadas, espectro, intensidade e dicas práticas para plantas saudáveis."
+title: "Iluminação para Aquário Plantado: PAR, Horas e LED"
+description: "Quanto PAR cada planta precisa, quantas horas deixar a luz acesa, que espectro usar e como escolher o LED certo para o seu aquário plantado, sem algas."
 pubDate: 2026-05-19
+updatedDate: 2026-12-09
 category: "Plantas Aquáticas"
-tags: [iluminacao-aquario, aquario-plantado, luz-para-plantas, led-aquario, espectro-luminoso, fotossintese-aquatica, equipamentos-aquario]
-readTime: 12
+tags: [aquario-plantado, plantas-aquaticas, iluminacao-plantado, led-aquario, par-aquario, aquapaisagismo]
+readTime: 10
 featured: true
 draft: false
 heroImage: "../../assets/blog/iluminacao-para-aquario-plantado.jpg"
 ---
 
-A iluminação adequada representa o coração de qualquer aquário plantado bem-sucedido. Sem luz apropriada, mesmo as plantas mais resistentes definham, enquanto algas oportunistas prosperam.
+A iluminação para aquário plantado se resume a três números: **quanto PAR chega ao substrato, quantas horas a luz fica acesa e quanto CO2 e nutriente as plantas têm para acompanhar essa luz**. A luz decide a velocidade com que as plantas crescem; CO2 e nutrientes decidem se elas conseguem acompanhar. Quando a luz passa na frente, quem aproveita são as algas.
 
-Durante anos acompanhando aquaristas iniciantes e avançados, observei que a iluminação é frequentemente tratada como detalhe secundário. O resultado? Investimentos desperdiçados em plantas que não sobrevivem, frustração crescente e abandono do hobby.
+Este guia mostra como acertar esse equilíbrio e indica o artigo que aprofunda cada parte.
 
-A verdade é simples: plantas aquáticas realizam fotossíntese, e esse processo depende diretamente da qualidade, intensidade e duração da luz fornecida. Dominar esse fundamento transforma completamente os resultados do seu aquário.
+## PAR: a medida que importa
 
-## Por Que a Iluminação Correta Faz Diferença
+PAR é a luz útil para a fotossíntese que chega a um ponto do aquário, em µmol/m²/s. Para plantados, o valor que interessa é o medido **no substrato**, onde ficam as plantas de frente e de carpete.
 
-Plantas aquáticas evoluíram em ambientes com características luminosas específicas. Algumas habitam águas cristalinas com luz intensa, outras prosperam em córregos sombreados pela vegetação ripária.
+Watts e lúmens dizem pouco: duas luminárias com a mesma potência podem entregar PAR muito diferente, e a luz perde intensidade conforme a altura do aquário aumenta. Watts por litro só serve como estimativa grosseira; veja os limites dessa conta em [watts por litro no aquário plantado](/blog/watts-por-litro-aquario-plantado).
 
-Replicar essas condições no aquário não é capricho estético. É necessidade biológica.
+## Quanta luz cada planta precisa
 
-A fotossíntese converte luz, CO2 e nutrientes em energia e biomassa vegetal. Quando a iluminação é insuficiente, esse processo fica comprometido. As plantas crescem lentamente, desenvolvem coloração pálida e eventualmente morrem.
+| Nível de luz | PAR no substrato | CO2 | Exemplos de plantas |
+|---|---|---|---|
+| Baixo | 15 a 30 | Dispensável | Anúbias, samambaia-de-java, criptocorynes, musgo-de-java, bucephalandras |
+| Médio | 30 a 50 | Recomendado (injetado ou carbono líquido) | *Rotala rotundifolia*, *Ludwigia repens*, *Hygrophila*, equinodorus |
+| Alto | 50 a 100 ou mais | Necessário | *Hemianthus callitrichoides*, *Glossostigma*, *Rotala macrandra* |
 
-Por outro lado, luz excessiva sem equilíbrio com nutrientes e CO2 cria o cenário perfeito para explosões de algas. O aquário vira uma sopa verde, e o aquarista se vê numa batalha constante.
+São faixas de referência, e cada aquário tem seu ponto de equilíbrio. A lista completa de plantas resistentes está em [plantas que não precisam de muita luz](/blog/plantas-que-nao-precisam-de-muita-luz-aquario), e como medir e ajustar a intensidade está em [intensidade de luz no aquário plantado](/blog/intensidade-de-luz-aquario-plantado).
 
-O equilíbrio começa com iluminação adequada à biotope escolhida.
+### Low-tech ou high-tech?
 
-## Entendendo o Espectro Luminoso
+Essa é a primeira decisão de um plantado, porque define a luz:
 
-A luz visível compõe apenas parte do espectro eletromagnético. Para plantas aquáticas, nem todas as cores têm igual importância.
+- **Low-tech:** luz baixa a média, sem CO2 injetado, plantas resistentes e crescimento lento. Menos manutenção e menos risco de algas. Veja o guia de [iluminação para aquário low-tech](/blog/iluminacao-para-aquario-low-tech).
+- **High-tech:** luz alta, CO2 injetado e fertilização regular. Permite carpetes e plantas vermelhas, mas exige acompanhamento constante. Veja o guia de [iluminação para aquário high-tech](/blog/iluminacao-para-aquario-high-tech).
 
-O espectro fotossinteticamente ativo (PAR) concentra-se principalmente nas faixas azul (400-500nm) e vermelha (600-700nm). Clorofilas A e B, pigmentos responsáveis pela fotossíntese, absorvem especialmente essas frequências.
+Aumentar a luz sem aumentar CO2 e nutrientes é a forma mais rápida de ter algas.
 
-A luz azul estimula crescimento compacto e desenvolvimento radicular. Promove colorações mais intensas em plantas vermelhas e roxas. Já a luz vermelha acelera o crescimento vertical e influencia processos como floração.
+## Espectro e temperatura de cor
 
-A luz verde (500-600nm) é parcialmente refletida pelas folhas — por isso vemos as plantas verdes. Embora menos eficiente, ainda contribui para a fotossíntese em camadas mais profundas da folha.
+As plantas usam sobretudo a luz azul e a vermelha, mas aproveitam todo o espectro visível. As luminárias para plantado costumam combinar branco com reforço de vermelho e azul:
 
-Lâmpadas específicas para aquarismo balanceiam esses comprimentos de onda, priorizando o PAR enquanto mantêm renderização de cor agradável ao observador humano.
+- **Branco entre 6.500 e 7.000 K:** a base. Lembra a luz do dia e sustenta bem o crescimento.
+- **Vermelho:** realça plantas vermelhas e o verde das folhas.
+- **Azul:** completa o espectro; em excesso, deixa o aquário com tom artificial.
 
-## Tipos de Iluminação para Aquário Plantado
+A temperatura de cor, sozinha, não causa algas; o que pesa é a intensidade e o equilíbrio com CO2 e nutrientes. Veja como as cores atuam em [espectro de luz para plantas aquáticas](/blog/espectro-de-luz-para-plantas-aquaticas) e como escolher entre tons em [LED branco ou azul para aquário plantado](/blog/led-branco-ou-azul-para-aquario-plantado).
 
-### Lâmpadas Fluorescentes T5 e T8
+## Que tipo de luminária usar
 
-Durante décadas, tubos fluorescentes dominaram o aquarismo plantado. Modelos T8 (26mm de diâmetro) eram padrão em aquários básicos, enquanto T5 (16mm) ofereciam maior eficiência luminosa.
+Hoje, o **LED** é a escolha padrão para plantados: permite regular a intensidade, programar o horário e, nos modelos RGB, ajustar as cores. Fluorescentes T5 e T8 estão saindo do mercado e fazem sentido só para quem já tem o equipamento; veja a comparação em [diferença entre LED e fluorescente para aquário](/blog/diferenca-entre-led-e-fluorescente-para-aquario).
 
-As T5 geram cerca de 40% mais luz por watt que as T8, com bulbos mais compactos. Para aquários plantados exigentes, T5 High Output (HO) fornecem intensidade adequada.
+Na escolha do LED, olhe:
 
-Vantagens incluem custo inicial acessível e disponibilidade de espectros específicos para plantas (geralmente 6.500K a 8.000K). A principal desvantagem é a degradação gradual: após 8-12 meses, a intensidade luminosa cai significativamente, mesmo que a lâmpada continue acesa.
+1. **PAR informado pelo fabricante** na profundidade do seu aquário.
+2. **Comprimento:** a luminária deve cobrir quase todo o comprimento do aquário.
+3. **Regulagem e programação:** dimmer e timer embutido ou por aplicativo facilitam ajustar a luz ao CO2 e às plantas.
+4. **Altura do aquário:** acima de 50 cm de coluna d'água, a perda de luz até o substrato é grande, e a luminária precisa ser mais forte.
 
-### LED: A Revolução Moderna
+Para comparar modelos, veja [LED para aquário plantado](/blog/led-para-aquario-plantado) e a seleção em [melhor LED para aquário plantado](/blog/melhor-led-para-aquario-plantado). Há guias por tamanho de aquário ([60 cm](/blog/iluminacao-para-aquario-60cm), [90 cm](/blog/iluminacao-para-aquario-90cm), [120 cm](/blog/iluminacao-para-aquario-120cm)) e por marca, como [Chihiros](/blog/chihiros-led-aquario), [Twinstar](/blog/twinstar-led-aquario) e [ADA](/blog/ada-led-aquario).
 
-LEDs transformaram completamente a iluminação para aquarismo nos últimos anos. Eficiência energética, durabilidade e controle espectral tornaram essa tecnologia praticamente padrão.
+## Quantas horas de luz
 
-Um sistema LED consome 40-60% menos energia que fluorescentes equivalentes. A vida útil supera 50.000 horas sem degradação significativa de intensidade.
+Para plantados, **6 a 8 horas de luz por dia** é o intervalo mais usado:
 
-Modelos básicos oferecem espectro fixo otimizado para plantas. Versões premium permitem ajuste individual de canais (branco, vermelho, verde, azul), simulação de nascer/pôr do sol e até sincronização com ciclos lunares.
+- **Aquário recém-montado:** comece com 6 horas nas primeiras semanas e aumente aos poucos, conforme as plantas firmam e o aquário se estabiliza. É a fase de maior risco de algas.
+- **Luz baixa a média:** 7 a 8 horas costumam funcionar bem.
+- **Luz alta com CO2:** 6 a 8 horas; mais do que isso raramente traz ganho e aumenta o risco de algas.
 
-A flexibilidade dos LEDs permite customização precisa conforme as necessidades específicas das plantas cultivadas.
+O CO2 deve ligar cerca de uma a duas horas antes da luz, para que a concentração já esteja alta quando a fotossíntese começar. A "siesta" (desligar a luz por algumas horas no meio do dia) é opcional e tem resultados discutidos. Veja os detalhes em [fotoperíodo no aquário plantado](/blog/fotoperiodo-aquario-plantado) e como automatizar em [iluminação de aquário com timer](/blog/iluminacao-aquario-com-timer).
 
-### HQI e Haletos Metálicos
+## Sinais de luz errada
 
-Antes dos LEDs dominarem o mercado, lâmpadas HQI eram referência para aquários plantados de alta demanda. Intensidade luminosa excepcional e penetração em aquários profundos justificavam o investimento.
+| Sinal | Provável causa | O que fazer |
+|---|---|---|
+| Caules longos e folhas espaçadas | Pouca luz | Aumentar a intensidade ou baixar a luminária |
+| Plantas de frente sumindo, sem carpetar | PAR baixo no substrato | Medir no substrato e reforçar a luz |
+| Folhas novas pálidas ou com furos | Luz alta sem nutrientes ou CO2 suficientes | Ajustar a fertilização e o CO2 antes de mexer na luz |
+| Algas em pontos e manchas nas folhas | Luz acima do que CO2 e nutrientes acompanham | Reduzir intensidade ou horas e corrigir o CO2 |
+| Plantas vermelhas ficando verdes | Pouca luz ou pouco vermelho no espectro | Aumentar a luz ou o canal vermelho |
 
-Hoje, raramente são recomendadas para novos projetos. Consomem energia excessiva, geram calor considerável (frequentemente exigindo ventilação adicional) e têm custos operacionais elevados.
+Veja o diagnóstico completo das algas em [iluminação causa algas no aquário?](/blog/iluminacao-causa-algas-no-aquario).
 
-Ainda assim, alguns aquaristas experientes preferem HQI para tanques acima de 70cm de altura, onde a penetração luminosa se torna crítica.
+## Manutenção
 
-## Intensidade Luminosa: Quanto é Suficiente?
+- Limpe a tampa de vidro e a lente da luminária com frequência: sujeira e calcário bloqueiam parte da luz.
+- Pode plantas altas que sombreiam a frente do aquário.
+- LEDs perdem intensidade aos poucos com o tempo e o calor. Se as plantas começarem a crescer mais devagar sem outra causa aparente, meça o PAR de novo.
 
-A intensidade luminosa tradicionalmente se mede em lúmens, mas para aquarismo plantado, PAR (Photosynthetically Active Radiation) oferece métrica mais relevante, medida em micromoles por metro quadrado por segundo (μmol/m²/s).
+## Perguntas Frequentes
 
-Podemos classificar iluminação para aquários plantados em três categorias:
+### Quantas horas de luz para aquário plantado?
 
-**Baixa intensidade (15-30 μmol/m²/s):** Adequada para plantas de fácil cultivo como Anubias, microsorum, cryptocoryne e musgos. Crescimento lento, menor demanda de CO2 e fertilizantes. Ideal para aquários de baixa manutenção.
+De 6 a 8 horas por dia, sempre no mesmo horário. Em aquário novo, comece com 6 horas e aumente aos poucos.
 
-**Média intensidade (30-50 μmol/m²/s):** O ponto ideal para a maioria dos aquários plantados. Suporta variedade ampla de espécies, incluindo plantas de crescimento médio. Requer fertilização regular e injeção de CO2 para melhores resultados.
+### Preciso de CO2 se a luz for média?
 
-**Alta intensidade (50+ μmol/m²/s):** Necessária para plantas exigentes e carpetes densos. Demanda controle rigoroso de CO2, macro e micronutrientes. Qualquer desequilíbrio favorece algas.
+Não é obrigatório, mas ajuda bastante. Com PAR entre 30 e 50, CO2 injetado ou carbono líquido evitam que as algas aproveitem a luz que as plantas não conseguem usar.
 
-Para quem não possui medidor PAR, uma aproximação útil: 30-40 lúmens por litro para iluminação média, considerando refletores eficientes e lâmpadas apropriadas.
+### LED comum serve para aquário plantado?
 
-### Plantas por Nível de Exigência de Luz
+Para plantas de luz baixa, pode servir, desde que seja seguro para uso sobre a água e tenha bom índice de reprodução de cor. Para plantas exigentes, não: falta intensidade e controle. Veja os limites em [LED de uso doméstico serve para aquário?](/blog/led-de-uso-domestico-serve-para-aquario).
 
-Usar espécies conhecidas como referência ajuda a calibrar a intensidade sem precisar de medidor:
+### Como saber o PAR do meu aquário sem medidor?
 
-**Baixa luz (< 30 μmol/m²/s):** Anubias (barteri, nana, petite), Microsorum, Java Moss, Cryptocoryne, Bolbitis heudelotii. Não exigem CO2 injetado nem fertilização intensa.
+Pela ficha do fabricante, que costuma informar o PAR a certas profundidades. Medidores podem ser emprestados em lojas e clubes de aquarismo. Na falta dos dois, observe as plantas: o comportamento delas é o melhor indicador.
 
-**Média luz (30-50 μmol/m²/s):** Echinodorus, Hygrophila, Vallisneria, Rotala rotundifolia, Cabomba caroliniana. Beneficiam-se de fertilização regular.
+### Luz forte faz as plantas crescerem mais rápido?
 
-**Alta luz (50+ μmol/m²/s):** Hemianthus callitrichoides (HC), Eleocharis parvula, Glossostigma elatinoides, Riccia fluitans, Rotala wallichii. Exigem CO2 injetado e fertilização completa.
-
-## Escolhendo a Temperatura de Cor
-
-Temperatura de cor, medida em Kelvin (K), descreve a aparência da luz: tons mais quentes (amarelados) ou frios (azulados).
-
-| Temperatura | Aparência | Aplicação no Aquário |
-|-------------|-----------|----------------------|
-| 3.000-4.000K | Amarelo quente | Não recomendado (favorece algas) |
-| 6.000-7.000K | Branco neutro | Ideal para maioria das plantas |
-| 8.000-10.000K | Branco azulado | Realça cores, mas menos eficiente |
-| 12.000K+ | Azul intenso | Marinho, não apropriado para plantados |
-
-A faixa 6.500-7.000K equilibra eficiência fotossintética com estética agradável. Aproxima-se da luz solar natural ao meio-dia, condição evolutiva das plantas.
-
-Temperaturas mais elevadas (8.000-10.000K) podem realçar peixes de cores vibrantes e criar aparência cristalina da água. No entanto, reduzem ligeiramente a eficiência fotossintética, pois deslocam o espectro para fora das faixas vermelhas.
-
-Evite lâmpadas abaixo de 5.000K em aquários plantados. O excesso de luz amarela estimula crescimento excessivo de algas e não beneficia plantas.
-
-## Duração do Fotoperíodo
-
-Mesmo com iluminação perfeita, o timing incorreto compromete resultados.
-
-Plantas aquáticas, assim como terrestres, seguem ciclos circadianos. Necessitam períodos de escuridão para processos metabólicos específicos. Iluminação 24 horas estressaria as plantas e inevitavelmente resultaria em proliferação de algas.
-
-Para aquários plantados:
-
-**Baixa intensidade:** 8-10 horas diárias
-**Média intensidade:** 7-8 horas diárias  
-**Alta intensidade:** 6-7 horas diárias
-
-Note o padrão inverso: quanto mais intensa a luz, menor deve ser o fotoperíodo. Isso mantém a quantidade total de luz (intensidade × tempo) em níveis manejáveis.
-
-Iniciantes frequentemente cometem o erro de aumentar o fotoperíodo ao perceber crescimento lento. Isso raramente resolve o problema e quase sempre piora questões com algas.
-
-Consistência importa. Use timer automático para manter fotoperíodo rigorosamente regular. Plantas respondem melhor à previsibilidade que à variação diária.
-
-## Distribuição Uniforme de Luz
-
-Iluminação pontual ou mal distribuída cria áreas com crescimento desigual. Plantas sob luz direta prosperam, enquanto áreas sombreadas definham.
-
-Para aquários plantados, busque cobertura uniforme de toda a superfície. Luminárias com múltiplos pontos de LED ou tubos fluorescentes longos distribuem luz melhor que spots concentrados.
-
-Refletores eficientes direcionam luz que seria perdida para cima, aumentando aproveitamento em 30-50%. Muitas luminárias modernas incorporam refletores parabólicos ou espelhados.
-
-Considere também o hardscape (rochas e troncos). Elementos altos podem projetar sombras significativas. Posicione-os estrategicamente ou aumente ligeiramente a intensidade para compensar.
-
-## Relação Entre Luz, CO2 e Nutrientes
-
-Iluminação não funciona isoladamente. O crescimento vegetal depende do equilíbrio entre luz, CO2 e nutrientes dissolvidos.
-
-Imagine esses três fatores como um banquinho de três pernas. Aumentar apenas uma perna (luz) sem ajustar as outras cria instabilidade — neste caso, algas.
-
-Com iluminação intensa mas CO2 insuficiente, as plantas não conseguem fotossintetizar eficientemente. Algas, menos exigentes, aproveitam a luz disponível.
-
-A mesma lógica se aplica aos nutrientes. Nitrogênio, fósforo, potássio, ferro e elementos traço devem estar disponíveis em proporções adequadas para sustentar o crescimento estimulado pela luz.
-
-Ao aumentar a intensidade luminosa, planeje suplementação correspondente de CO2 (geralmente 20-30 mg/L) e fertilização regular (macros e micros conforme método escolhido).
-
-## Sistemas de Iluminação Programável
-
-A tecnologia trouxe controle sofisticado para iluminação de aquários. Sistemas programáveis oferecem benefícios além do simples timer liga/desliga.
-
-**Sunrise/sunset (amanhecer/anoitecer):** Aumenta e diminui gradualmente a intensidade, mimando transições naturais. Reduz estresse nos peixes e permite apreciar o aquário durante essas fases atmosféricas.
-
-**Siesta (pausa):** Divide o fotoperíodo em dois períodos com intervalo escuro de 2-3 horas ao meio. Alguns aquaristas reportam redução de algas filamentosas com essa técnica, embora evidências científicas sejam limitadas.
-
-**Canais independentes:** Controle separado de LEDs brancos, vermelhos, verdes e azuis permite ajuste fino do espectro conforme as plantas respondem.
-
-**Nuvens e tempestades:** Simulações periódicas de sombreamento temporário adicionam dinamismo visual, embora o benefício para as plantas seja discutível.
-
-Priorize funcionalidade sobre efeitos especiais. Um sistema simples bem ajustado supera um sistema complexo mal configurado.
-
-## Sinais de Iluminação Inadequada
-
-Plantas comunicam problemas de iluminação através de sinais visuais específicos.
-
-**Luz insuficiente:**
-- Crescimento extremamente lento ou estagnado
-- Folhas pálidas, amareladas ou translúcidas
-- Espaçamento excessivo entre nós (etiolação)
-- Plantas de tapete crescem verticalmente buscando luz
-- Folhas inferiores morrem progressivamente
-
-**Luz excessiva:**
-- Crescimento de algas em superfícies e plantas
-- Folhas enrugadas ou com bordas queimadas
-- Branqueamento (perda de cor em áreas expostas)
-- Crescimento compacto excessivo (não necessariamente positivo)
-- Plantas vermelhas perdem tonalidade
-
-Ajustes devem ser graduais. Mudanças bruscas de iluminação estressam tanto plantas quanto a biologia estabelecida do aquário.
-
-## Manutenção da Iluminação
-
-Mesmo sistemas LED de alta qualidade requerem manutenção para desempenho ótimo.
-
-**Limpeza regular:** Acúmulo de calcário, poeira e respingos de água reduzem transmissão luminosa em até 30%. Limpe mensalmente com pano úmido e, se necessário, vinagre diluído para remover depósitos minerais.
-
-**Verificação de intensidade:** Com o tempo, mesmo LEDs degradam. A redução é gradual e imperceptível dia-a-dia, mas após 3-4 anos pode ser significativa. Documentar crescimento das plantas ajuda identificar declínio.
-
-**Ventilação:** Luminárias LED geram menos calor que outras tecnologias, mas ainda necessitam dissipação adequada. Obstrução de ventilação reduz vida útil dos componentes.
-
-**Substituição de fluorescentes:** Tubos T5/T8 devem ser trocados a cada 10-12 meses em aquários plantados, mesmo funcionando. A degradação espectral e de intensidade afeta resultados antes da lâmpada queimar completamente.
-
-## Comparação de Sistemas Populares
-
-| Sistema | Custo Inicial | Consumo | Vida Útil | Controle | Ideal Para |
-|---------|---------------|---------|-----------|----------|------------|
-| Fluorescente T5 | Baixo-Médio | Moderado | 8-12 meses | Limitado | Aquários até 50cm altura |
-| LED básico | Médio | Baixo | 50.000h+ | Básico | Maioria dos plantados |
-| LED premium | Alto | Muito baixo | 50.000h+ | Total | Aquascapes de competição |
-| HQI | Médio-Alto | Muito alto | 8.000-12.000h | Nenhum | Aquários profundos (70cm+) |
-
-## Iluminação para Diferentes Estilos de Aquário
-
-### Aquários Dutch (Holandês)
-
-O estilo holandês, com suas ruas de plantas e contraste de cores, demanda iluminação média a alta (40-60 μmol/m²/s). A variedade de espécies com necessidades diferentes requer intensidade suficiente para as mais exigentes, sem exagerar a ponto de prejudicar as espécies mais sensíveis à luz direta. Luminárias com canais ajustáveis ajudam a equilibrar essa diversidade em um único aquário.
-
-### Nature Aquarium (Estilo Amano)
-
-Inspirado nas paisagens naturais popularizadas por Takashi Amano, esse estilo geralmente usa iluminação um pouco mais suave (30-50 μmol/m²/s) para preservar a estética natural e evitar crescimento agressivo demais das plantas de fundo, que devem parecer "encontradas", não forçadas.
-
-### Iwagumi
-
-Composições minimalistas centradas em rochas e um tapete denso de plantas curtas (como Hemianthus callitrichoides) exigem iluminação alta e muito uniforme — 50-70 μmol/m²/s distribuídos igualmente por toda a superfície, já que qualquer sombra gera falhas visíveis no tapete.
+Só se CO2 e nutrientes acompanharem. Sem eles, a luz extra alimenta as algas, não as plantas.
 
 ## Conclusão
 
-A iluminação é o fator que mais separa um aquário plantado mediano de um aquascape realmente vibrante. Espectro adequado, intensidade calibrada ao tipo de planta e fotoperíodo consistente formam a base — mas o equilíbrio com CO2 e nutrientes é o que sustenta os resultados no longo prazo.
+Acertar a luz do plantado é escolher um nível (baixo, médio ou alto), escolher plantas compatíveis com ele e garantir que CO2 e nutrientes acompanhem. Um LED regulável, de 6 a 8 horas por dia com timer, atende a quase todos os projetos; o que muda é a intensidade.
 
-Comece identificando a intensidade necessária para as plantas que você pretende cultivar, invista em uma luminária com bom espectro nas faixas vermelha e azul, e ajuste gradualmente observando como as plantas respondem. Paciência e observação valem mais do que qualquer equipamento caro comprado às pressas.
+Se está começando, o caminho mais seguro é o [low-tech com plantas resistentes](/blog/iluminacao-para-aquario-low-tech). Se quer carpetes e plantas vermelhas, comece pelo [guia de intensidade de luz](/blog/intensidade-de-luz-aquario-plantado) e planeje o CO2 junto com a luminária.
