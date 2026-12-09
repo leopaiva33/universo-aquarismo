@@ -21,15 +21,15 @@ A Fluval construiu sua reputação através de décadas fornecendo equipamentos 
 
 **Tecnologia de ponta aplicada ao aquarismo**
 
-Os sistemas Fluval utilizam chips LED de alta eficiência que consomem até 60% menos energia que sistemas tradicionais. A vida útil média ultrapassa 50.000 horas de uso contínuo, eliminando trocas frequentes de lâmpadas.
+Os sistemas Fluval utilizam chips LED de alta eficiência que consomem cerca de 35 a 50% menos energia que fluorescentes para a mesma luz. A vida útil é longa, sem trocas periódicas de lâmpadas.
 
-O controle de espectro permite ajustar as cores conforme necessário. Modelos avançados possuem LEDs brancos (6500K a 8000K), vermelhos (620-630nm), verdes (520-530nm) e azuis (440-470nm). Essa combinação cobre completamente as necessidades fotossintéticas das plantas aquáticas.
+O controle de espectro permite ajustar as cores conforme necessário. Os modelos mais completos combinam LEDs brancos com canais de vermelho, verde e azul, o que cobre bem as faixas usadas pelas plantas.
 
 **Durabilidade que justifica o investimento**
 
 A construção robusta garante resistência à umidade constante do ambiente. Os componentes eletrônicos recebem proteção contra respingos e condensação, problema comum em aquários. O dissipador de calor em alumínio mantém os LEDs operando em temperatura ideal, prolongando sua vida útil.
 
-A garantia de 3 anos demonstra a confiança da fabricante na durabilidade dos produtos. Comparado com sistemas que exigem substituição anual de componentes, o custo-benefício torna-se evidente a médio prazo.
+Confira o prazo de garantia do modelo com o revendedor, já que ele pode variar por país e por linha.
 
 ## Principais Modelos de Fluval Aquarium Light
 
@@ -37,46 +37,31 @@ A linha Fluval oferece opções para diferentes necessidades e orçamentos.
 
 ### Fluval Plant Spectrum 3.0
 
-O modelo mais completo da marca atende aquários plantados de alta demanda. Com 120 LEDs de espectro completo e canais reguláveis, é o modelo da marca indicado para plantas exigentes. Confira na ficha do fabricante o PAR na profundidade do seu aquário.
+O modelo mais completo da marca atende aquários plantados de alta demanda. Com espectro completo e canais reguláveis, é o modelo da marca indicado para plantas exigentes. Confira na ficha do fabricante o PAR na profundidade do seu aquário.
 
-O aplicativo FluvalSmart permite programação personalizada de até 5 canais de cores independentes. Você cria ciclos de 24 horas que simulam amanhecer, dia pleno, pôr do sol e luar. A intensidade ajusta-se gradualmente, evitando estresse nos peixes.
+O aplicativo da marca permite programar os canais de cor e criar ciclos de 24 horas que simulam amanhecer, dia pleno, pôr do sol e luar. A intensidade ajusta-se gradualmente, evitando estresse nos peixes.
 
-Disponível em cinco tamanhos: 32W (61-85cm), 46W (76-95cm), 59W (92-115cm) e 83W (122-145cm). A instalação utiliza suportes extensíveis que se adaptam a bordas de até 1,5cm de espessura.
+É vendido em vários comprimentos, com suportes extensíveis; escolha o tamanho pela medida do seu aquário e confira na ficha a potência de cada versão.
 
 ### Fluval Aquasky 2.0
 
-Opção intermediária equilibra desempenho e preço. Ideal para aquários comunitários com plantas de baixa a média demanda luminosa. Os 84 LEDs fornecem 6500K para crescimento saudável das plantas e realce natural das cores dos peixes.
+Opção intermediária equilibra desempenho e preço. Ideal para aquários comunitários com plantas de baixa a média demanda luminosa. A luz branca na faixa de 6.500 K favorece o crescimento saudável das plantas e realce natural das cores dos peixes.
 
-O controle remoto sem fio simplifica o ajuste de 4 configurações pré-programadas:
-- Modo dia completo (100% de intensidade)
-- Modo nublado (60% de intensidade)
-- Modo aurora/crepúsculo (rampa gradual)
-- Modo luar (azul suave, 5% de intensidade)
-
-Temporizador integrado automatiza o ciclo diário com precisão de minutos. Versões de 21W (38-61cm) até 75W (122-153cm) cobrem a maioria dos aquários residenciais.
+Conforme a versão, o controle é feito por controle remoto ou por aplicativo, com modos pré-programados como dia, amanhecer e entardecer e luar, além de temporizador. Há vários comprimentos; confira na ficha a potência e as medidas de cada um.
 
 ### Fluval Marine 3.0
 
-Desenvolvido especificamente para aquários marinhos e recifes. O espectro otimizado entre 14.000K-20.000K promove crescimento de corais fotossintéticos enquanto realça a fluorescência natural.
+Desenvolvido especificamente para aquários marinhos e recifes. O espectro azulado, na faixa usada em recifes, favorece o crescimento de corais fotossintéticos enquanto realça a fluorescência natural.
 
-Os 6 canais programáveis incluem:
-- Branco Royal (9000K)
-- Branco (8000K)
-- Azul (460nm)
-- Vermelho (620nm)
-- Verde (520nm)
-- Azul Luar (430nm)
-
-A intensidade máxima alcança PAR superior a 200 µmol a 60cm de profundidade, suficiente para corais SPS (Small Polyp Stony) em aquários de até 75cm de altura.
+Os canais são programáveis, combinando azuis e brancos com outras cores. É uma boa opção para peixes, corais moles e muitos LPS; para SPS, que pedem 200 a 400 de PAR, confira na ficha se o modelo alcança esse valor na profundidade dos corais.
 
 ## Tabela Comparativa dos Modelos Fluval
 
-| Modelo | LEDs | Espectro | Intensidade | Controle | Melhor Aplicação |
-|--------|------|----------|------------|----------|------------------|
-| Plant 3.0 | 120 | Completo (RGB+W) | Alta | App + Manual | Plantados High-Tech |
-| Aquasky 2.0 | 84 | 6500K + RGB | Média | Controle Remoto | Comunitários |
-| Marine 3.0 | 112 | 14000-20000K | Média a alta | App + Manual | Recifes/Marinhos |
-| Nano LED | 42 | 6500K | Baixa | Manual | Aquários <40L |
+| Modelo | Espectro | Intensidade relativa | Melhor aplicação |
+|--------|----------|---------------------|------------------|
+| Plant Spectrum 3.0 | Completo (branco + RGB) | Alta | Plantados de média e alta demanda |
+| Aquasky 2.0 | Branco + RGB | Média | Aquários comunitários com plantas fáceis |
+| Marine 3.0 | Azuis e brancos | Média a alta | Marinhos, corais moles e LPS |
 
 Os valores exatos de PAR variam com o comprimento do modelo e a altura do aquário; use a ficha técnica do fabricante para comparar.
 

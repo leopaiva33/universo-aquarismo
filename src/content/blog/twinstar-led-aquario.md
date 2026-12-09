@@ -49,17 +49,16 @@ Você pode criar simulações de nascer e pôr do sol. Programar ciclos de luz c
 
 ## Especificações Técnicas Importantes
 
-Aqui estão os números que realmente importam:
+Potência, PAR e preço mudam conforme o comprimento do modelo, a versão e o câmbio, por isso não trazemos números aqui: confira a ficha técnica do fabricante e o preço atual no revendedor antes de comprar. Na ficha, observe estes pontos:
 
-| Modelo | PAR (50cm) | Temperatura | Vida Útil | CRI |
-|--------|-----------|-------------|-----------|-----|
-| Light S 600 | 80-120 µmol | 6500-7000K | 50.000h | >90 |
-| Light E 600 | 120-180 µmol | 6500-8000K | 50.000h | >92 |
-| Light RGB 600 | 150-220 µmol | 3000-12000K | 50.000h | >95 |
+| Dado | O que procurar |
+|------|----------------|
+| PAR | Valor na altura do seu substrato, não só perto da luminária |
+| Temperatura de cor | Em torno de 6.500 a 7.000 K para plantados |
+| IRC (CRI) | Acima de 80 para cores naturais |
+| Controle | Dimmer, timer ou aplicativo |
 
-O PAR (Photosynthetically Active Radiation) mede a quantidade de luz utilizável pelas plantas. Valores acima de 50 µmol já sustentam plantas exigentes com CO2.
-
-O CRI (Índice de Reprodução de Cor) acima de 90 significa que as cores dos peixes e plantas aparecem naturais e vibrantes.
+O PAR (radiação fotossinteticamente ativa) mede a luz que as plantas usam. No substrato, a referência é de 15 a 30 µmol/m²/s para plantas de baixa luz, 30 a 50 para as médias e 50 a 100 ou mais para plantados de alta tecnologia com CO2.
 
 ## Instalação e Configuração
 
@@ -99,7 +98,6 @@ Nicrew e similares custam uma fração do preço. Funcionam para aquários bási
 | Espectro | Otimizado | Bom | Otimizado | Genérico |
 | Controle | Avançado | Intermediário | Avançado | Básico |
 | Preço relativo | Alto | Médio | Alto | Baixo |
-| Garantia | 2 anos | 1 ano | 2 anos | 6 meses |
 
 ## Custo-Benefício Real
 
@@ -123,7 +121,7 @@ Verifique os suportes periodicamente. Aperte parafusos se necessário. A umidade
 
 A dissipação de calor é eficiente, mas mantenha as aletas de ventilação desobstruídas. Poeira acumulada reduz a eficiência.
 
-A vida útil declarada de 50.000 horas significa cerca de 17 anos com uso de 8 horas diárias. Na prática, muitos aquaristas relatam performance excelente após 5-6 anos.
+Confira a vida útil e a garantia declaradas para o seu modelo. Como todo LED, a perda de intensidade é gradual.
 
 ## Dicas de Uso Avançado
 
@@ -164,7 +162,7 @@ Mesmo com equipamento premium, erros acontecem.
 ## Perguntas Frequentes
 
 **A Twinstar LED funciona bem em aquários marinhos?**
-Sim, mas a linha é otimizada para plantados. Para reef, existem opções mais específicas com maior intensidade de azul. Alguns aquaristas marinhos usam a RGB com sucesso ajustando o espectro para 10000-12000K.
+Sim, mas a linha é otimizada para plantados. Para reef, existem opções mais específicas com maior intensidade de azul. Para reef, a referência é de 10.000 a 20.000 K com bastante azul, o que uma luminária para plantados não entrega bem.
 
 **Preciso de CO2 injetado para usar Twinstar?**
 Não obrigatoriamente, mas você aproveitará melhor o potencial em aquários com CO2. Para setups de baixa tecnologia, use intensidade reduzida (40-50%) para evitar desequilíbrio.

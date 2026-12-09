@@ -27,7 +27,7 @@ A linha de entrada da marca oferece iluminação básica para aquários com plan
 
 Estes equipamentos não possuem controle de intensidade ou programação. São indicados para aquários comunitários com plantas resistentes como Anubias, microsorum e musgos. A instalação é simples, com suportes ajustáveis que se encaixam nas bordas do aquário.
 
-A durabilidade surpreende pela faixa de preço. Aquaristas relatam uso contínuo por mais de três anos sem perda significativa de intensidade luminosa.
+A construção é simples, mas adequada para a faixa de preço.
 
 ### Série C
 
@@ -55,16 +55,16 @@ Os modelos WRGB II e WRGB Slim representam as versões mais recentes, com LEDs d
 
 ## Comparativo Técnico Entre Séries
 
-| Modelo | PAR (50cm) | Controle | Canais | Programação | Preço Relativo |
-|--------|------------|----------|---------|-------------|----------------|
-| A-Series | 40-60 | Sem controle | 1 (branco) | Não | $ |
-| C-Series | 60-100 | Dimmer manual | 1 (branco) | Não | $$ |
-| RGB | 100-150 | App Bluetooth | 4 (RGBW) | Sim | $$$ |
-| WRGB II | 150-200+ | App Bluetooth | 4+ (WRGB) | Sim | $$$$ |
+| Série | Intensidade relativa | Controle | Espectro | Preço relativo | Indicada para |
+|-------|---------------------|----------|----------|----------------|---------------|
+| A-Series | Baixa | Simples | Branco | $ | Plantas de baixa luz e aquários comunitários |
+| C-Series | Baixa a média | Dimmer | Branco | $$ | Plantas de baixa e média luz |
+| RGB | Média a alta | App | RGB + branco | $$$ | Plantados com CO2 e realce de cor |
+| WRGB II | Alta | App | WRGB | $$$$ | Plantados de alta tecnologia |
 
-*PAR (Photosynthetic Active Radiation) medido em µmol/m²/s a 50cm de distância da fonte luminosa*
+Potência, PAR e preço mudam conforme o comprimento do modelo, a versão e o câmbio, por isso não trazemos números aqui: confira a ficha técnica do fabricante e o preço atual no revendedor antes de comprar.
 
-A tabela evidencia a progressão não apenas em potência luminosa, mas em versatilidade de uso. Note que maior PAR não significa necessariamente melhor escolha para seu aquário.
+A tabela mostra a progressão em intensidade e em recursos. Maior intensidade não significa melhor escolha: o que importa é chegar ao PAR certo no substrato do seu aquário (15 a 30, 30 a 50 ou 50 a 100+ µmol/m²/s, conforme as plantas).
 
 ## Como Escolher o Modelo Ideal
 
@@ -84,7 +84,7 @@ Você pode começar com intensidade reduzida e aumentar conforme observa o desen
 
 ### Aquários de Alta Tecnologia
 
-Projetos com injeção de CO2, substrato fértil e plantas exigentes demandam as séries RGB ou WRGB. Espécies carpet como Monte Carlo, HC Cuba e glossostigma necessitam PAR acima de 100 µmol/m²/s no substrato.
+Projetos com injeção de CO2, substrato fértil e plantas exigentes demandam as séries RGB ou WRGB. Espécies carpet como Monte Carlo, HC Cuba e glossostigma precisam de 50 a 100 µmol/m²/s ou mais no substrato, com CO2.
 
 O controle de espectro se torna vantagem significativa. Durante fases de crescimento, você privilegia o espectro azul para desenvolvimento estrutural. Na fase de coloração, aumenta o vermelho para intensificar pigmentos.
 
@@ -223,7 +223,7 @@ Use referências fotográficas de outros aquaristas com mesmo modelo para calibr
 
 ### Quanto tempo dura uma luminária Chihiros LED?
 
-Os LEDs Chihiros têm vida útil estimada em 50.000 horas de operação. Considerando fotoperíodo de 10 horas diárias, isto representa aproximadamente 13-14 anos de uso antes de degradação significativa da intensidade.
+Os LEDs da Chihiros têm vida útil declarada longa; confira o valor informado para o seu modelo. Considerando fotoperíodo de 10 horas diárias, isto representa aproximadamente 13-14 anos de uso antes de degradação significativa da intensidade.
 
 ### Chihiros vale o investimento comparado a marcas mais baratas?
 

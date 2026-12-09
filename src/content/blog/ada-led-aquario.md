@@ -35,11 +35,11 @@ A linha atual de iluminação ADA LED oferece três modelos principais, cada um 
 
 ### Solar RGB
 
-O carro-chefe da linha. Combina LEDs brancos, vermelhos, verdes e azuis em arranjo patenteado que oferece controle total sobre o espectro.
+O carro-chefe da linha. Combina LEDs brancos, vermelhos, verdes e azuis em um arranjo que oferece controle amplo sobre o espectro.
 
-Potência nominal de 130W para o modelo de 180cm. Intensidade luminosa suficiente para aquários de até 60cm de profundidade com carpetes exigentes como Hemianthus callitrichoides.
+É a opção da marca pensada para aquários grandes e plantas exigentes, incluindo carpetes como Hemianthus callitrichoides, desde que haja CO2 e fertilização à altura. A potência e o alcance variam com o tamanho do modelo; confira a ficha da ADA para a altura do seu aquário.
 
-Sistema de dimmer integrado permite ajustes entre 20% e 100% da potência. Fundamental para aclimatação gradual das plantas e simulação de ciclos naturais de iluminação.
+O ajuste de intensidade é fundamental para aclimatação gradual das plantas e simulação de ciclos naturais de iluminação.
 
 O espectro RGB adicional não serve apenas para estética. Permite compensar deficiências em substratos mais antigos ou potencializar crescimento de plantas vermelhas sem desequilibrar o sistema.
 
@@ -47,11 +47,11 @@ O espectro RGB adicional não serve apenas para estética. Permite compensar def
 
 Versão intermediária que mantém qualidade ADA a custo reduzido. Também possui controle RGB, porém com intensidade máxima menor — ideal para aquários entre 30 e 45cm de profundidade.
 
-Potência de 60W no modelo de 60cm. Suficiente para a maioria das plantas, incluindo espécies de média demanda como Rotala rotundifolia e Ludwigia repens.
+Atende bem a maioria das plantas, incluindo espécies de média demanda como Rotala rotundifolia e Ludwigia repens, em aquários de altura moderada.
 
 O design é ligeiramente mais compacto. Fica discreto em aquários menores sem comprometer a iluminação uniforme de borda a borda.
 
-Funciona perfeitamente como luz secundária em sistemas de iluminação escalonada. Muitos aquascapers profissionais usam Aquasky RGB nas laterais e Solar RGB no centro.
+Também pode servir como luz complementar em aquários mais longos, combinada a uma luminária principal.
 
 ### Aquasky Moon
 
@@ -63,20 +63,18 @@ Modelos disponíveis de 30cm a 120cm cobrem praticamente qualquer tamanho de aqu
 
 ## Comparação: ADA LED vs Outras Marcas Premium
 
-Colocar números lado a lado ajuda a dimensionar investimento e performance.
+Em vez de comparar números de catálogo, que mudam a cada versão, vale comparar o perfil de cada marca:
 
-| Característica | ADA Solar RGB | Chihiros WRGB II | Twinstar S-Line | ONF Flat One+ |
-|----------------|---------------|------------------|-----------------|---------------|
-| **Potência (60cm)** | 65W | 90W | 60W | 72W |
-| **PAR a 30cm** | 180 μmol/m²/s | 210 μmol/m²/s | 165 μmol/m²/s | 195 μmol/m²/s |
-| **Controle RGB** | Sim, manual | Sim, app | Não | Sim, app |
-| **CRI** | >95 | >90 | >93 | >92 |
-| **Garantia** | 2 anos | 1 ano | 2 anos | 1 ano |
-| **Preço médio** | R$ 3.200 | R$ 1.400 | R$ 2.800 | R$ 1.900 |
+| Marca | Perfil | Ponto forte | Ponto de atenção |
+|-------|--------|-------------|------------------|
+| **ADA** | Premium, foco em aquapaisagismo | Acabamento e reprodução de cor | Preço alto e oferta limitada no Brasil |
+| **Chihiros** | Ampla linha, do básico ao RGB | Boa relação entre preço e recursos | Controle por app varia conforme o modelo |
+| **Twinstar** | Premium, foco em plantados | Espectro pensado para cor das plantas | Preço alto |
+| **ONF** | Intermediária a premium | Design fino e opções com app | Disponibilidade varia |
 
-Os valores de PAR da ADA parecem conservadores. Na prática, a distribuição espectral otimizada compensa a intensidade menor com eficiência fotossintética superior.
+Potência, PAR e preço mudam conforme o comprimento do modelo, a versão e o câmbio, por isso não trazemos números aqui: confira a ficha técnica do fabricante e o preço atual no revendedor antes de comprar.
 
-O índice de reprodução de cor (CRI) acima de 95 é notável. Significa que as cores aparecem praticamente idênticas à luz solar natural. Peixes vermelhos parecem rubis. Plantas verdes brilham sem artificialidade.
+Para plantas, o número que importa é o PAR no substrato: 15 a 30 µmol/m²/s para plantas de baixa luz, 30 a 50 para as médias e 50 a 100 ou mais para plantados de alta tecnologia. Um índice de reprodução de cor (IRC) acima de 80 já deixa peixes e plantas com cores naturais; marcas premium costumam ir além disso.
 
 A ausência de controle por aplicativo nos modelos ADA não é limitação — é escolha consciente. Dimmers físicos nunca apresentam falhas de conectividade ou incompatibilidades de sistema operacional.
 
@@ -116,7 +114,7 @@ Implemente sempre período de aclimatação gradual. Aumente intensidade 10% por
 
 ## Manutenção e Vida Útil
 
-LEDs de qualidade ADA superam 50.000 horas de operação antes de degradação significativa. Isso representa mais de 13 anos a 10 horas diárias.
+LEDs de boa qualidade costumam ter vida útil declarada na casa das dezenas de milhares de horas. Confira o valor informado pela ADA para o seu modelo; com o tempo, a perda de intensidade é gradual.
 
 A manutenção é surpreendentemente simples. Limpeza mensal com pano de microfibra levemente umedecido remove acúmulo de poeira e respingos de água.
 

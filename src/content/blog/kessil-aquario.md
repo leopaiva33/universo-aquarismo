@@ -23,17 +23,17 @@ A tecnologia Dense Matrix LED concentra múltiplos chips em uma área minúscula
 
 Essa densidade cria penetração superior. A luz alcança o substrato em aquários profundos sem perder intensidade. Corais no fundo recebem PAR suficiente. Plantas de primeiro plano desenvolvem coloração intensa.
 
-O espectro foi desenvolvido em parceria com institutos de pesquisa marinha. Cada modelo equilibra azuis profundos, brancos neutros e tons vermelhos em proporções específicas para diferentes aplicações.
+Cada modelo equilibra azuis profundos, brancos neutros e tons vermelhos em proporções específicas para diferentes aplicações.
 
-O design compacto elimina aquele visual industrial dos painéis grandes. Uma única luminária Kessil cobre até 60cm² com distribuição uniforme.
+O design compacto elimina aquele visual industrial dos painéis grandes. Por ser uma fonte pontual, cada luminária cobre uma área limitada; em aquários longos, usam-se duas ou mais unidades.
 
 ## Linha A-Series: Modelos Para Aquário Marinho
 
 ### Kessil A160WE Tuna Sun
 
-O modelo de entrada para aquários marinhos até 60 litros. Potência de 40W com espectro equilibrado entre 10.000K e 20.000K ajustável.
+O modelo compacto da linha, pensado para nano e pequenos aquários marinhos, com cor ajustável dentro da faixa usada em recifes (cerca de 10.000 a 20.000 K).
 
-Ideal para aquários FOWLR e corais moles. Consegue manter anêmonas e zoanthus com cores vibrantes. Corais LPS crescem bem na faixa dos 150-200 PAR que esta luminária entrega a 30cm de profundidade.
+Ideal para aquários FOWLR e corais moles. Consegue manter anêmonas e zoanthus com cores vibrantes. Em aquários rasos, pode atender também LPS, que pedem 100 a 200 de PAR; meça ou confira a ficha do fabricante para a sua profundidade.
 
 O controle via botão giratório permite ajustes rápidos sem aplicativos complicados. Você altera intensidade e temperatura de cor em segundos.
 
@@ -41,61 +41,56 @@ Limitação real: SPS exigentes ficam no limite desta luminária. Acroporas colo
 
 ### Kessil A360X Tuna Blue
 
-O padrão-ouro para reef tanks de médio porte. 90W de potência iluminam aquários até 100 litros com intensidade sobressalente.
+Um dos modelos mais conhecidos da marca para reef de pequeno e médio porte.
 
-Três lentes ópticas criam três padrões de dispersão: foco estreito, médio ou amplo. Você escolhe conforme o layout do aquário e disposição dos corais.
+Acessórios ópticos opcionais permitem mudar a dispersão da luz conforme o layout e a posição dos corais.
 
 O espectro Tuna Blue favorece fluorescência. Corais exibem cores pop sob esta iluminação. Acroporas desenvolvem pontas intensamente coloridas. Chalices revelam padrões que ficavam ocultos.
 
-Conexão Wi-Fi via app Kessil permite programação completa. Nascer e pôr do sol graduais. Simulação de nuvens. Modo tempestade para estimular desova.
+Com o controlador ou o app da marca, é possível programar nascer e pôr do sol graduais e outros efeitos.
 
-PAR medido: 250-300 a 30cm de profundidade no centro. Suficiente para qualquer coral em aquários recreativos.
+O PAR entregue depende da altura de instalação e da profundidade. Compare com as faixas de referência: corais moles 50 a 150, LPS 100 a 200 e SPS 200 a 400.
 
 ### Kessil A500X Tuna Blue
 
-A artilharia pesada. 185W distribuídos por dois clusters Dense Matrix iluminam aquários até 200 litros.
+O modelo de maior porte da linha A, voltado a aquários maiores e mais profundos.
 
-Desenvolvida para reef tanks profundos ou densamente povoados. Mantém coloração intensa em colônias grandes de SPS. Permite empilhamento vertical de rochas sem áreas sombreadas.
+É indicada para reefs profundos ou com muitos corais exigentes, onde a luz precisa chegar mais fundo.
 
-Ventilação passiva completamente silenciosa. Nenhum cooler ou ventoinha.
+Confira na ficha do modelo o tipo de refrigeração, já que isso afeta o ruído.
 
-O preço é proporcional: esta é a luminária mais cara da linha residencial Kessil. Mas para aquaristas sérios com sistemas de alto valor, representa seguro contra perda de coloração.
+O preço acompanha o porte, e só se justifica quando o aquário realmente precisa dessa intensidade.
 
 ## Linha H-Series: Iluminação Para Aquário Plantado
 
 ### Kessil H160 Tuna Flora
 
-Desenvolvida especificamente para plantas aquáticas. Espectro ajustável entre 5.000K (crescimento) e 9.000K (cores).
+Desenvolvida especificamente para plantas aquáticas. A cor é ajustável, de tons mais quentes a mais frios.
 
-A temperatura mais baixa estimula fotossíntese vigorosa. Plantas vermelhas desenvolvem tons burgundy profundos. Rotala macrandra exibe vermelho intenso desde as folhas inferiores.
+Tons mais quentes realçam plantas vermelhas; a faixa de 6.500 a 7.000 K é a referência de equilíbrio para plantados.
 
-Potência de 40W cobre perfeitamente aquários plantados até 60cm de comprimento. Dutch scapes compactos prosperam sob esta iluminação.
+É a opção compacta, para aquários plantados pequenos.
 
 O ajuste fino permite encontrar o ponto ideal para cada espécie. Cryptocorynes coloridas exigem menos intensidade. Ludwigias e Alternanthera pedem máxima potência.
 
 ### Kessil H380 Tuna Flora
 
-A escolha profissional para aquascapes de competição. 90W com controle preciso sobre intensidade e temperatura.
+O modelo maior da linha para plantados, com controle de intensidade e de cor.
 
-Ilumina uniformemente aquários de 90 a 120cm. Plantas de fundo recebem luz suficiente mesmo sob plantas flutuantes no primeiro plano.
+Em aquários longos, a cobertura de uma fonte pontual é limitada; confira na ficha quantas unidades o fabricante indica para o comprimento do seu aquário.
 
-Aquaristas japoneses usam esta luminária em layouts premiados. A renderização de cores é neutra o suficiente para fotografia profissional sem ajustes de white balance.
-
-Combinação ideal: duas H380 em aquários acima de 150cm. Distribuição perfeitamente uniforme sem pontos quentes ou sombras.
+Em aquários grandes, várias unidades distribuídas ao longo do comprimento reduzem pontos de sombra.
 
 ## Comparação Técnica: Kessil vs Concorrentes
 
-| Característica | Kessil A360X | Radion XR15 G6 | AI Prime 16HD | Hydra 32 HD |
-|---|---|---|---|---|
-| Potência | 90W | 95W | 55W | 95W |
-| Cobertura | 60×60cm | 60×60cm | 45×45cm | 60×60cm |
-| PAR a 30cm | 280 | 320 | 180 | 290 |
-| Controle | Wi-Fi | Wi-Fi | Wi-Fi/Bluetooth | Wi-Fi |
-| Ventilação | Passiva | Ativa | Ativa | Ativa |
-| Preço médio | R$ 3.800 | R$ 4.200 | R$ 2.100 | R$ 3.600 |
-| Garantia | 2 anos | 2 anos | 2 anos | 3 anos |
+| Tipo de luminária | Exemplos | Como a luz se espalha | Ponto de atenção |
+|---|---|---|---|
+| Fonte pontual (um único conjunto de LEDs) | Kessil | Feixe concentrado, efeito de brilho na água | Cobertura limitada por unidade |
+| Painel com vários clusters | EcoTech Radion, Aqua Illumination | Luz mais espalhada | Pode ter ventoinha; mais pontos de cor para misturar |
 
-A Kessil entrega excelente custo-benefício na faixa premium. PAR competitivo com ventilação silenciosa que as concorrentes não oferecem.
+Potência, PAR e preço mudam conforme o comprimento do modelo, a versão e o câmbio, por isso não trazemos números aqui: confira a ficha técnica do fabricante e o preço atual no revendedor antes de comprar.
+
+Na escolha, compare o PAR que cada opção entrega na profundidade dos seus corais, a área coberta por unidade, o tipo de controle e a assistência técnica no Brasil.
 
 ## Instalação e Posicionamento Corretos
 
@@ -137,9 +132,7 @@ O siesta period funciona para alguns aquários. Dividir o fotoperíodo em duas s
 
 ## Manutenção e Vida Útil das Luminárias
 
-LEDs Kessil degradam lentamente. Após 50.000 horas de uso, mantêm 80% da intensidade original.
-
-Com 8 horas diárias, isso representa 17 anos de uso antes de degradação significativa. Na prática, você provavelmente atualizará por tecnologia superior antes da luminária falhar.
+Como todo LED, os da Kessil perdem intensidade aos poucos ao longo dos anos. Confira a vida útil declarada do seu modelo e meça o PAR de tempos em tempos para corrigir a programação.
 
 Limpeza trimestral mantém performance máxima. Sal acumulado na superfície reduz transmissão de luz em até 15%.
 
@@ -164,9 +157,7 @@ A garantia de dois anos cobre defeitos de fabricação. Kessil tem reputação s
 - Sistema temporário ou experimental
 - Já possui iluminação funcional satisfatória
 
-Para aquaristas brasileiros, o custo de importação e câmbio são fatores relevantes. Uma A360X custa entre R$ 3.500-4.500 dependendo do dólar e taxas alfandegárias.
-
-Distribuidores nacionais oferecem garantia local e suporte em português. Vale os 10-15% adicionais no preço.
+Para aquaristas brasileiros, o custo de importação e câmbio são fatores relevantes. O preço depende do dólar e das taxas de importação. Distribuidores nacionais oferecem garantia local e suporte em português, o que costuma compensar uma diferença no preço.
 
 ## Erros Comuns ao Usar Kessil
 
@@ -180,30 +171,20 @@ Distribuidores nacionais oferecem garantia local e suporte em português. Vale o
 
 **Desconsiderar sombreamento:** Rochas altas criam sombras profundas. Múltiplas luminárias eliminam zonas mortas em aquascapes complexos.
 
-## Modelos Descontinuados Ainda no Mercado
+## Modelos Antigos e Usados
 
-A linha antiga A360WE e A160WE ainda aparece em lojas. Versões sem "X" no nome carecem de conectividade Wi-Fi e controle via app.
+Versões anteriores da linha ainda aparecem em lojas e no mercado de usados, às vezes com menos recursos de conexão que as atuais. Podem ser uma boa compra para quem prefere controle manual, desde que você confira o estado dos LEDs, a fonte e se o modelo ainda tem suporte do fabricante.
 
-Funcionam perfeitamente para quem prefere controle manual. Preço geralmente 20-30% menor que modelos atuais.
+## Alternativas e Custo-Benefício
 
-A Kessil AP700 foi descontinuada mas ainda é excelente para aquários gigantes. Se encontrar em bom estado, vale a compra para tanks acima de 300 litros.
+Para orçamentos menores, há luminárias de outras marcas, importadas e nacionais, que atendem bem corais moles, LPS e aquários só com peixes. Ao comparar, olhe o PAR na profundidade dos corais, a área coberta, o controle e a assistência técnica no Brasil, não só o preço.
 
-## Alternativas Nacionais e Custo-Benefício
-
-Para orçamentos limitados, marcas nacionais oferecem alternativas competentes:
-
-**Ocean Tech LED Max:** 1/3 do preço da Kessil com 70% do PAR. Ideal para corais moles e LPS.
-
-**Blau Lumina:** Ventilação ativa mas PAR competitivo. Metade do custo com suporte nacional completo.
-
-**Maxspect Ethereal:** Importada mas mais acessível. PAR excelente mas design menos refinado.
-
-A diferença real aparece em coloração de SPS. Kessil entrega tons que outras luminárias não conseguem reproduzir. Para mixed reefs ou sistemas soft coral, alternativas são perfeitamente viáveis.
+A diferença de uma luminária premium aparece sobretudo em sistemas com SPS exigentes. Para reefs mistos ou só com corais moles, alternativas mais baratas costumam ser perfeitamente viáveis.
 
 ## Perguntas Frequentes
 
 **Quantas luminárias Kessil preciso para meu aquário?**
-Uma A360X cobre 60×60cm adequadamente. Aquários de 120cm precisam de duas unidades. Sistemas acima de 150cm funcionam melhor com três luminárias para cobertura uniforme. Aquários marinhos profundos (+50cm) podem exigir modelos mais potentes ou múltiplas unidades mesmo em áreas menores.
+Depende do modelo e do tamanho do aquário. Cada fabricante informa a área que uma unidade cobre; aquários longos precisam de duas ou mais luminárias distribuídas ao longo do comprimento, e aquários profundos podem exigir modelos mais fortes. Confira a ficha do modelo e, se possível, meça o PAR depois de instalar.
 
 **Kessil funciona bem para aquário plantado de baixa tecnologia?**
 Sim, mas é superdimensionada. A linha H-Series oferece controle preciso que permite operar em baixa intensidade. Porém o custo não se justifica para plantas de baixa demanda luminosa. Low-tech se beneficia mais de luminárias econômicas operando em intensidade moderada.
@@ -215,7 +196,7 @@ Todos os modelos X funcionam com controle manual via botão giratório. O app ad
 Coloração máxima aparece após 4-6 semanas de aclimatação gradual. Corais vindos de iluminação inferior podem branquear parcialmente durante adaptação. Aumente intensidade lentamente. Tons fluorescentes surgem primeiro. Cores vermelhas e laranjas profundas demoram mais para se desenvolver completamente.
 
 **Kessil consome muita energia elétrica?**
-Uma A360X de 90W operando 8 horas diárias consome 21,6 kWh mensais. A R$ 0,80/kWh, representa cerca de R$ 17 mensais. Luminárias maiores como a A500X dobram o consumo. Sistemas com múltiplas unidades somam consumo proporcionalmente. Ainda assim, LED é infinitamente mais econômico que iluminação HQI antiga.
+Para estimar, multiplique a potência real pelas horas de uso: uma luminária de 90 W ligada 8 horas por dia consome cerca de 21,6 kWh por mês (90 × 8 × 30 ÷ 1.000). Multiplique pela tarifa da sua conta de luz. Luminárias maiores ou várias unidades somam o consumo. Ainda assim, LED gasta bem menos que a antiga iluminação HQI.
 
 ## Conclusão: Investimento em Resultados Duradouros
 
