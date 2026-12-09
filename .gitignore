@@ -23,8 +23,8 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-# Claude Code
-.claude/
+# Claude Code (agentes e skills vão para o repositório; configurações locais não)
+.claude/settings.local.json
 
 .vercel
 
