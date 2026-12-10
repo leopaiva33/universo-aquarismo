@@ -32,7 +32,7 @@ Esses sinais também podem ter outras causas, como qualidade da água ou superlo
 
 ### E os peixes noturnos?
 
-Espécies de hábitos noturnos ou crepusculares, como alguns cascudos, loaches e bagres, ficam ativos quando a luz diminui. Para elas, o aquário aceso a noite toda é ainda mais problemático: elas deixam de sair para forragear com tranquilidade e podem passar a vida escondidas.
+Espécies de hábitos noturnos ou crepusculares, como alguns cascudos, loaches e bagres, ficam ativos quando a luz diminui. Para elas, o aquário aceso à noite toda é ainda mais problemático: elas deixam de sair para forragear com tranquilidade e podem passar a vida escondidas.
 
 Nesses casos, um período real de escuro é o que permite que o comportamento natural apareça.
 
@@ -105,7 +105,7 @@ Quem deseja programar rampas, modos noturnos e horários sem mexer manualmente p
 Existem situações pontuais em que o aquarista considera estender ou manter alguma luz à noite. Todas pedem cautela.
 
 - **Filhotes recém-nascidos:** alguns criadores mantêm luz por mais tempo para estimular a alimentação dos alevinos. É uma prática discutida, sem consenso, e deve ser temporária.
-- **Aquário em quarto de dormir:** o incômodo costuma ser para a pessoa, não para os peixes. Um timer resolve melhor do que deixar tudo acesso.
+- **Aquário em quarto de dormir:** o incômodo costuma ser para a pessoa, não para os peixes. Um timer resolve melhor do que deixar tudo aceso.
 - **Bettas:** o bicho também precisa de escuro, mesmo sendo um peixe pequeno e resistente. O artigo sobre [se o betta precisa de luz no aquário](/blog/betta-precisa-de-luz-no-aquario) explica o assunto em mais detalhes.
 
 ## Como garantir o escuro de forma simples
@@ -134,7 +134,7 @@ Sim. Um esquecimento pontual dificilmente causa dano em um aquário estável. Ap
 
 A maioria das espécies tem períodos de repouso, mesmo sem pálpebras. Eles ficam parados, com menos reação a estímulos, e muitos mudam de cor. A forma de repousar varia entre as espécies, e a luz contínua atrapalha esse comportamento.
 
-### Posso deixar uma luz azul fraca ligada a noite toda?
+### Posso deixar uma luz azul fraca ligada à noite toda?
 
 Não é a prática mais recomendada. Embora uma luz de lua muito fraca possa ser tolerada por algumas espécies, não há consenso sobre benefícios, e o escuro verdadeiro continua sendo a opção mais segura. Se usar, mantenha intensidade mínima e por poucas horas.
 
