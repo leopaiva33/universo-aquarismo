@@ -61,7 +61,7 @@ Antes de comprar um sistema, vale conhecer as opções. Cada uma atende um tipo 
 | CO2 por fermentação (DIY) | Levedura e açúcar geram gás em garrafa | Custo inicial baixo | Produção irregular, difícil de controlar |
 | CO2 pressurizado | Cilindro, regulador e difusor | Dose estável e ajustável | Custo inicial maior e exige monitoramento |
 
-O carbono líquido merece cautela. Ele ajuda, mas não entrega a mesma disponibilidade de carbono do gás dissolvido. Plantas como Vallisneria e alguns musgos podem reagir mal a doses altas, então comece abaixo do recomendado no rótulo e observe.
+O carbono líquido merece cautela. Ele ajuda, mas não entrega a mesma disponibilidade de carbono do gás dissolvido. Plantas como Vallisneria e Riccia podem reagir mal a doses altas, então comece abaixo do recomendado no rótulo e observe.
 
 A fermentação caseira funciona em aquários pequenos, mas a produção oscila ao longo dos dias. Essa instabilidade atrapalha, porque as plantas se adaptam a um nível e a queda repentina vira estresse.
 
@@ -188,12 +188,12 @@ Em dose adequada, os peixes toleram bem. O perigo está no excesso, que causa fa
 
 ### Posso deixar o CO2 ligado 24 horas por dia?
 
-Não é recomendado. À noite as plantas não fazem fotossíntese e consomem oxigênio, então o CO2 injetado só se acumula. O mais comum é ligar a injeção algumas horas antes da luz e desligá-la perto do fim do fotoperíodo, sempre com timer na solenoide.
+Não é recomendado. À noite as plantas não fazem fotossíntese e consomem oxigênio, então o CO2 injetado só se acumula. O mais comum é ligar a injeção uma a duas horas antes da luz e desligá-la cerca de uma hora antes do fim do fotoperíodo, sempre com timer na solenoide.
 
 ## Conclusão
 
 O CO2 no aquário plantado não é obrigatório, mas é a ferramenta que permite cultivar plantas exigentes com luz mais forte sem cair no ciclo das algas. O segredo está no método: comece devagar, use drop checker, sincronize com o fotoperíodo e observe os peixes em cada ajuste.
 
-Antes de comprar qualquer equipamento, defina a luz que você pretende usar. Ela dita a necessidade de carbono e evita gastos desnecessários. O [artigo-pilar sobre iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado) é o melhor ponto de partida para esse planejamento.
+Antes de comprar qualquer equipamento, defina a luz que você pretende usar. Ela dita a necessidade de carbono e evita gastos desnecessários. O [guia completo de iluminação para aquário plantado](/blog/iluminacao-para-aquario-plantado) é o melhor ponto de partida para esse planejamento.
 
 Se ainda tiver dúvidas sobre o seu caso específico, fale com a gente pela página de [contato](/contato).
